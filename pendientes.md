@@ -1,6 +1,6 @@
 # Qué se pudo comprobar y qué necesita una operación real
 
-**Corte documental del 14/12/2026.** En esta auditoría no se tramitaron altas, no se enviaron mensajes y no se movió dinero. Una guía pública puede probar requisitos o una modalidad de retiro. Las decisiones de identidad, producto y conciliación de una cuenta son individuales.
+**Corte documental del 15/12/2026.** [Diez preguntas ordenadas por prioridad y por producto](fuentes/cobertura-argentina.md). En esta auditoría no se tramitaron altas, no se enviaron mensajes y no se movió dinero. Una guía pública puede probar requisitos o una modalidad de retiro. Las decisiones de identidad, producto y conciliación de una cuenta son individuales.
 
 ## Los cuatro interrogantes principales
 
@@ -14,6 +14,8 @@
 ## Alcance de redes desde Argentina
 
 **[Hipótesis] 15/12/2026.** En [las experiencias locales](redes-sociales/casos-argentina.md) no encontramos una comparación que aísle el efecto de una eSIM sobre ventas estadounidenses. Quedan abiertos el alta argentina de [Creator Rewards por vistas](redes-sociales/tiktok/creator-rewards.md) y la disponibilidad efectiva de la ruta Argentina a EE. UU. en el catálogo publicitario de [cada formato de TikTok](redes-sociales/tiktok/shop-y-publicidad.md). La primera requiere condiciones locales publicadas y habilitación individual. Para la segunda haría falta verificar la selección de país y la entrega de una campaña real. [Medición sin exponer información personal](redes-sociales/experimento.md).
+
+**[Hipótesis] 15/12/2026.** Ya se pueden separar [los programas que admiten residentes argentinos](redes-sociales/monetizacion-argentina.md), [el destino publicitario seleccionable](redes-sociales/publicidad-desde-argentina.md) y [los clics originados en Google](redes-sociales/busqueda-y-redes.md). Todavía falta una serie argentina con canal, cliente de EE. UU., primera compra, devolución, costos y acreditación local de la misma operación. Los [relatos del comprador](foros/clutch-fiverr.md) cubren solo una parte. Para medir sin publicar datos personales, usá la [ficha de margen](experimentos/margen-por-campania.md).
 
 ## Cuándo las alternativas ayudan
 

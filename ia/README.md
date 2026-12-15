@@ -57,7 +57,7 @@ evidencia faltante y qué verificar con el banco. Citá fuentes con fecha.
 | ¿Cómo ingresar y facturar el pago en Argentina? | [Facturación, impuestos y BCRA](temas/argentina.txt) |
 | ¿Qué implica operar con una LLC? | [Estructuras legales](temas/estructuras.txt) |
 | ¿Cómo vender apps, juegos, libros y contenido? | [Tiendas y creadores](temas/creadores.txt) |
-| ¿Cómo medir el alcance en EE. UU. al publicar desde Argentina? | [Redes, evidencia local y experimentos](temas/redes.txt) |
+| ¿Cómo medir el alcance en EE. UU. al publicar desde Argentina? | [Redes, pauta, medición, margen y evidencia de compradores](temas/redes.txt) |
 | ¿Qué casos hay y qué se pudo comprobar? | [Casos y evidencia](temas/casos.txt) |
 | ¿Dónde se discutieron cobros y problemas? | [Conversaciones A–M](temas/foros-a-m.txt) · [Conversaciones N–Z](temas/foros-n-z.txt) |
 

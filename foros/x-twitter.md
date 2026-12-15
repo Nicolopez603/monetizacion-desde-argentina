@@ -62,7 +62,7 @@ Búsquedas por palabra clave: pueden perder posts que no usan esos términos. No
 
 ## Cobrar por contenido en X desde Argentina después de septiembre de 2026
 
-**[Hecho-oficial] 14/12/2026.** [Creator Revenue Sharing](https://help.x.com/en/using-x/creator-revenue-sharing) terminó el 07/09/2026. X cerró la inscripción al esquema anterior el 07/08 y empezó a habilitar solicitudes de miembros anteriores para [Original Content Rewards](https://help.x.com/en/using-x/original-content-rewards) el 08/09. Los tutoriales que presentan cinco millones de impresiones orgánicas como regla vigente quedaron desactualizados. Argentina está en la lista publicada para el programa nuevo.
+**[Hecho-oficial] 14/12/2026.** [Creator Revenue Sharing](https://help.x.com/en/using-x/creator-revenue-sharing) terminó el 07/09/2026. X cerró la inscripción al esquema anterior el 07/08 y empezó a habilitar solicitudes de miembros anteriores para [Original Content Rewards](https://help.x.com/en/using-x/original-content-rewards) el 08/09. La cifra de cinco millones ya no describe el ingreso a Original Content Rewards. **[Hecho-oficial] 15/12/2026.** Sí figura en la [política de Suscripciones](https://help.x.com/en/rules-and-policies/subscriptions-policy), en tres meses, junto con otros requisitos. [Comparación de programas y mínimos de pago](../redes-sociales/monetizacion-argentina.md). Argentina está en la lista publicada para el programa nuevo.
 
 | Etapa | Qué muestra la fuente al 14/12/2026 |
 |---|---|

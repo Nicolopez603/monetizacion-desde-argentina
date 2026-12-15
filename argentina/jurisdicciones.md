@@ -1,5 +1,7 @@
 # Ingresos Brutos y jurisdicciones · cómo investigar desde cualquier provincia
 
+**Actualización del 15/12/2026.** [Cómo investigar una recaudación sobre el depósito en un banco o billetera](recaudaciones.md).
+
 **Corte 14/12/2026.** La base nacional se aplica bajo los supuestos de cada tributo. Para Ingresos Brutos hay que identificar jurisdicción, hecho imponible, norma local y posible Convenio Multilateral. Los dos ejemplos jurisdiccionales siguientes no cubren todas las provincias. Confirmalo con un contador. [Preguntas](impuestos-y-normativa.md).
 
 ## Tres consultas diferentes

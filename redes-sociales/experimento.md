@@ -51,11 +51,13 @@ for mes in (6, 12):
 
 **[Hipótesis]** Conservá fecha, zona y hora real de publicación. Programar para cuando la audiencia está despierta es una variable que podés observar. Cambiar la hora del teléfono mientras publicás en el mismo instante no prueba esa hipótesis. [TikTok](tiktok/algoritmo-y-dispositivo.md) · [YouTube](youtube-shorts.md).
 
+**[Hipótesis] 15/12/2026.** Elegí cómo verificar la compra según el destino de la pieza. [Atribución en web](atribucion-web.md) · [Pruebas de tiendas](atribucion-apps.md) · [Margen por cohorte](../experimentos/margen-por-campania.md).
+
 ## Cómo conectar una pieza con el producto
 
 - **[Hecho-oficial] 15/12/2026.** [Google Analytics](https://support.google.com/analytics/answer/10917952?hl=es) admite etiquetar fuente, medio y campaña. El parámetro `utm_content` distingue las creatividades. [Hipótesis] Ejemplo de consulta para la URL propia, `?utm_source=instagram&utm_medium=organic_social&utm_campaign=oficios_us&utm_content=b03`. Comprobá que los redireccionamientos conserven las etiquetas. Si un perfil comparte un único enlace permanente, atribuí al perfil o al período. Sin enlace o código específico no se conoce el Reel de origen.
 - **[Hecho-oficial] 15/12/2026.** [App Store Connect](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/) considera la primera descarga dentro de las 24 h del enlace. Para ver una campaña indica un mínimo de 24 h y cinco usuarios distintos con primera descarga. Si hubo varios enlaces de campaña en la ventana, prevalece el más reciente para ventas posteriores. Un enlace con `/us/` puede redirigir a otra tienda local. [Hipótesis] Si el volumen es bajo, agrupá piezas por variante para que el informe sea legible y documentá la pérdida de precisión.
-- **[Hecho-oficial] 15/12/2026.** [Google Play Console](https://support.google.com/googleplay/android-developer/answer/9859173?hl=en) permite analizar la conversión de ficha por país, idioma y parámetros UTM. El país es el de registro de la cuenta Google. Para fuente UTM filtrá por anuncios y referencias. Los datos escasos pueden agruparse en «Otros».
+- **[Hecho-oficial] 15/12/2026.** [Google Play Console](https://support.google.com/googleplay/android-developer/answer/9859173?hl=en) permite analizar la conversión de ficha por país, idioma y parámetros UTM. El país es el de registro de la cuenta Google. Desde junio de 2026, los indicadores principales de la ficha cuentan clics únicos. Para instalaciones completadas, consultá [Estadísticas y exportaciones](atribucion-apps.md). Para fuente UTM filtrá por anuncios y referencias. Los datos escasos pueden agruparse en «Otros».
 - **[Hipótesis] 15/12/2026.** En servicios B2B, llevá una cuenta privada de consultas calificadas, reuniones realizadas y contratos cobrados. Si la única atribución es que un comprador dijo «te conocí por YouTube», marcala como declarada. No la sumes dos veces si también hay enlace. Evitá cargar correos, identificadores de clientes o tokens en URLs, planillas públicas y prompts.
 
 ## Cuando menos porcentaje significa más exposición
@@ -74,7 +76,7 @@ for mes in (6, 12):
 
 **[Cálculo propio]** Estimación territorial = vistas × porcentaje ÷ 100. B consigue 2.000 vistas adicionales en EE. UU. aunque pierde 25 puntos de participación. Costo por comprador = gasto ÷ nuevos compradores netos. A cuesta USD 25 menos por comprador. Cero compras deja el costo por comprador sin definir. Si la campaña fue global y no podés separar gastos, el cociente gasto total ÷ compradores de EE. UU. carga todo el gasto a ese segmento. No lo compares con un costo estrictamente local.
 
-**[Hipótesis]** Si el objetivo son ventas, repetiría A antes de escalar. Si el objetivo es exposición, volvería a probar B. Para decidir cuánto pagar, compará el costo por comprador con el margen disponible en un horizonte explícito. Si una sola venta cambia el orden, buscá más observaciones antes de comprometer presupuesto.
+**[Hipótesis]** Si la contribución por comprador fuera similar y positiva, probaría de nuevo A por su menor costo de adquisición. En la [continuación del ejemplo](../experimentos/margen-por-campania.md), B deja más margen total porque cambian el importe y los costos por comprador. Si el objetivo es exposición, volvería a probar B. Para decidir cuánto pagar, compará el costo por comprador con el margen disponible en un horizonte explícito. Si una sola venta cambia el orden, buscá más observaciones antes de comprometer presupuesto.
 
 ## Plantilla privada
 

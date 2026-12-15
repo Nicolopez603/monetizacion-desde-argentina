@@ -1,0 +1,64 @@
+# Suscripciones desde Argentina · impagos, bajas, reembolsos y contracargos
+
+**Consulta de todas las fuentes, 15/12/2026.** Software vendido a clientes de EE. UU. con Paddle Billing, Polar o una membresía de Gumroad. Se presupone una cuenta aprobada para esa oferta. Las reglas de producto no acreditan la [elegibilidad del vendedor](aprobacion-y-retiros.md) ni el [retiro a Argentina](proveedores-y-costos.md). Se usaron documentos públicos y ejemplos ficticios.
+
+**[Hipótesis]** Ante un pedido de baja, resolvé cuatro preguntas independientes. ¿Cuándo deja de renovarse? ¿Hasta cuándo conserva acceso? ¿Hay que devolver una compra? ¿Qué se descontó efectivamente de la liquidación? Guardá la solicitud y la fecha efectiva por separado, con hora y zona. Mostrá ambas al comprador. Revisá también las [condiciones de renovación y cancelación](../lanzamiento/venta-responsable.md).
+
+## Cuando falla el cobro
+
+| Operador | Qué puede pasar | Qué debería hacer el producto |
+|---|---|---|
+| Paddle Billing, cobro automático | [Hecho-oficial] Sin Retain, [hasta siete reintentos en 30 días](https://developer.paddle.com/build/retain/configure-payment-recovery-dunning/) antes de cancelar. Con Retain se configura la ventana y si al agotarse se pausa o cancela. Si se recupera el pago, [vuelve a activo](https://developer.paddle.com/changelog/2025/default-dunning-payment-recovery/). | [Hipótesis] Indicá al cliente cómo actualizar el pago. Al recuperar, verificá el período cubierto. Evitá venderle otra suscripción mientras se intenta cobrar la anterior. |
+| Paddle Billing, factura de cobro manual | [Hecho-oficial] [A las 24 horas del vencimiento](https://developer.paddle.com/build/retain/configure-payment-recovery-dunning/) sin pago pasa a mora. Paddle no reintenta, pausa ni cancela automáticamente por ese motivo. | [Hipótesis] Para una empresa que compra por factura, asigná seguimiento y una política explícita de acceso. No le apliques el calendario de tarjetas. |
+| Polar, renovación | [Hecho-oficial] En [mora](https://polar.sh/docs/features/subscriptions/failed-payments) reintenta a los **2, 7, 14 y 21 días** del primer fallo. Algunos rechazos permanentes saltan al intento final. Puede haber varias órdenes abiertas y vuelve a activo al saldarlas todas. Si se agotan los intentos, revoca. | [Hecho-oficial] Por defecto retira beneficios al entrar en mora. El período de gracia es configurable y no modifica los reintentos. [Hipótesis] Comprobá fecha de gracia, beneficios vigentes y órdenes abiertas antes de habilitar el servicio completo. |
+| Gumroad, membresía | [Hecho-oficial] Los [términos § 8.2, revisión del 14/09/2026](https://gumroad.com/terms) permiten suspender o terminar la suscripción y seguir intentando cobrar. Al percibir el pago, el nuevo período empieza ese día. No encontré un calendario general verificable de reintentos para membresías. | [Hipótesis] Consultá el estado actual. No asumas que otra fecha de renovación o un número de días fijo resuelven el impago. |
+
+## Qué sucede después de cancelar o devolver dinero
+
+### Paddle Billing
+
+- **[Hecho-oficial]** Una [baja de una suscripción activa](https://developer.paddle.com/api-reference/subscriptions/cancel-subscription/) crea por defecto un cambio programado al fin del período. La baja inmediata se pide con `effective_from=immediately`. Una suscripción ya cancelada no se puede reactivar. Estas reglas son de Billing. No se verificó el comportamiento de Classic.
+- **[Hecho-oficial]** Un [ajuste por crédito](https://developer.paddle.com/build/transactions/create-transaction-adjustments/) puede saldar una factura sin entrada de dinero y dejarla en estado `completed`. Para un reembolso en producción se puede pasar de `pending_approval` a `approved` o `rejected`. La aprobación automática exige cuenta verificada y activa, importe de hasta USD 400 o equivalente, menor que el saldo y pago por un medio distinto de transferencia bancaria.
+- **[Hecho-oficial]** La [ayuda de reembolsos](https://www.paddle.com/help/manage/your-customers/how-do-i-issue-refunds) indica transacciones de antigüedad inferior a 120 días en tarjeta y 179 días en PayPal. Estima 3–5 días hábiles para acreditar en tarjeta y hasta 48 horas en PayPal. El [contrato del 03/12/2026, § 10](https://www.paddle.com/legal/terms) autoriza a Paddle a devolver, entre otros supuestos, si el cliente lo solicita dentro de 14 días desde la última renovación y Paddle lo considera apropiado. Esa versión rige de inmediato para altas nuevas y a los 30 días de publicada para proveedores existentes. [Hipótesis] Distinguí decisión comercial, límite técnico y tiempo de acreditación. Confirmá la versión aplicable de tu contrato y tramitá la devolución con Paddle.
+
+### Polar
+
+- **[Hecho-oficial]** La [administración de suscripciones](https://polar.sh/docs/features/subscriptions/manage) distingue baja al final del período, reversible antes de que termine, y revocación inmediata sin devolución automática. En la pausa se conservan los beneficios hasta el cierre del período. Al reanudar empieza otro ciclo y se intenta cobrar en ese momento.
+- **[Hecho-oficial]** En la [guía de reembolsos con ejemplos de API 2026-10](https://polar.sh/docs/features/refunds), un reembolso ordinario de suscripción mantiene la suscripción. Pedir `revoke_benefits` para esa orden da error. Para una compra única sí existe esa opción. Polar devuelve el impuesto proporcional y conserva las comisiones originales. Revisá el monto aún reembolsable, especialmente cuando hubo un crédito por cambio de plan.
+- **[Hecho-oficial]** Si Polar devuelve preventivamente con motivo `dispute_prevention`, cancela la suscripción y quita beneficios. El [tarifario](https://polar.sh/docs/merchant-of-record/fees) contempla esta intervención hasta 60 días después de la compra. [Hipótesis] Antes de devolver nuevamente verificá el motivo, la situación de la orden y los ajustes previos.
+
+### Gumroad
+
+- **[Hecho-oficial]** La [membresía](https://gumroad.com/help/article/82-membership-products) cancelada normalmente conserva acceso hasta el fin del período. Eliminar el nivel de precios no detiene cobros existentes. En una prueba gratis de una semana o un mes se avisa 48 horas antes del fin.
+- **[Hecho-oficial]** Una [licencia de software](https://gumroad.com/help/article/76-license-keys) puede seguir habilitada después de terminar la membresía. Revisá `subscription_cancelled_at`, `subscription_failed_at` y `subscription_ended_at`, que reflejan la finalización efectiva. Pueden volver a quedar vacíos si se reinicia o renueva correctamente. Deshabilitar la licencia tampoco cancela los próximos cargos.
+- **[Hecho-oficial]** Para [devolver desde el panel](https://gumroad.com/help/article/47-how-to-refund-a-customer) hace falta saldo suficiente. El reembolso total elimina acceso al contenido y futuras actualizaciones. El parcial suele mantenerlo. En una membresía con baja pendiente, la guía de membresías anuncia fin inmediato aun con devolución parcial y la de reembolsos especifica el caso con pérdida de acceso al finalizar activada. [Hipótesis] Verificá la opción y el acceso posterior antes de prometer continuidad.
+
+## Si el comprador disputa el pago con su banco
+
+| Operador | Qué revisar con prioridad |
+|---|---|
+| Paddle | [Hecho-oficial] La [alerta previa](https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle) puede provocar una devolución y un cargo de USD 20 aun si evita el contracargo. Si se gana una disputa, vuelve el importe recuperado y se conserva el cargo. El [contrato § 10.4](https://www.paddle.com/legal/terms) establece hasta USD 20 para operaciones en esa moneda y contempla gastos. |
+| Polar | [Hecho-oficial] Con [disputa abierta](https://polar.sh/docs/features/disputes) no se puede reembolsar. Revisá `evidence_due_by`. La [respuesta](https://polar.sh/docs/features/respond-to-disputes) es única. Una disputa formal cuesta USD 15 incluso si se gana. En ese caso se conserva acceso por el período y la suscripción deja de renovarse. Si se pierde o se previene, el acceso termina inmediatamente. El estado `prevented` evita la tarifa de disputa. |
+| Gumroad | [Hecho-oficial] Si [cobró Gumroad](https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks), descuenta lo ganado en la venta sin cargo adicional de contracargo. Generalmente da 72 horas para aportar evidencia o 120 si la ventana incluye sábado o domingo UTC. El correo puede fijar menos tiempo. En disputas de tarjeta por menos de USD 15 sin evidencia del vendedor no responde. Con PayPal Connect responde el vendedor desde PayPal. |
+
+**[Hecho-oficial]** Paddle publica dos referencias distintas. [Riesgo](https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle) considera aceptable menos de 0,65% mensual por **importe**. [Reporting](https://www.paddle.com/help/manage/reporting/how-do-we-calculate-your-billing-metrics) divide la **cantidad** de contracargos de marcas de tarjeta por transacciones completadas elegibles, excluyendo PayPal. Sugiere menos de 75 contracargos elegibles al mes o una tasa inferior a 1,2% cuando se superan 75. No precisa la igualdad en 75.
+
+**[Cálculo propio]** En un mes ficticio con 100 pagos elegibles de tarjeta que suman USD 1.000 y una única disputa de USD 50, la relación por importe es 5% y por cantidad es 1%. **[Hipótesis]** Guardá ambos indicadores, pedí confirmación del que aplica a una alerta y evitá tomar cualquiera como garantía de permanencia. [Otros umbrales y reservas](aprobacion-y-retiros.md).
+
+## Conciliar cada operador sin confundir métricas
+
+**[Cálculo propio]** Tres pruebas independientes con una renovación de USD 29 por tarjeta de EE. UU., sin impuestos adicionales, tipo de cambio, afiliados, comisiones especiales ni retiro. Se redondea a centavos. Se calcula el efecto acumulado en el saldo de plataforma de esa operación, no el importe de una transferencia.
+
+| Caso ficticio | Cálculo | Efecto en saldo |
+|---|---|---|
+| Paddle Checkout, contracargo ganado | [Tarifa ordinaria § 3](https://www.paddle.com/legal/terms) de USD 1,95. El [débito y la recuperación](https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle) del mismo importe se compensan. Queda el cargo de USD 20. | 29 − 1,95 − 20 = **USD 7,05** |
+| Polar Starter, reembolso total ordinario | [5% + USD 0,50](https://polar.sh/docs/merchant-of-record/fees) sin devolución de esa comisión. | 29 − 1,95 − 29 = **−USD 1,95** |
+| Gumroad, venta directa estándar cobrada por Gumroad y reembolsada totalmente | Se restituye el [cargo propio](https://gumroad.com/help/article/47-how-to-refund-a-customer) de USD 3,40. Queda [procesamiento](https://gumroad.com/help/article/66-gumroads-fees) de 2,9% × 29 + 0,30. Excluye Discover y cuentas conectadas. | 29 − 3,40 − 1,14 − 29 + 3,40 = **−USD 1,14** |
+
+**[Hipótesis]** Los desenlaces son distintos. No uses estos tres saldos para ordenar proveedores por precio. En cada corte conciliá saldo inicial + cobros − comisiones − devoluciones − débitos por disputa + recuperos + comisiones restituidas ± otros ajustes − retiros = saldo final. Si el proveedor ya informa un débito neto, usalo una sola vez. Separá fondos reservados del disponible. Vinculá el retiro con su comprobante bancario y moneda efectiva. Para el tratamiento fiscal de ajustes posteriores, confirmalo con un contador y llevá el [detalle de la operación](../argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+**[Hecho-oficial]** El [MRR de Polar](https://polar.sh/docs/features/analytics) mensualiza planes anuales, excluye pruebas e incluye suscripciones pausadas y en mora hasta que terminen. El MRR comprometido separa las que tienen final programado.
+
+**[Cálculo propio]** Una anualidad vigente de USD 120 cobrada en otro mes y dos planes mensuales de USD 29, uno pausado y otro en mora, pueden sumar USD 68 de MRR según esa definición y **USD 0 de cobros este mes** si no se recuperó la mora. [Hipótesis] Informá en columnas separadas MRR con definición, cobros efectivos, ajustes, saldo liberado y acreditación local.
+
+**[Hipótesis] Prueba de aceptación.** Con datos ficticios simulá una baja al fin del período, una renovación fallida que se recupera, una devolución parcial y una disputa ganada. Verificá acceso antes y después de la fecha efectiva, que los reintentos fallidos sumen cero ingresos y que un recupero revierta el débito anterior sin crear una venta nueva. [Hecho-oficial] El [sandbox de Paddle](https://developer.paddle.com/changelog/2025/default-dunning-payment-recovery/) no ejecuta los reintentos automáticos de producción. [Hipótesis] Conservá esos casos como simulaciones hasta contrastarlos con escenarios reales. [Vincular la venta con su campaña](../redes-sociales/atribucion-web.md).

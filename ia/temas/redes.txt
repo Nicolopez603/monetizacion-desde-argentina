@@ -14,7 +14,7 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 
 # Qué se pudo comprobar y qué necesita una operación real
 
-**Corte documental del 14/12/2026.** En esta auditoría no se tramitaron altas, no se enviaron mensajes y no se movió dinero. Una guía pública puede probar requisitos o una modalidad de retiro. Las decisiones de identidad, producto y conciliación de una cuenta son individuales.
+**Corte documental del 15/12/2026.** [Diez preguntas ordenadas por prioridad y por producto](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/cobertura-argentina.md). En esta auditoría no se tramitaron altas, no se enviaron mensajes y no se movió dinero. Una guía pública puede probar requisitos o una modalidad de retiro. Las decisiones de identidad, producto y conciliación de una cuenta son individuales.
 
 ## Los cuatro interrogantes principales
 
@@ -28,6 +28,8 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 ## Alcance de redes desde Argentina
 
 **[Hipótesis] 15/12/2026.** En [las experiencias locales](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/casos-argentina.md) no encontramos una comparación que aísle el efecto de una eSIM sobre ventas estadounidenses. Quedan abiertos el alta argentina de [Creator Rewards por vistas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/tiktok/creator-rewards.md) y la disponibilidad efectiva de la ruta Argentina a EE. UU. en el catálogo publicitario de [cada formato de TikTok](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/tiktok/shop-y-publicidad.md). La primera requiere condiciones locales publicadas y habilitación individual. Para la segunda haría falta verificar la selección de país y la entrega de una campaña real. [Medición sin exponer información personal](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md).
+
+**[Hipótesis] 15/12/2026.** Ya se pueden separar [los programas que admiten residentes argentinos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/monetizacion-argentina.md), [el destino publicitario seleccionable](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/publicidad-desde-argentina.md) y [los clics originados en Google](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/busqueda-y-redes.md). Todavía falta una serie argentina con canal, cliente de EE. UU., primera compra, devolución, costos y acreditación local de la misma operación. Los [relatos del comprador](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/clutch-fiverr.md) cubren solo una parte. Para medir sin publicar datos personales, usá la [ficha de margen](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/margen-por-campania.md).
 
 ## Cuándo las alternativas ayudan
 
@@ -51,6 +53,17 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 **[Hipótesis]** Empezaría con el teléfono actual, la SIM habitual, el reloj automático y una oferta concreta en inglés. No encontré un ensayo en Argentina que aislara el efecto de formatear el equipo, comprar una eSIM, usar una VPN o cambiar la hora y demostrara que aumentaron las compras estadounidenses. No sabemos si el efecto de cada señal es cero. [Qué reconoce TikTok](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/tiktok/algoritmo-y-dispositivo.md) · [Qué mostraron operadores locales](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/casos-argentina.md).
 
 [Probar dos campañas](https://nicolopez603.github.io/monetizacion-desde-argentina/alcance.html) · [Protocolo de 30 días](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md) · [Preguntar a un asistente](https://nicolopez603.github.io/monetizacion-desde-argentina/#redes) · [Lectura sin conexión](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/ia/temas/redes.txt)
+
+## Dónde mirar cuando los resultados no cierran
+
+| Duda | Ir a |
+|---|---|
+| ¿Cómo se enteró el cliente? | [Reseñas de compradores estadounidenses](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/clutch-fiverr.md) · [Casos por producto](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/adquisicion-argentina.md) · [Comunidades y catálogos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/canales-de-nicho.md) |
+| ¿El video apareció en Google o en el feed? | [Search Console para perfiles sociales](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/busqueda-y-redes.md) |
+| ¿Puedo llegar a ese país mediante un anuncio? | [Google, Meta y formatos de TikTok](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/publicidad-desde-argentina.md) · [Privacidad y promoción](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/lanzamiento/privacidad-y-publicidad.md) |
+| ¿Me puede pagar la plataforma desde Argentina? | [Programas, admisión y umbrales](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/monetizacion-argentina.md) |
+| ¿De qué campaña salió la compra? | [Web, Paddle, Polar y Gumroad](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/atribucion-web.md) · [iOS y Android](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/atribucion-apps.md) · [Enlaces a pagos externos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/checkout-movil-eeuu.md) |
+| ¿Hay margen después del gasto? | [Ejemplo con sensibilidad](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/margen-por-campania.md) · [Reembolsos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/renovaciones-y-reembolsos.md) · [Diez preguntas abiertas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/cobertura-argentina.md) |
 
 ## Qué se pudo comprobar en Argentina
 
@@ -94,6 +107,630 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 Se revisaron también MP Social, affLIFT, AffiliateFix e Indie Hackers. En el material revisado para esta pregunta no se documentó una operación desde Argentina con resultados atribuibles a EE. UU. No se incorporaron las recetas o resultados de sus operadores sin ubicación local. Los anuncios, guías pagas y resultados de búsquedas sin acceso reproducible no se cuentan como confirmaciones independientes.
 
 [Cómo auditar una captura o colaboración](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/evidencia-y-colaboraciones.md) · [Automatización, restricciones y prácticas de riesgo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/automatizacion-y-riesgos.md) · [Cómo verificar un cobro](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md).
+
+---
+Archivo: redes-sociales/monetizacion-argentina.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/monetizacion-argentina.md
+
+# Qué redes admiten creadores de Argentina y cómo se llega al primer pago
+
+**Consulta de todas las fuentes el 15/12/2026.** Persona que vive, publica y declara sus datos reales en Argentina, con audiencia buscada en EE. UU. Se revisaron reglas públicas. No se operó una cuenta ni se verificó un retiro bancario individual. Las condiciones resumidas son filtros importantes, no listas exhaustivas. Cuando se indica otra fecha, corresponde a la norma, anuncio o actualización.
+
+**[Hipótesis]** Si el objetivo es financiar contenido, buscá primero dónde se acepta al creador y qué evento genera saldo. Si el objetivo es vender una app, podés aprovechar una red aunque su programa de pagos excluya al país. Medí esas [ventas por separado](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md). Una eSIM estadounidense no acredita residencia, identidad ni aceptación del programa.
+
+## Programas que mencionan a Argentina
+
+En cada fila, **[Hecho-oficial]** abarca el listado, los requisitos y el mecanismo que publica la fuente. «Sin comprobar» indica hasta dónde llegó la revisión. Los importes son umbrales del servicio, no tarifas por mil vistas ni promesas de ingreso.
+
+| Programa y fuente | Qué permite solicitar desde Argentina | Condición de pago y límite de la evidencia |
+|---|---|---|
+| [Hecho-oficial] [YouTube Partner Program](https://support.google.com/youtube/answer/13429240?hl=es) | El nivel temprano exige 500 suscriptores, tres publicaciones públicas válidas en 90 días y 3.000 horas válidas en 12 meses o 3 millones de vistas válidas de Shorts en 90 días. Habilita la solicitud para ciertas funciones de fans y Shopping. | [AdSense para YouTube en Argentina](https://support.google.com/youtube/answer/14728152?hl=es-419) lista cheque, transferencia bancaria y Hyperwallet. La transferencia electrónica local figura deshabilitada. Para una [cuenta en USD](https://support.google.com/youtube/answer/14727140?hl=es), el umbral ordinario de pago es USD 100. |
+| [Hecho-oficial] [Instagram Gifts](https://help.instagram.com/738469380549477) | Cuenta profesional, 18 años o más, al menos 500 seguidores y requisitos de contenido y pago. | USD 0,01 por estrella recibida en regalos de Reels elegibles. Sin cuenta de cobro configurada, ver el regalo no asegura recibir el ingreso. [Umbrales y plazos](https://www.facebook.com/help/instagram/217939383051653). |
+| [Hecho-oficial] [Instagram Subscriptions](https://help.instagram.com/478012211024479) | Cuenta profesional, 18 años o más, al menos 10.000 seguidores. Debe estar disponible la opción en el panel. | Ingreso por suscripciones de pago. La [ayuda de pagos](https://www.facebook.com/help/instagram/217939383051653) distingue el informe de ingresos y la constancia de remesa. Método habilitado a cada titular sin comprobar. |
+| [Hecho-oficial] [Facebook Content Monetization](https://www.facebook.com/business/help/267128784014981/) | Argentina figura para Reels públicos. Inglés y español están admitidos por separado. Un Reel multilingüe podría no monetizar. El [programa sigue por invitación](https://www.facebook.com/business/help/1049081556813520/). El formulario solo registra interés. | Alta de pagos y contenido elegible. Una reclamación de derechos puede retener parte o todo el pago. [Qué vistas pueden quedar afuera](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/facebook.md). |
+| [Hecho-oficial] [TikTok Effect Creator Rewards](https://effecthouse.tiktok.com/learn/guides/support/faq-effect-creator-rewards) | Para efectos de Effect House. Desde 18 años, insignia Gold, Platinum o Diamond, cinco efectos publicados y tres con 1.000 videos calificados cada uno. Requiere configurar datos fiscales y de pago. | La ayuda prevé pagar importes superiores a USD 10 el día 15 del mes siguiente. Si el saldo es exactamente USD 10, verificá el estado en el panel. [Acumulación y límites](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/tiktok/creator-rewards.md). |
+| [Hecho-oficial] [Snapchat Stories y Spotlight](https://help.snapchat.com/hc/en-us/articles/7012298096788-In-what-countries-and-regions-are-Snapchatters-eligible-for-a-payout) | [Por invitación](https://help.snapchat.com/hc/en-us/articles/14669003687444-About-Snapchat-s-Monetization-Program). Requiere Snap Star, 50.000 seguidores y 15.000 horas vistas en 28 días, de ellas al menos 3.000 en Spotlight. | Mínimo para retirar de USD 100. La [tabla específica de Spotlight](https://help.snapchat.com/hc/en-us/articles/7012309095060-Spotlight-Payment-Provider-Transaction-Fees) indica USD 3,95 por transferencia local a Argentina, pagadera en ARS. [Conversión y plazos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/snapchat.md). |
+| [Hecho-oficial] [Snapchat Lens Creator Rewards](https://ar.snap.com/lens-creator-rewards) | Argentina figura en los [territorios de pago de Lentes](https://help.snapchat.com/hc/en-us/articles/7012298096788-In-what-countries-and-regions-are-Snapchatters-eligible-for-a-payout). Desde 18 años. Cada lente puede participar en un solo programa a la vez. | Top Performer y Lens+ se evalúan por separado. Lens+ requiere solicitud y aprobación. No se confirmó la comisión local de cada modalidad. |
+| [Hecho-oficial] [Twitch](https://blog.twitch.tv/en/2026/05/13/monetization-for-all/) | Bits y suscripciones se ampliaron a emisores elegibles en todo el mundo. El [programa Plus](https://help.twitch.tv/s/article/plus-program?language=en_US) nombra Argentina con criterios regionales. | Para recibir dinero sigue haciendo falta ser Afiliado o Partner. [Referencia general](https://help.twitch.tv/s/article/when-am-i-getting-paid?language=en_US) de USD 50 para la mayoría de los métodos y USD 100 para giro internacional. Verificá el estado pagable y los medios ofrecidos en el panel. |
+| [Hecho-oficial] [X Original Content Rewards](https://help.x.com/en/using-x/original-content-rewards) | Plan admitido, contenido original, 500 seguidores verificados y 500.000 impresiones en Inicio de usuarios verificados en 90 días. Se excluyen las respuestas de ese requisito. Hay revisión. | Publica mínimo de USD 30 y procesamiento cada dos semanas. Para personas fuera de EE. UU. pide cuenta de pago y verificación mediante Stripe. |
+| [Hecho-oficial] [X Creator Subscriptions](https://help.x.com/en/using-x/subscriptions-creator) | [La política](https://help.x.com/en/rules-and-policies/subscriptions-policy) especifica al menos 2.000 seguidores activos con Premium, 5 millones de impresiones orgánicas en tres meses, plan admitido, cuenta activa durante al menos tres meses, publicación en los últimos 30 días y verificación. | Mínimo de USD 50, con acumulación y ajustes por reembolsos. Stripe determina elegibilidad y métodos según ubicación. La periodicidad del otro programa de X no aplica. |
+| [Hecho-oficial] [Medium Partner Program, 07/12/2026](https://help.medium.com/hc/en-us/articles/39121627791639-Medium-Partner-Program-eligibility) | Acepta residencia fiscal y banco en Argentina. Exige plan activo admitido, perfil completo, al menos un artículo publicado y edad mínima de 18 años. | [USD 10 para enviar a Stripe](https://help.medium.com/hc/en-us/articles/25267297935895-Medium-Partner-Program-payouts), con posibles mínimos adicionales de Stripe. El [alta de pagos](https://help.medium.com/hc/en-us/articles/360003928833-Set-up-payouts-with-Stripe) está prevista en todos los países del programa. |
+| [Hecho-oficial] [Apple Podcasts Subscriptions](https://podcasters.apple.com/support/904-availability-of-apple-podcasts-features) | Suscripciones disponibles en Argentina y EE. UU. Cuota del programa para el creador en Argentina de USD 19,99 anuales. | [Contrato activo, datos fiscales, banco y mínimo según territorio y moneda](https://podcasters.apple.com/support/974-payments-and-financial-reports). USD 40 es el umbral a superar para combinaciones fuera de la tabla. No se pudo comprobar la fila bancaria argentina. |
+
+**[Hecho-oficial]** El [nivel publicitario de YouTube](https://support.google.com/youtube/answer/13429240?hl=es) al corte requiere 1.000 suscriptores y una vía válida de 4.000 horas en 12 meses o 10 millones de vistas de Shorts en 90 días. [Desde el 01/02/2027](https://support.google.com/youtube/answer/12843009?hl=en) se anuncia para nuevos ingresos a anuncios y Premium el requisito de 1.000 suscriptores más 8.000 horas calificadas en 365 días o 20 millones de vistas calificadas de Shorts en 90 días. [Revisá también módulos, actividad y el reparto mensual de Shorts](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/youtube-shorts.md).
+
+## Programas que no incluiría en una proyección inicial
+
+| Programa | Qué está documentado | Decisión desde Argentina |
+|---|---|---|
+| Reddit Earn | [Hecho-oficial] [Ayuda del 05/10/2026, Supported countries](https://support.reddithelp.com/hc/en-us/articles/37760672112660-Earning-money-on-Reddit). Exige vivir en uno de los países enumerados para ganar y cobrar. Argentina no figura. La página cubre tanto Contributor Program como las vías para desarrolladores. | [Hipótesis] Usaría [los datos de alcance de comentarios](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/reddit.md) para identificar demanda sin proyectar ingresos de premios o desarrollos nativos. |
+| LinkedIn Creator Marketplace | [Hecho-oficial] [Acceso limitado](https://www.linkedin.com/help/linkedin/answer/a13930019) a miembros seleccionados en EE. UU. y Canadá. [Service Pages](https://www.linkedin.com/help/linkedin/answer/a570682) permite captar interesados y deja el pago a cargo de las partes. | [Hipótesis] Evaluá consultas comerciales y contratos propios. Que una empresa de EE. UU. sea cliente no habilita al proveedor local en el Marketplace. |
+| TikTok Shop para creadores de EE. UU. | [Hecho-oficial] La [política estadounidense](https://seller-us.tiktok.com/university/essay?knowledge_id=6939143037667118) exige que el creador esté radicado allí. | [Hipótesis] Descartá presupuestar esta afiliación con residencia exclusivamente argentina. Evaluá [ventas del producto propio](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/tiktok/shop-y-publicidad.md). |
+| Discord | [Hecho-oficial] [Server Shop y Server Subscriptions](https://creator-support.discord.com/hc/en-us/articles/10424143128343-Creator-Revenue-FAQ) exigen operador, banco e identificación de EE. UU. [Premium Apps](https://support-dev.discord.com/hc/en-us/articles/17299902720919-Premium-Apps-Payout) enumera desarrolladores de EE. UU., Reino Unido y UE. | [Hipótesis] Para una app propia, probá [soporte y participación comunitaria](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/comunidades.md). Revisá restricciones de la aplicación antes de ofrecer servicios pagos. |
+| Spotify para podcasts | [Hecho-oficial] El [Partner Program](https://support.spotify.com/ar/creators/article/spotify-partner-program/) exige domicilio legal en un mercado admitido. Argentina no figura en su tabla ni en la de [Membresías nativas](https://support.spotify.com/ar/creators/article/setting-up-subscriptions/). | [Hecho-oficial] [Open Access](https://support.spotify.com/ar/creators/article/monetizing-your-show-with-spotify-for-creators/) permite gestionar membresías en un servicio asociado como Patreon y escuchar en Spotify. [Hipótesis] Verificá el alta y retiro del [proveedor externo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md) aparte. |
+
+### Casos con evidencia insuficiente para confirmar o descartar el alta local
+
+- **[Hecho-oficial] TikTok.** [Creator Rewards para videos](https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program) exige región y país admitidos. [Cómo se calculan las recompensas](https://support.tiktok.com/en/business-and-creator/creator-rewards-program/how-rewards-work) enlaza ocho juegos de términos sin uno argentino. No declara que esa enumeración sea exhaustiva. [LIVE Gifts](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/live-gifts-on-tiktok) requiere otra habilitación geográfica y permite acumular Diamantes. La ayuda no confirma un retiro argentino ni una equivalencia fija con USD.
+- **[Hecho-oficial] KICK.** [Cinco horas acumuladas](https://help.kick.com/en/articles/12273402-how-to-become-a-kick-streamer-and-enable-subscriptions) desbloquean el nivel Streamer para suscripciones. [La guía del 29/10/2026](https://help.kick.com/en/articles/15159725-kick-payout-schedule-and-methods) exige verificar identidad, banco admitido y moneda mediante Stripe. PayPal se menciona para pagar una suscripción como espectador. No se encontró una lista específica de KICK que confirme el retiro de un streamer argentino.
+- **[Hecho-oficial] Facebook Stars.** El [anuncio de 2022](https://about.fb.com/news/2022/06/tools-helping-creators-build-businesses/), *posiblemente desactualizado*, incluye Argentina. La [guía de Meta](https://en-gb.facebook.com/business/learn/lessons/start-using-facebook-stars) pide verificar elegibilidad de la página y publica mínimos para fuera de EE. UU. de USD 25 para PayPal o banco local y USD 100 para giro internacional. La guía no garantiza todos esos medios para una cuenta argentina.
+- **[Hecho-oficial] Instagram Live.** [Badges](https://help.instagram.com/1119102301790334) exige cuenta profesional, 18 años y 10.000 seguidores, entre otros requisitos. No se confirmó en esa ayuda la disponibilidad local. La aprobación para Gifts no documenta la de Live.
+- **[Hecho-oficial] WhatsApp y Telegram.** [WhatsApp](https://faq.whatsapp.com/1371180700817474) distribuye suscripciones gradualmente entre canales seleccionados. [Telegram](https://telegram.org/tos/content-creator-rewards) delega las recompensas de creadores en Fragment y advierte que el acceso puede faltar en ciertos países. Ninguna fuente acredita por sí sola un retiro a un banco argentino.
+- **[Hipótesis]** Para [Bluesky](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/bluesky.md), [Threads](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/threads.md) y [Pinterest](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/pinterest.md) mediría tráfico hacia un destino propio. No se acreditó aquí un programa general que le pague a cualquier operador argentino por sus visualizaciones.
+
+## Cuatro decisiones que cambian al leer la letra chica
+
+### 1. Cuánto falta para cobrar regalos en Instagram
+
+**[Hecho-oficial]** La [ayuda de pagos de Instagram](https://www.facebook.com/help/instagram/217939383051653) publica para fuera de EE. UU. un mínimo de USD 100 por transferencia internacional y USD 25 por las demás vías disponibles. Acumula entre herramientas y advierte que, si no se agrega la cuenta de cobro en seis meses, se pierde el derecho a las ganancias. Los bonos tienen plazos propios. [Hipótesis] Configurá el cobro antes de abrir Gifts. El límite general no garantiza que se acumulen regalos anteriores al alta.
+
+**[Cálculo propio]** Con saldo inicial cero, solo [Gifts a USD 0,01 por estrella](https://help.instagram.com/738469380549477) y sin ajustes, hacen falta 2.500 estrellas para USD 25 y 10.000 para USD 100. Si se acumulan 4.000, el saldo sería USD 40. Supera el primero y queda USD 60 por debajo del segundo. Esto no prueba que el panel ofrezca las dos opciones, que el pago se emita ni que se acredite en USD.
+
+### 2. Qué medir si sabés programar efectos
+
+**[Hecho-oficial]** [TikTok](https://effecthouse.tiktok.com/learn/guides/support/faq-effect-creator-rewards) pide para juegos y selectores aleatorios 5.000 publicaciones únicas de video en 30 días por efecto. Cuentan videos públicos desde regiones válidas y dos usos de la misma persona en el mismo día cuentan una vez. Los efectos generados por IA están excluidos en la FAQ. Es un criterio posterior a la admisión del creador.
+
+**[Hecho-oficial]** [Snap Top Performer](https://ar.snap.com/lens-creator-rewards) pide 15.000 usuarios calificados que publiquen en los primeros 90 días. La [guía técnica de Lens Studio 4.55.1](https://developers.snap.com/lens-studio/4.55.1/references/guides/publishing/lens-creator-rewards), de una versión anterior y *posiblemente desactualizada*, define usuarios únicos y enumera a EE. UU. entre las regiones cuyos usos cuentan. Argentina aparece como sede admisible del creador y no en esa lista de uso. Confirmá la lista actual en Lens Studio antes de basar una campaña en ella.
+
+**[Hipótesis]** Guardá por separado vistas de la demo, personas que usaron el efecto y publicaciones que el panel reconoce. Evitá comparar 5.000 y 15.000 como si la dificultad fuera proporcional. Cambian la unidad, las regiones y el plazo.
+
+### 3. Cuándo un tutorial sobre pagos queda viejo
+
+**[Hecho-oficial]** La [ayuda en español del antiguo Revenue Sharing de X](https://help.x.com/es/using-x/creator-revenue-sharing) todavía muestra USD 10. [X cerró las altas de ese programa el 07/08/2026](https://help.x.com/en/using-x/original-content-rewards). Para Original Content Rewards se publican USD 30. Para [Subscriptions](https://help.x.com/en/using-x/subscriptions-creator) son USD 50.
+
+**[Hecho-oficial]** En el piloto [Video Kickstart Bonus](https://help.x.com/en/using-x/video-kickstart-bonus) sí importa la hora. Se cuentan al menos 15 videos válidos en 15 días distintos según el horario del Pacífico. Los [términos](https://legal.x.com/en/x-creator-kickstart-bonus-terms.html) fijaron el final del primer período el 14/11/2026 y dejan rondas futuras a criterio de X. No se verificó invitación argentina ni período abierto. **[Hipótesis]** Usá la zona de corte para llevar un calendario. Cambiar el reloj del emisor no modifica la regla.
+
+### 4. Cómo evaluar una vía con gasto previo
+
+**[Hecho-oficial]** [Apple Podcasts](https://podcasters.apple.com/support/5553-subscription-launch-checklist) publica 70% del precio de suscripción menos los impuestos aplicables. Sube a 85% cuando **ese suscriptor** acumula un año de servicio pago.
+
+**[Cálculo propio]** Para recuperar solo los [USD 19,99 anuales](https://podcasters.apple.com/support/904-availability-of-apple-podcasts-features) con un precio hipotético de USD 5 y reparto inicial del 70%, sin impuestos, comisiones bancarias ni otros costos, cada mes efectivamente pagado aporta USD 3,50. Cinco mensualidades aportan USD 17,50 y seis aportan USD 21. Cubrir la cuota en este ejemplo todavía no demuestra que se haya alcanzado el mínimo de transferencia.
+
+**[Hecho-oficial]** En [Medium](https://help.medium.com/hc/en-us/articles/360003928833-Set-up-payouts-with-Stripe), 180 días consecutivos de cuenta de cobro inactiva o incapaz de recibir pagos ponen en riesgo todo el saldo impago. La [política editorial](https://help.medium.com/hc/en-us/articles/31090080813591-Content-eligible-for-the-paywall-policy) excluye artículos mayormente generados por IA con escasa o nula edición, verificación o contribución humana. Distingue la asistencia para bosquejos o corrección.
+
+## Prueba mínima antes de contar el dinero
+
+**[Hipótesis]** Guardá en privado una fila por programa y período con país declarado, invitación o solicitud, aprobación, unidad remunerada, saldo estimado, saldo pagable, mínimo, entidad que ordena, moneda y método ofrecidos, pago emitido, costo y acreditación final. Anotá también rechazos y demoras. Si el servicio dice Stripe, verificá su alta específica para recibir pagos. Ese dato solo no acredita que puedas abrir una tienda propia con Stripe.
+
+**[Hipótesis]** Si hay interés de EE. UU. y la red no confirma el cobro, evaluá una oferta externa permitida por sus reglas. Si hay saldo y falta la acreditación, seguí el [control de primer cobro](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md) y confirmá con banco y contador pagador, naturaleza del ingreso, fecha, comprobante e importe. [Preguntas concretas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar) · [Volver a la guía de redes](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/README.md).
+
+---
+Archivo: redes-sociales/publicidad-desde-argentina.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/publicidad-desde-argentina.md
+
+# Publicidad desde Argentina para conseguir clientes en EE. UU.
+
+**Corte y consulta de todos los enlaces, 15/12/2026.** Para anunciantes con domicilio y cuenta publicitaria de Argentina. Se revisó documentación pública, sin entrar en cuentas, cargar tarjetas, contratar anuncios ni atribuir resultados a terceros. Las fechas adicionales indican la edición de la fuente cuando está disponible.
+
+**[Hipótesis]** Si la pregunta es si una demostración vertical vende en EE. UU., empezá por verificar si podés aislar ese país, ese formato y una compra. [Google Demand Gen](https://support.google.com/google-ads/answer/15973205?hl=en) permite aislar Shorts y [Meta](https://www.facebook.com/business/ads/meta-advantage-plus/audience) permite fijar el país como control de audiencia. En [TikTok](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/tiktok/shop-y-publicidad.md) primero hace falta comprobar el destino para esa cuenta. Si todavía no podés medir ventas o activaciones, probá [contenido sin pauta](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md) antes de pagar.
+
+## Qué podés elegir y qué falta confirmar
+
+| Producto | [Hecho-oficial] Evidencia documental | [Hipótesis] Límite y prueba local |
+|---|---|---|
+| **Google Ads para YouTube Shorts** | Google contempla [anunciantes en Argentina](https://support.google.com/google-ads/answer/2375370?hl=es-ar) y [empresas que venden a otros países](https://support.google.com/google-ads/answer/1722043?hl=en). En [Demand Gen](https://support.google.com/google-ads/answer/15973205?hl=en) se puede seleccionar únicamente YouTube Shorts en un grupo de anuncios compatible. | Es la ruta mejor documentada de esta selección para aislar ese formato y distinguir presencia de interés. Verificá país y canal en tu borrador, con el objetivo y la pieza que vas a usar. |
+| **Promocionar en YouTube Studio** | El [asistente de promociones](https://support.google.com/youtube/answer/16869935?co=GENIE.Platform%3DDesktop&hl=en) permite definir país e idioma. [YouTube](https://support.google.com/youtube/answer/12199105?hl=en) remite a Google Ads para mayor control y análisis. | No presupongas que ofrece los mismos controles de presencia o emplazamiento de Demand Gen. Separá la promoción de las recomendaciones orgánicas. |
+| **Instagram y Facebook en Meta Ads Manager** | En [Advantage+](https://www.facebook.com/business/ads/meta-advantage-plus/audience) la ubicación puede ser un control estricto. Los intereses pueden ser sugerencias que se amplían. [Meta, 30/06/2026](https://www.facebook.com/business/resources/local-advertising) describe públicos que viven, estuvieron hace poco o están de paso en la zona según el objetivo. | Seleccioná solo EE. UU. como control, verificá si hay ampliaciones y qué ubicaciones de anuncio quedan activas. Si se mezclan Feed, Stories y Reels, un promedio de campaña no mide Reels por separado. No se verificó entrega de una cuenta local. |
+| **TikTok Ads Manager** | [Argentina figura para el alta por autoservicio, noviembre de 2025](https://ads.tiktok.com/resources/help/article/available-countries-and-regions-for-ad-account-creation-in-bc?lang=en). La [matriz de mercados, junio de 2025](https://ads.tiktok.com/resources/help/article/placements-available-locations?lang=en) depende del país de registro. En el listado público en inglés no se encontró la fila de origen Argentina. La [versión en español](https://ads.tiktok.com/resources/help/article/placements-available-locations?lang=es) aclara que la tabla aplica a autoservicio y deriva a las cuentas gestionadas a su representante. | **Argentina → EE. UU. sigue sin confirmación general.** La matriz es anterior a la guía de alta. Verificá con el borrador o la consulta de lectura que se detalla abajo. |
+| **TikTok Promote** | La [guía de Promote, febrero de 2025](https://ads.tiktok.com/resources/help/article/best-practices-for-using-promote-to-drive-customer-interest-and-actions?lang=en) incluye la segmentación geográfica. | No publica en esa guía la combinación Argentina → EE. UU. Comprobá qué países ofrece la promoción de esa publicación, independientemente de Ads Manager. |
+| **TikTok Destination Links** | [TikTok, mayo de 2026](https://ads.tiktok.com/resources/help/article/about-destination-links?lang=es) incluye Argentina para clientes de comercio electrónico y no permite que quienes residen fuera de EE. UU. elijan ese mercado. | Descartá ese producto para orientar el enlace a EE. UU. desde Argentina. No extrapoles esa limitación al [enlace de perfil](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/tiktok/shop-y-publicidad.md) ni a otros anuncios. |
+
+**[Hecho-oficial]** En [Creator Marketplace de Instagram](https://secure.facebook.com/business/instagram/collaborate-with-creators?locale=es_ES), Meta menciona Argentina y EE. UU. Para anuncios entre socios pide cuentas profesionales, elegibilidad y permisos. **[Hipótesis]** Si trabajás con un creador, verificá si tu cuenta permite encontrarlo y autorizar la pieza. Acordá el uso pago por escrito y separá honorarios, derechos de uso y pauta. [Qué pedir antes de contratar](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/evidencia-y-colaboraciones.md).
+
+## Qué comprobar sin gastar
+
+**[Hipótesis]** En un borrador de una cuenta ya habilitada, sin publicar ni programar, registrá la fecha, el país real de facturación, la moneda, la zona horaria, el objetivo y el tipo de campaña. Separá **país de audiencia** (EE. UU.) de **emplazamiento** (por ejemplo, Shorts). Retirá otros países si el ensayo debe medir exclusivamente EE. UU. Verificá que esa selección siga vigente al cambiar objetivo, pieza o destino. Si el sistema exige activar una campaña para ver más, dejá el punto pendiente.
+
+### Google Ads
+
+**[Hecho-oficial]** En [Búsqueda, Display y Demand Gen](https://support.google.com/google-ads/answer/1722038?hl=en) hay opciones avanzadas. En Demand Gen la predeterminada incluye **presencia o interés**. Alguien fuera de EE. UU. que mostró interés en ese país podría entrar. **Presencia** apunta a personas que probablemente estén o suelan estar allí. La exclusión geográfica opera por presencia. Google [no garantiza precisión absoluta](https://support.google.com/google-ads/answer/6317?hl=en).
+
+**[Hipótesis]** Para un video vertical de una app, configurá *United States* y buscá *Presence* en las opciones avanzadas. En el grupo de anuncios, [Channels → Let me choose → YouTube Shorts](https://support.google.com/google-ads/answer/15973205?hl=en). Revisá si queda algún otro canal marcado. Si la combinación no está disponible, registrá la limitación. No des por hecho que las campañas de Video convencionales exponen esas opciones.
+
+### Meta
+
+**[Hipótesis]** En el conjunto de anuncios, abrí *Audience controls → Locations* y verificá que se conserve solo EE. UU. Revisá por separado a qué público se le puede mostrar el anuncio y en qué espacios se va a mostrar. Si querés evaluar una demo para Instagram, documentá si también se incluye Facebook. No uses el idioma inglés como sustituto del país. [Configuración de controles y sugerencias](https://www.facebook.com/business/ads/meta-advantage-plus/audience).
+
+### TikTok
+
+**[Hecho-oficial]** [TikTok, octubre de 2026](https://ads.tiktok.com/resources/help/article/location-targeting?lang=en) apunta a personas ubicadas o habitualmente presentes en la zona elegida. No admite excluir ubicaciones ni códigos postales. Para cuentas gestionadas, las listas de septiembre de 2026 de [TikTok Ad Network, antes Pangle](https://ads.tiktok.com/resources/help/article/available-locations-for-pangle-ads?lang=es) y [Global App Bundle](https://ads.tiktok.com/resources/help/article/available-locations-for-global-app-bundle-placement?lang=es-419) no incluyen EE. UU. entre los destinos americanos publicados. Para autoservicio remiten al país de la cuenta. Esos emplazamientos son distintos de publicar en la propia app de TikTok.
+
+**[Hecho-oficial]** El SDK oficial documenta la consulta de lectura [GET /tool/region/](https://github.com/tiktok/tiktok-business-api-sdk/blob/main/java_sdk/README.md) para obtener ubicaciones disponibles. La operación [toolRegion](https://github.com/tiktok/tiktok-business-api-sdk/blob/main/java_sdk/docs/ToolApi.md) requiere anunciante, emplazamientos, objetivo y acceso autorizado. Para consultar solo países o regiones, documenta el parámetro opcional `levelRange` con valor `TO_COUNTRY`. Para una app también admite especificar `ANDROID` o `IOS`.
+
+**[Hipótesis]** Si tu equipo ya usa la API con autorización, revisá la lista para el objetivo real y el emplazamiento de TikTok. Para una app, hacé una consulta por sistema operativo. Guardá solo el resultado agregado de si figura Estados Unidos, sin credenciales ni identificadores de cuenta. Si no tenés integración, usá el selector del grupo de anuncios. Ante discrepancias, pedí a soporte que confirme esa combinación. Ni la consulta ni el borrador prueban aprobación, entrega o ventas.
+
+## Qué presupuesto podría consumirse
+
+**[Hipótesis]** Separá presupuesto del anuncio, gasto facturado, lo que se debita del medio de pago argentino y costo total de conseguir al cliente. Todas las cifras de ejemplo son ficticias y están expresadas en USD para comparar. No se verificó una tarjeta, moneda habilitada ni precio de subasta de una cuenta local. Si el panel opera en pesos, calculá con sus límites y precios en pesos.
+
+| Plataforma | [Hecho-oficial] Regla de la plataforma | [Cálculo propio] Qué implica |
+|---|---|---|
+| TikTok Ads Manager | [Presupuestos, julio de 2026](https://ads.tiktok.com/resources/help/article/about-lifetime-budgets). Si fijás presupuesto a nivel campaña, el diario o total debe superar USD 50. A nivel de grupo, el diario debe superar USD 20. Para el total de un grupo la guía usa USD 20 por día programado. | Un grupo durante siete días tiene como mínimo total de referencia 20 × 7 = **USD 140**. Los límites de campaña y grupo se aplican en niveles distintos, no se suman como cargos. No uses esos límites para Promote. |
+| Meta Ads | [Presupuesto diario y total](https://www.facebook.com/business/ads/pricing). Un día puede consumir hasta 75% más que el promedio diario. En la semana no supera siete veces ese presupuesto. Existe presupuesto total para toda la duración. | Con USD 10 diarios constantes, hasta **USD 17,50** un día y **USD 70** en la semana. |
+| Google Ads | [Límites de gasto](https://support.google.com/google-ads/answer/10486637?hl=en). En la mayoría de las campañas con promedio diario, el límite de facturación diario es el doble y el mensual es 30,4 veces ese valor. Hay excepciones y reglas particulares si se cambia el presupuesto. | Con USD 10 diarios sin cambios durante el mes completo, hasta **USD 20** un día y **USD 304** en el mes en las campañas alcanzadas. |
+
+**[Hecho-oficial]** Google también ofrece [presupuesto total para campañas nuevas compatibles](https://support.google.com/google-ads/answer/10486938?hl=en), incluidas Demand Gen y determinadas modalidades de YouTube. El período mínimo es de tres días. No hay tope diario bajo esta opción y no se puede migrar una campaña existente de promedio diario a presupuesto total. **[Hipótesis]** Si la pérdida máxima admitida es fija, revisá el total antes de crear la campaña. Para Meta y Google no se comprobó un mínimo monetario universal aplicable a todo objetivo y cuenta argentina.
+
+**[Hecho-oficial]** En el apartado [Anunciantes en Argentina](https://support.google.com/google-ads/answer/2375370?hl=es-ar), Google describe deducciones según el régimen fiscal para pagos mediante Banelco o PagoMisCuentas antes de acreditar el saldo. **[Hipótesis]** No extrapoles esa mecánica a tarjetas ni a otras redes. Antes de definir el presupuesto, comprobá qué método ofrece efectivamente tu cuenta y qué importe acredita. Confirmá con un contador qué cargos son costo, cuáles podrían computarse y qué comprobante requiere cada uno. [Preguntas para llevar](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+## Cómo saber si la campaña llegó al destino
+
+| Red | [Hecho-oficial] Qué informa | [Hipótesis] Error que conviene evitar |
+|---|---|---|
+| TikTok | [Campaign Reach, febrero de 2025](https://ads.tiktok.com/resources/help/article/analyze-post-campaign-audience-insights-data) agrega por defecto toda la cuenta. Permite filtrar campaña, grupo o anuncio, seleccionar país y exportar. | No confundas la audiencia potencial con los resultados de la campaña. Filtrá antes de exportar. |
+| Meta | El [desglose por país de Insights](https://developers.facebook.com/docs/marketing-api/insights/breakdowns/) usa señales como ciudad de origen, ciudad actual y lugares habituales de acceso a Meta. | No interpretes ese país como domicilio fiscal, país de la tarjeta o presencia física garantizada en el instante de la compra. |
+| Google | [Targeted locations](https://support.google.com/google-ads/answer/2453994?hl=en) muestra lo que elegiste. *Matched locations* puede mezclar ubicación física e interés. La [vista de ubicación del usuario de la API](https://developers.google.com/google-ads/api/fields/v26/user_location_view) agrupa por país de ubicación física estimada y condición de segmentación. | No atribuyas ventas por país usando solo el informe de coincidencias. Si segmentás los datos, puede haber varias filas del mismo país. |
+| YouTube | Las horas y suscriptores obtenidos mediante anuncios no cuentan para los umbrales del programa de socios. [YouTube distingue las Follow-on Views](https://support.google.com/youtube/answer/12199105?hl=en), reproducciones orgánicas posteriores que sí cuentan para la elegibilidad y cuya métrica está disponible en promociones de crecimiento de audiencia. | Evitá financiar una campaña para completar los requisitos con horas pagadas. Medí las vistas orgánicas posteriores por separado y consultá la [regla vigente del programa](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/youtube-shorts.md). |
+
+**[Hipótesis]** Usá un enlace distinto por red y campaña. Compará el mismo período, moneda, zona horaria y definición de venta. Contrastá el resultado publicitario con sesiones desde EE. UU., activaciones y compradores nuevos netos con país de facturación estadounidense. Si dos redes se atribuyen el mismo pedido, contalo una vez en el negocio. Si no se puede adjudicar, dejalo sin atribución. No cargues datos de clientes en el repositorio ni en los enlaces.
+
+**[Cálculo propio]** Una campaña ficticia cuesta USD 60 en anuncios más USD 30 de producción atribuible. Hay cinco pedidos, uno se reintegra y uno de los restantes corresponde a otro país. Si los tres restantes son clientes nuevos de EE. UU., el gasto de pauta por comprador estadounidense es 60 / 3 = **USD 20**. Incluyendo producción, el costo es 90 / 3 = **USD 30**. Con margen por primera compra de USD 24 antes de adquisición, el resultado atribuible de esos tres clientes menos todo el gasto es 3 × 24 − 90 = **−USD 18**. Este cálculo conservador excluye el margen del pedido de otro país. No mide utilidad global ni cuánto se habría vendido sin anuncios.
+
+**[Hipótesis]** Repetí solo si el resultado se sostiene con otros anuncios y el margen cubre el costo dentro del plazo elegido. Si hay alcance sin visitas, revisá la promesa y el enlace. Si hay visitas sin activación, revisá la experiencia al llegar. Si hay compras, pero cada una consume más margen del que aporta, frená el aumento de presupuesto. Para cambiar la conclusión sobre TikTok harían falta el destino seleccionable para un anunciante argentino, la aprobación y un informe de entrega del mismo grupo. Para reclamar rentabilidad también harían falta compras deduplicadas, costos y devoluciones.
+
+[Comparador de campañas](https://nicolopez603.github.io/monetizacion-desde-argentina/alcance.html) · [Prueba de 30 días](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md) · [Registro privado de pruebas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/plantilla.md) · [Volver a redes](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/README.md)
+
+---
+Archivo: redes-sociales/canales-de-nicho.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/canales-de-nicho.md
+
+# Cómo llegar a compradores de EE. UU. en comunidades y catálogos de software
+
+**Consulta y cálculos del 15/12/2026.** Esta fecha se aplica a todas las filas y secciones. Las fechas adicionales identifican actualizaciones de las fuentes. Se revisaron reglas públicas para operar desde Argentina. No se hicieron altas, publicaciones, instalaciones ni cobros. Los ejemplos son ficticios y no estiman la probabilidad de vender.
+
+**[Hipótesis]** Empezá donde se pueda comprobar que alguien resolvió una tarea. Si el comprador ya busca complementos para una herramienta, vale la pena probar su catálogo. Si todavía no sabés si el problema existe, probá primero una demo en una comunidad que permita compartirla. La elección depende también de quién autoriza la compra.
+
+| Si ya tenés… | Primera prueba sugerida [Hipótesis] | Dato que justifica seguir [Hipótesis] |
+|---|---|---|
+| Una app para una empresa que compra por Microsoft | [Marketplace](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/canales-de-nicho.md#microsoft-marketplace) con la opción de contacto si corresponde | Consultas de empresas de EE. UU. que confirman la necesidad y cómo compran. |
+| Un complemento de Sheets o Docs | [Google Workspace](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/canales-de-nicho.md#google-workspace-marketplace) | Instalación completada y primera tarea exitosa en la misma organización. |
+| Un proyecto abierto con usuarios | [GitHub Sponsors](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/canales-de-nicho.md#github-sponsors) | Aportes atribuibles a la documentación o a la demo. El país puede quedar sin identificar. |
+| Una integración con GitHub ya instalada en equipos | [GitHub Marketplace](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/canales-de-nicho.md#github-marketplace) | Compras y renovaciones, con condiciones de giro compatibles con el negocio. |
+| Un programa listo para probar | [Show HN o Product Hunt](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/canales-de-nicho.md#show-hn-y-product-hunt) | Usuarios que terminan la tarea y vuelven, o empresas que piden probarlo con sus datos. |
+| Conocimiento especializado para un oficio | [Substack Notes](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/canales-de-nicho.md#substack-notes) y un boletín gratuito | Lectores que prueban la herramienta y compradores con país identificable. |
+
+## Microsoft Marketplace
+
+**[Hecho-oficial]** [Países de los editores, 16/04/2026](https://learn.microsoft.com/en-us/partner-center/marketplace-offers/supported-countries-regions). Argentina figura entre los países de residencia legal admitidos para las empresas que publican. El [alta en Partner Center, 28/10/2026](https://learn.microsoft.com/en-us/partner-center/account-settings/create-account) requiere inscripción de la organización en Microsoft AI Cloud Partner Program y verificación. Un correo corporativo por sí solo es insuficiente. No se pudo confirmar si una persona humana sin sociedad, con documentación de monotributo, supera todo el proceso.
+
+| Modalidad | Qué incluye y qué exige |
+|---|---|
+| Contact me | [Hecho-oficial] [Opciones de SaaS, 23/07/2026](https://learn.microsoft.com/en-us/partner-center/marketplace-offers/plan-saas-offer). La consulta llega a Referrals en Partner Center. La modalidad no exige integración técnica de compra. El editor gestiona la operación comercial, factura y cobro. Persisten el alta y la revisión de la oferta. |
+| Sell through Microsoft | [Hecho-oficial] [Requisitos de integración](https://learn.microsoft.com/en-us/partner-center/marketplace-offers/plan-saas-offer). Microsoft gestiona la transacción. El proveedor sostiene la infraestructura, la autenticación, la página de activación y las API de gestión de suscripciones. Para que el SaaS esté listado y pueda comprarse dentro del portal de Azure, la [política 1000.1](https://learn.microsoft.com/en-us/legal/marketplace/certification-policies) exige que se base principalmente en Azure. Revisá los escenarios admitidos antes de diseñar la integración. |
+| Elegir el mercado | [Hecho-oficial] En [Pricing and availability → Edit markets](https://learn.microsoft.com/en-us/partner-center/marketplace-offers/create-new-saas-offer-plans) se eligen los mercados de cada plan. [EE. UU. figura como US y USD](https://learn.microsoft.com/en-us/partner-center/marketplace-offers/marketplace-geo-availability-currencies). La geografía de compra se define por la dirección de facturación. El plan puede ser público o privado. |
+
+**[Hecho-oficial]** [Publicación y tarifa](https://learn.microsoft.com/en-us/partner-center/marketplace-offers/marketplace-faq-publisher-guide). Publicar es gratuito. La tarifa estándar es 3% para compras que se procesan en Marketplace. La [tabla de pagos](https://learn.microsoft.com/en-us/partner-center/marketplace-offers/payment-thresholds-methods-timeframes) indica un umbral de USD 50 y marca Argentina como admitida para Microsoft Marketplace y PayPal. El [perfil de retiro](https://learn.microsoft.com/en-us/partner-center/marketplace-offers/payout-faq) determina las opciones y la moneda disponibles. No se verificó acreditación en USD en un banco argentino.
+
+**[Hipótesis] Cómo comprobar una venta de EE. UU.** Ejemplo de un SaaS que arma presupuestos para contratistas. Primero verificá si la empresa compra por Microsoft o prefiere una propuesta directa. Si la plataforma procesa la venta, revisá tres registros por separado.
+
+1. **[Hecho-oficial]** En [Marketplace Insights](https://learn.microsoft.com/en-us/partner-center/insights/insights-dashboard), *Geographical spread* permite ver visitas, visitantes únicos y acciones por país. *Campaign* identifica campañas mediante OCID y parámetros UTM. Un clic con consentimiento es un paso de la consulta.
+2. **[Hecho-oficial]** En [Earnings, 03/03/2026](https://learn.microsoft.com/en-us/partner-center/earnings/earnings-marketplace), revisá `customerCountry`, `OrderId`, `earningId`, `transactionType` y `earningAmountUSD`. Hay compras, reembolsos, reversos y contracargos. `paymentId` permite asociar transacciones con un pago. [Algunos ajustes no llevan OrderId](https://learn.microsoft.com/en-us/partner-center/marketplace-offers/payout-faq).
+3. **[Hipótesis]** Conciliá el pago con la [acreditación bancaria](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md). Si el archivo no vincula una compra con una visita concreta, informá por separado el tráfico de la campaña y las ventas estadounidenses del período. Si el contrato se cerró por fuera mediante *Contact me*, usá la documentación de esa venta.
+
+## Google Workspace Marketplace
+
+**[Hecho-oficial]** [Publicación, 03/09/2026](https://developers.google.com/workspace/marketplace/how-to-publish). Para distribuir una integración a usuarios externos se necesita una ficha pública y revisión de Google. Puede requerir revisión de OAuth. Elegí con cuidado la visibilidad inicial porque la decisión entre pública y privada queda fija al publicar.
+
+**[Hecho-oficial]** [Distribución, 03/09/2026](https://developers.google.com/workspace/marketplace/create-listing). Si se desmarca *All Regions*, las personas cuya IP queda fuera de las regiones elegidas pierden acceso por buscador y reciben un error incluso con el enlace directo. Hay que incluir el idioma correspondiente. La [política de la tienda, 28/08/2025](https://developers.google.com/workspace/marketplace/terms/policies) prohíbe manipular la posición mediante instalaciones, reseñas o calificaciones incentivadas.
+
+**[Hipótesis]** Si desde Argentina falla el enlace que recibe un cliente estadounidense, revisá primero las regiones habilitadas y si el administrador permite la instalación. Para entender dónde hay demanda, mantené las regiones que realmente podés atender y compará resultados por país. Restringir acceso no prueba una mejora de posición en EE. UU.
+
+**[Hecho-oficial]** La [analítica del catálogo, 03/09/2026](https://developers.google.com/workspace/marketplace/use-analytics) permite activar GA4 para ver procedencia geográfica, origen del tráfico y eventos de instalación. En la categoría `workspace_MARKETPLACE` aparecen `START_INSTALL` y `FINISH_INSTALL`. El SDK separa dominios, puestos habilitados e instalaciones individuales. La documentación también contempla conectar un servidor de licencias o facturación. No se identificó allí una garantía de cobro para un editor argentino.
+
+**[Cálculo propio]** Si una misma cohorte de prueba registra 40 inicios y 24 finalizaciones, 24 ÷ 40 = **60%** de finalizaciones por inicio. Una instalación administrada por una empresa con 80 usuarios habilitados puede representar un dominio y 80 puestos. Para afirmar que hubo una compra todavía falta el pedido. Si los eventos no son de la misma cohorte, se repiten o cruzan el cierre del período, informá los conteos por separado.
+
+## GitHub Sponsors
+
+**[Hecho-oficial]** [Regiones, condiciones y comisiones](https://docs.github.com/es/sponsors/getting-started-with-github-sponsors/about-github-sponsors). Argentina está admitida para recibir patrocinios por contribuciones a proyectos abiertos. Cuentan también documentación, diseño y clasificación de incidencias. GitHub no cobra comisión por aportes de cuentas personales y cobra hasta 6% por aportes de cuentas de organización. La distinción depende de quién patrocina.
+
+**[Hecho-oficial]** En el [alta personal](https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/setting-up-github-sponsors-for-your-personal-account) se elige cuenta bancaria mediante Stripe Connect o una entidad intermediaria admitida (*fiscal host*). Para la opción bancaria deben coincidir la región de residencia y la de la cuenta. Los [términos, apartados 3.3 y 3.5](https://docs.github.com/en/site-policy/github-terms/github-sponsors-additional-terms) prevén 60 días desde el primer patrocinio para el pago inicial, con condiciones según método. Para Stripe Connect indican el día 22, sujeto a variaciones y posibles mínimos transfronterizos. El mínimo de USD 100 que aparece para ACH o giro no debe aplicarse automáticamente a Connect. Puede haber conversión a moneda local.
+
+**[Hecho-oficial] Cómo medir el origen del aporte.** El [informe de patrocinios](https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/viewing-your-sponsors-and-sponsorships) admite parámetros con prefijo `metadata_` en el enlace del perfil. En la exportación queda la clave sin ese prefijo en la columna de metadatos. Para claves y valores se admiten letras y números, guiones y guiones bajos, sin espacios. La documentación indica que los caracteres inválidos pueden producir un error 404.
+
+**[Hipótesis]** Al enlace válido del perfil agregale `?metadata_campaign=docs_en` desde la documentación y `?metadata_campaign=demo_en` desde la demo, si la URL no tiene parámetros previos. Compará aportes por campaña y cancelaciones. No incluyas datos del aportante. La etiqueta identifica el enlace usado y puede circular fuera del canal. Si el país sigue sin conocerse, registralo como desconocido.
+
+**[Hecho-oficial]** El [panel Traffic del repositorio](https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-traffic-to-a-repository) muestra visitantes y clones completos de los últimos 14 días, sitios de referencia y contenido popular. Usa UTC. **[Hipótesis]** Guardá cortes semanales sin sumar visitantes únicos de ventanas superpuestas. Un clon no prueba uso recurrente ni identifica al patrocinador.
+
+## GitHub Marketplace
+
+**[Hecho-oficial]** Para una app con plan pago, los [requisitos publicados](https://docs.github.com/en/apps/github-marketplace/creating-apps-for-github-marketplace/requirements-for-listing-an-app) señalan como mínimo de referencia 100 instalaciones para una GitHub App o 200 usuarios para una OAuth App. Exigen gestionar eventos de compra, cambios de plan, bajas y pruebas. La [verificación de la organización](https://docs.github.com/en/apps/github-marketplace/github-marketplace-overview/applying-for-publisher-verification-for-your-organization) incluye contacto, dominio y doble factor. Si ofrecés una versión paga fuera de la tienda y la ficha gratuita ya cumple los requisitos de una app paga, GitHub exige al menos un plan pago en Marketplace.
+
+**[Hecho-oficial] Hay dos referencias de pago a conciliar.** El [acuerdo del desarrollador, apartados 6.1 a 6.4](https://docs.github.com/en/site-policy/github-terms/github-marketplace-developer-agreement) identifica a GitHub como *merchant of record* de compras dentro de la tienda, asigna al desarrollador 95% del precio en USD antes de posibles retenciones y prevé la primera remesa dentro de los 90 días posteriores a completar el registro. La [ayuda operativa](https://docs.github.com/en/apps/github-marketplace/selling-your-app-on-github-marketplace/receiving-payment-for-app-purchases) indica un mínimo mensual de USD 500 de ingresos y pago electrónico al cierre del mes siguiente. No se verificó cómo combinan ambos criterios en el primer giro ni la admisión de una cuenta bancaria argentina para esta tienda.
+
+**[Cálculo propio]** Con un precio ilustrativo de USD 29, descontando únicamente la [tarifa estándar de Microsoft](https://learn.microsoft.com/en-us/partner-center/marketplace-offers/marketplace-faq-publisher-guide), quedan USD 28,13 por compra. Con el [reparto de GitHub](https://docs.github.com/en/site-policy/github-terms/github-marketplace-developer-agreement), USD 27,55. Para alcanzar aritméticamente USD 50 y USD 500 sobre esos saldos se necesitan, respectivamente, 2 y 19 ventas en el mismo mes. Si GitHub computara el mínimo sobre el bruto, bastarían 18. Son escenarios sin impuestos, retenciones, reembolsos, infraestructura, giros ni saldo previo. No predicen el día del pago ni suponen que la misma app califica en ambas tiendas.
+
+**[Hipótesis]** Antes de invertir en la integración, pedí por escrito cuál es la base del mínimo, qué ocurre con los meses que no llegan, cuándo sale el primer pago y qué banco y moneda admiten. La elegibilidad argentina de Sponsors no se transfiere a Marketplace.
+
+## Show HN y Product Hunt
+
+| Decisión | Regla verificada |
+|---|---|
+| Publicar una herramienta en Hacker News | [Hecho-oficial] [Show HN](https://news.ycombinator.com/showhn.html) pide un trabajo propio, sustantivo y listo para probar, idealmente sin registro. Una página de espera no califica. El título empieza con `Show HN`. Aparece primero en *shownew* y requiere un umbral de puntos para pasar a *show*. |
+| Pedir ayuda para el lanzamiento | [Hecho-oficial] Las [reglas generales de HN](https://news.ycombinator.com/newsguidelines.html) rechazan solicitar votos, comentarios o envíos, automatizar publicaciones y usar texto generado. En comentarios también rechazan texto editado por IA. El uso principal de la cuenta no debe ser promocional. |
+| Preparar Product Hunt | [Hecho-oficial] La [guía de lanzamiento](https://help.producthunt.com/en/articles/17734646-8-launch-faq-and-myths) admite publicar gratis el producto propio con cuenta personal y correo verificado. La [regla de antigüedad](https://help.producthunt.com/en/articles/771527-personal-account-vs-company-account) indica una semana. La [ayuda de acceso](https://help.producthunt.com/en/articles/481909-how-can-i-get-access-to-post) también menciona acceso anticipado por suscribirse al boletín. Comprobá si el botón de envío está habilitado. |
+| Conseguir portada | [Hecho-oficial] Los [criterios editoriales](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines) excluyen, entre otros, plantillas, cursos, libros y listas de espera sin acceso inmediato de la selección destacada. [Pedir o incentivar votos](https://help.producthunt.com/en/articles/484935-can-i-ask-my-community-friends-family-to-upvote-a-product) puede bajar la posición o quitar el producto de portada. |
+
+**[Cálculo propio]** Product Hunt programa a las [00:01 del Pacífico](https://help.producthunt.com/en/articles/17734646-8-launch-faq-and-myths). Con las zonas [IANA](https://www.iana.org/time-zones) `America/Los_Angeles` y `America/Argentina/Buenos_Aires`, eso equivale a las 04:01 de Argentina el 15/06/2026 y a las 05:01 el 15/12/2026. Es el inicio del lanzamiento, sin evidencia de que sea la mejor hora para vender.
+
+**[Hipótesis]** Mostrá cómo convertir un archivo de muestra en un reporte usable y medí cuántos completan la conversión y vuelven con otro archivo. Redactá personalmente tus aportes a HN. Evitá lanzar en los dos sitios el mismo día si no distinguís el origen. No se verificó un filtro orgánico de EE. UU. ni un pago al autor por lanzamiento en estas comunidades. Para decidir si funciona en Argentina faltan compras atribuibles. Una posición alta o un enlace entrante son resultados intermedios.
+
+## Substack Notes
+
+**[Hecho-oficial]** [Notes, 25/11/2026](https://support.substack.com/hc/en-us/articles/14564821756308-Getting-started-on-Substack-Notes) admite publicaciones breves, imágenes y enlaces. [Seguir un perfil, 10/09/2026](https://support.substack.com/hc/en-us/articles/18261513315348-How-does-following-work-on-Substack) da acceso a actividad en el feed y por sí solo no genera suscripción por correo. En la [guía de métricas, 11/10/2026](https://support.substack.com/hc/en-us/articles/5320347155860-A-guide-to-Substack-metrics), *Network → Substack App* agrupa altas desde Notes, Chat y tablas de posiciones. Ese grupo no permite atribuir todas las altas a una nota.
+
+**[Hecho-oficial]** [Substack, 01/10/2026](https://support.substack.com/hc/en-us/articles/360041314672-Are-there-any-countries-or-geographies-where-payments-aren-t-supported-on-Substack) admite publicaciones gratuitas desde cualquier lugar. Para activar suscripciones pagas remite a la [lista de Stripe](https://stripe.com/global), donde no figura Argentina para abrir una cuenta directa de pagos. No se confirmó el alta local de suscripciones nativas. La cuenta conectada de GitHub Sponsors cumple otra función.
+
+**[Hipótesis]** Si publicás una guía en inglés para un oficio, ofrecé una muestra útil en Notes y otra en un [feed temático de Bluesky](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/bluesky.md). Usá enlaces diferenciados a la misma demo, conservá el precio y registrá altas voluntarias, primeras tareas y compras por país. Compará por separado las conversiones que provienen del boletín. Si alguien paga por un producto externo, registralo como venta de ese producto.
+
+## Qué decidir después de la prueba
+
+**[Hipótesis]** Si la ficha tiene visitas de EE. UU. y pocas instalaciones, revisá acceso, permisos y compatibilidad. Si hay instalaciones sin uso, probá una primera tarea más simple. Con uso repetido sin compras, verificá quién decide el gasto. Para ampliar presupuesto exigí compras netas atribuibles y un [primer cobro conciliado](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md). Ante datos incompletos dejá el origen como desconocido en el [registro de la prueba](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md).
+
+**[Hipótesis]** Antes de tratar un patrocinio como donación o exportación, revisá si hay contraprestación. Para una tienda, identificá quién vende y quién remite. Contrastá los calendarios de pago con [las reglas cambiarias](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md) y [la facturación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/facturacion-mor.md). Confirmalo con un contador y Comercio Exterior del banco. [Preguntas para llevar](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+---
+Archivo: redes-sociales/busqueda-y-redes.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/busqueda-y-redes.md
+
+# Cómo saber si encuentran tus videos en Google desde EE. UU.
+
+**Corte y consulta de las fuentes del capítulo, 15/12/2026.** [Hipótesis] Si una persona publica desde Argentina y quiere vender una app en EE. UU., conviene abrir una segunda vía de descubrimiento. Mostrá cómo resolver una búsqueda real en una página y en un video. Medí por separado las apariciones en Google, en la red, en el sitio y en la caja. La documentación es general. No se verificó ninguna cuenta particular.
+
+## Una medición que se pierde si se activa tarde
+
+**[Hecho-oficial]** Google permite [agregar propiedades de plataforma](https://support.google.com/webmasters/answer/17148418) para **Instagram, TikTok, X y YouTube**. Verificá cada cuenta o canal por separado. [El historial disponible empieza con la verificación](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms) y puede haber días de espera hasta ver resultados. La vista predeterminada de 28 días no reconstruye un mes de actividad anterior.
+
+**[Hecho-oficial]** El [informe de plataformas](https://support.google.com/webmasters/answer/17148418) cubre superficies de Google. Incluso abrir un video en el reproductor de Google puede contar como clic. Para conocer las reproducciones que llegaron desde «Para ti» hay que ir al panel de la red. [Guía de comparación de propiedades sociales](https://developers.google.com/search/docs/monitor-debug/analyze-social-video-content).
+
+| Pregunta | Fuente y lectura | Qué guardar en privado |
+|---|---|---|
+| ¿Qué buscan en EE. UU.? | [Hecho-oficial] [Google Trends](https://support.google.com/trends/answer/4365533) trabaja con una muestra normalizada por tiempo y lugar. La escala de 0 a 100 expresa interés relativo. | [Hipótesis] Compará dos frases en un mismo gráfico con EE. UU., fechas y tipo de búsqueda iguales. Un pico no implica más compras. |
+| ¿Encuentran mi video en Google? | [Hecho-oficial] En [Search Console](https://support.google.com/webmasters/answer/17148418), elegí Agregar propiedad, la plataforma y el perfil. Verificá la titularidad. | [Hipótesis] En Rendimiento seleccioná el país Estados Unidos y una superficie. Tomá clics e impresiones por URL en días completos, desde que ambas propiedades tengan datos. |
+| ¿Lo descubren dentro de la red? | [Hipótesis] Tomá el informe propio de la pieza y registrá si mide personas, vistas o seguidores. Ejemplos para [TikTok](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/tiktok/algoritmo-y-dispositivo.md) e [Instagram](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/instagram.md). | [Hipótesis] Conservá la unidad y el intervalo. No sumes las vistas a los clics de Google. Pueden incluir a la misma persona. |
+| ¿Compran el producto? | [Hipótesis] Usá una [ruta atribuible](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/atribucion-web.md) y verificá la venta contra el procesador. | [Hipótesis] Separá país de la búsqueda, sesión, tienda y facturación. Un enlace de perfil compartido entre piezas mide el perfil. Sin un dato de unión, dejá la venta sin asignar. |
+
+## Cómo cambia la lectura con IA
+
+- **[Hecho-oficial] 01/12/2026.** [Google anunció](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) clics y CTR además de impresiones en informes de IA generativa, también para propiedades de plataforma. La tarjeta de grupos de consultas tiene despliegue gradual. Una agrupación automática por marca tampoco acredita que los usuarios de dos cuentas sean distintos.
+- **[Hecho-oficial]** El [informe de búsqueda generativa](https://support.google.com/webmasters/answer/16984139) incluye AI Overviews y AI Mode. Excluye la app Gemini. Permite separar el país de origen de la búsqueda y puede faltar si la exposición es insuficiente. No mide respuestas de ChatGPT, Grok ni Claude.
+- **[Cálculo propio]** En una misma propiedad, con idénticas fechas, país, tipo, filtros y agrupación, 120 clics generales de los cuales 18 aparecen en IA dan 18 ÷ 120 = 15 % del total. El total sigue siendo 120. La [referencia de la API](https://developers.google.com/webmaster-tools/v1/searchanalytics/query) especifica que la vista general incluye las funciones generativas. Son clics, sin deduplicación de personas.
+
+### Para quien ya consulta la API
+
+**[Hecho-oficial] 09/12/2026.** [Google incorporó propiedades sociales y el parámetro de IA](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms). El alta se hace en la interfaz. Usá la propiedad exacta devuelta por [sites.list](https://developers.google.com/webmaster-tools/v1/sites/list), que puede comenzar con `sc-creator-profile:`. La [referencia de searchanalytics.query](https://developers.google.com/webmaster-tools/v1/searchanalytics/query) admite acceso de lectura, fechas inclusivas en hora del Pacífico, filtro de país de tres letras y devolución de las filas principales. No garantiza una lista exhaustiva de URLs.
+
+**[Hipótesis]** Ejemplo de cuerpo de consulta para una propiedad ya verificada antes del 1 de diciembre. Cambiá las fechas para cubrir días completos con datos. Se validó la estructura JSON localmente, sin consultar una propiedad real ni requerir credenciales.
+
+```json
+{
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-07",
+  "type": "web",
+  "scope": "overall",
+  "dimensions": ["page"],
+  "dimensionFilterGroups": [
+    {"filters": [{"dimension": "country", "operator": "equals", "expression": "USA"}]}
+  ]
+}
+```
+
+**[Hipótesis]** Repetí con `"scope": "generativeAi"`. Para el total del país, hacé otra consulta sin la dimensión de página. Compará cada total con su equivalente. No sumes las primeras filas para estimar todo el país. **[Hecho-oficial]** Con el alcance generativo [no hay posición media ni detalle por consulta individual](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms). El gráfico de grupos de consultas de Insights es otra vista.
+
+## Qué publicar si se opera desde Argentina
+
+**[Hipótesis]** Supongamos una app de presupuestos. Compará *estimate template* con *driveway cleaning estimate* en EE. UU. Probá la frase que mejor represente la tarea paga, aun si tiene menor interés. En la página mostrá cómo cargar superficie en pies cuadrados, costos editables en USD y un PDF ficticio. En el video hacé la misma tarea. Ofrecé un ejemplo descargable. Evitá asumir que se sabe el precio de un servicio por estado.
+
+- **[Hecho-oficial]** Google usa [el contenido visible para detectar el idioma](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites). Recomienda URLs separadas y enlaces visibles entre versiones. Los dominios de país suelen ser una señal geográfica fuerte. [Hipótesis] Empezá con una URL en inglés accesible desde cualquier lugar. No migres de dominio solo por la IP de quien publica.
+- **[Hecho-oficial]** Cuando haya versiones regionales genuinas, [las referencias de idioma y región deben incluir la propia página y las variantes recíprocas](https://developers.google.com/search/docs/specialty/international/localized-versions). [Hipótesis] Una sola versión inglesa no necesita copias por estado.
+- **[Hecho-oficial]** Google incluye en sus [políticas contra spam](https://developers.google.com/search/docs/essentials/spam-policies) las páginas puerta y el contenido masivo sin valor generado para manipular posiciones. [Hipótesis] Evitá clonar páginas por ciudad. Diferenciá la demo con una prueba original y datos reproducibles, en línea con la [guía de búsqueda con IA](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide).
+
+**[Hipótesis]** Si hay impresiones de EE. UU. y pocos clics, contrastá la promesa del título con el resultado. Si aparecen clics en Google sin sesiones propias, comprobá si el destino era el video. Si hay visitas pero ninguna primera tarea terminada, revisá la página antes de invertir en tráfico. [Prueba de 30 días](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md) · [Atribución en las tiendas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/atribucion-apps.md).
+
+---
+Archivo: redes-sociales/atribucion-web.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/atribucion-web.md
+
+# Del video a la compra de un SaaS o descargable en EE. UU.
+
+**Consulta del 15/12/2026.** [Hipótesis] Para decidir si repetir una campaña desde Argentina, elegí una sola regla comercial y conciliá los pedidos. Pregunta de ejemplo: ¿cuánto dejaron en 30 días los clientes nuevos de EE. UU. que llegaron desde una demo? Los plazos del ejemplo son una decisión de medición. No fijan el momento de facturación ni el inicio del plazo cambiario. [Cobros y documentación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md).
+
+## Cuatro registros suficientes para empezar
+
+| Registro | Ejemplo ficticio | Qué prueba |
+|---|---|---|
+| Pieza | `demo_b03`, enlace desde un tutorial, sin pauta | [Hipótesis] Mide esa pieza solo si el enlace es exclusivo. Un enlace de biografía compartido mide el perfil o la campaña. |
+| Sesión | Campaña `oficios_us`, geografía estimada US, primera cotización exportada | [Hecho-oficial] [Google Analytics aproxima el lugar según el tráfico](https://support.google.com/analytics/answer/9268042?hl=es). [Hipótesis] El nombre de la campaña expresa la intención del anunciante. Ninguno acredita país de facturación. |
+| Pedido | Referencia interna opaca, compra aprobada, importe sin impuesto de venta, país de facturación US si consta, primera compra o renovación | [Hipótesis] La venta se cuenta una vez contra el sistema de cobros. Si solo conocés el país del revendedor, dejá el del comprador pendiente. |
+| Liquidación | Lote, pedidos, ajustes, retenciones, gastos, saldo, giro y acreditación | [Hipótesis] El lote se reconcilia por importes y referencias. Puede reunir ventas de muchos países y campañas. [Primera acreditación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md). |
+
+### Desde el enlace
+
+**[Hecho-oficial]** Las [etiquetas de campaña](https://support.google.com/analytics/answer/10917952?hl=es) distinguen mayúsculas. [GA4 asocia cada sesión a una fuente o campaña](https://support.google.com/analytics/answer/11242841?hl=es). Cambiar los parámetros a mitad de una sesión no inicia automáticamente otra. Las [políticas de Google](https://support.google.com/analytics/answer/6366371?hl=en) excluyen datos que permitan identificar a una persona, también en rutas y parámetros.
+
+**[Hipótesis]** Usá etiquetas públicas legibles. Este ejemplo ficticio no transmite datos ni hace falta visitarlo.
+
+```text
+https://example.com/estimate?utm_source=youtube&utm_medium=organic_social&utm_campaign=oficios_us&utm_content=demo_b03
+```
+
+1. **[Hipótesis]** Abrí el recorrido de prueba desde el navegador integrado de la red y después desde escritorio. Comprobá redirección, idioma, precio, formulario, activación y paso al pago. Si una pantalla pierde la referencia, guardá «sin atribuir» antes de corregirla. Registrá en qué paso se perdió.
+2. **[Hipótesis]** En el sitio aceptá una lista acotada de campañas. Vinculá una referencia interna a la compra al crear el pago. Un parámetro modificable por el visitante no valida el importe, el plan ni el derecho a cobrar una comisión. No copies la URL completa ni el contenido de formularios a la plataforma de analítica.
+3. **[Hipótesis]** Fijá con anticipación una regla, por ejemplo el último enlace elegible dentro de siete días para la primera compra. Si el ciclo B2B tarda meses, elegí un plazo acorde y conservá la primera consulta por separado. Mostrá también el origen declarado y las ventas sin origen. La suma de ventas únicas entre campañas más las no atribuidas debe cerrar contra pedidos netos del mismo universo.
+4. **[Hipótesis]** Antes de pagar anuncios, probá los estados de la tabla siguiente con datos ficticios o el entorno de prueba permitido. No hagas autocompras para simular demanda. Si el producto es móvil, revisá [la atribución de tienda](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/atribucion-apps.md) y [las condiciones del enlace de pago](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/checkout-movil-eeuu.md).
+
+## Qué registrar en cada proveedor
+
+| Plataforma | Qué documenta | Qué comprobar en la integración |
+|---|---|---|
+| Paddle Billing | [Hecho-oficial] [custom_data](https://developer.paddle.com/api-reference/about/custom-data/) de Paddle.js llega a la transacción y, con ítems recurrentes, a la suscripción. [transaction.completed](https://developer.paddle.com/webhooks/transactions/transaction-completed/) sigue al estado pagado. | [Hipótesis] Conservá una referencia de campaña en el pedido. El evento de pago y el de finalización pueden pertenecer a una sola venta. Una renovación puede heredar la campaña inicial y seguir siendo una renovación. |
+| Polar | [Hecho-oficial] Los [metadatos del checkout](https://polar.sh/docs/api-reference/checkouts/create-session) pasan al pedido o suscripción. [order.created](https://polar.sh/docs/api-reference/webhooks/order.created) puede llegar pendiente. [order.paid](https://polar.sh/docs/api-reference/2026-10/order_paid) acredita pago procesado y muestra campos de facturación y reembolsos. [order.updated](https://polar.sh/docs/api-reference/webhooks/order.updated) abarca devoluciones totales o parciales. | [Hipótesis] Revisá la versión del esquema y separá compra, alta, cambio y renovación. Una orden gratuita o de prueba no cuenta como dólar cobrado. Si el reembolso del pedido se informa acumulado, actualizá el saldo en lugar de volver a restar el total en cada aviso. |
+| Gumroad | [Hecho-oficial] En [UTM Link Tracking](https://gumroad.com/help/article/74-the-analytics-dashboard) el enlace creado en el panel atribuye compras durante siete días. Para una página de producto cuenta ese producto. Para perfil, suscripción o publicación pueden contar otros productos. | [Hipótesis] Si medís una plantilla, usá su página. Si comparás contra GA4 o un registro propio, anotá ventana y alcance de cada uno. No atribuyas todas las compras del perfil a la plantilla. |
+
+**[Hecho-oficial]** En Paddle un [mismo evento puede repetirse y llegar fuera de orden](https://developer.paddle.com/webhooks/about/how-webhooks-work/). La clave de duplicados es `event_id`. `occurred_at` permite ordenar los hechos. La mayoría de los reembolsos reales pasa por [un estado pendiente de aprobación](https://developer.paddle.com/webhooks/adjustments/adjustment-created/). **[Hipótesis]** Separá el evento de la operación. Dos eventos distintos pueden describir el mismo pedido. Conservá los ajustes pendientes aparte y, si hay contradicción, conciliá contra el estado del proveedor.
+
+**[Hecho-oficial]** Para [evitar compras duplicadas en Analytics](https://support.google.com/analytics/answer/12313109?hl=es), asigná un `transaction_id` único por pedido. Una cadena vacía puede combinar compras distintas. **[Hipótesis]** Verificá los totales contra el proveedor aunque el panel deduplique bien. [Renovaciones, reintentos y bajas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/renovaciones-y-reembolsos.md).
+
+### Pruebas de aceptación sin dinero
+
+**[Cálculo propio]** Ejemplo en USD antes de comisiones. Todos los cobros son del mismo comprador estadounidense, salvo la última fila. Cada fila incluye lo acumulado hasta ese momento. Se excluyen ventas sin país de esta columna de EE. UU.
+
+| Hecho simulado | Pedidos de EE. UU. con saldo positivo | Compradores nuevos netos de EE. UU. | Ventas netas de devoluciones de EE. UU. |
+|---|---:|---:|---:|
+| Se abre la página de gracias antes de confirmar el pago | 0 | 0 | 0 |
+| Se confirma una compra por 30 y se repite el aviso | 1 | 1 | 30 |
+| Se pide la devolución de 10, todavía pendiente | 1 | 1 | 30 |
+| Se aprueban esos 10, luego llega un aviso de pago anterior | 1 | 1 | 20 |
+| Se procesa una renovación por 30 | 2 | 1 | 50 |
+| Se devuelve la renovación completa | 1 | 1 | 20 |
+| Llega otro pedido por 15 sin país ni campaña | 1 | 1 | 20 |
+
+**[Cálculo propio]** En el último corte quedan USD 35 globales, USD 20 atribuidos a EE. UU. y USD 15 sin país. Quien compre dos veces cuenta una vez como comprador. Si se devolvieran también los USD 20, ese cliente quedaría fuera del recuento neto, con su costo de captación todavía registrado.
+
+## Antes de activar un píxel, subir contactos o grabar sesiones
+
+**[Hecho-oficial]** La [Ley argentina 25.326, arts. 4 a 6, 9 a 12 y 25](https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/actualizacion) aborda calidad, consentimiento y sus excepciones, información, seguridad, confidencialidad, cesión, transferencias y tratamiento por cuenta de terceros. EE. UU. no figura en la [lista argentina de destinos adecuados](https://www.argentina.gob.ar/transferencias-internacionales) consultada. Para transferencias alcanzadas, la AAIP detalla excepciones, consentimiento expreso y mecanismos de protección.
+
+**[Hecho-oficial] 25/11/2026.** La [Resolución AAIP 188/2026, arts. 1 y 2](https://www.boletinoficial.gob.ar/detalleAviso/primera/350736/20261125?anexos=1) aprobó modelos del Convenio 108 para relaciones entre responsables, entre responsable y encargado y entre encargados, con vigencia desde la publicación. [Texto oficial](https://www.argentina.gob.ar/normativa/nacional/norma-432523/texto). La mera existencia de un modelo no demuestra que el contrato del proveedor lo incorpore.
+
+**[Hipótesis]** Para una primera medición, preferí totales por campaña. Antes de transmitir datos individuales, documentá qué datos salen, desde dónde y hacia quién, en qué país los procesan o consultan, para qué finalidad y cuándo se borran. Revisá formularios, soporte, CRM, analítica y subcontratistas. Excluí campos de pago y datos sensibles. Un nombre comercial estadounidense no determina por sí solo el recorrido de los datos.
+
+**[Hipótesis] Preguntas para asesoramiento jurídico.** ¿Qué entidad define el uso y cuál actúa por encargo? ¿Hay una transferencia desde Argentina alcanzada por la ley? ¿Qué base y mecanismo la cubren? ¿El acuerdo particular requiere aprobación o trámite? ¿Qué hay que informar, bloquear o eliminar si se retira el consentimiento? Revisá también [promoción y privacidad en el mercado estadounidense](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/lanzamiento/privacidad-y-publicidad.md). Para bases fiscales y fecha del cobro, confirmalo con un contador y Comercio Exterior del banco.
+
+[Comparar el margen de las campañas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/margen-por-campania.md) · [Volver a la guía](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/README.md).
+
+---
+Archivo: redes-sociales/atribucion-apps.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/atribucion-apps.md
+
+# Apps desde Argentina · qué publicación trajo compradores de EE. UU.
+
+**Corte y consulta de todas las fuentes, 15/12/2026.** Guía para una app con compras o suscripciones facturadas por App Store o Google Play. Se revisó documentación pública. Los números son ficticios. No se operaron cuentas ni se efectuaron compras.
+
+**[Hipótesis]** Hay dos pruebas distintas. Para saber si alguien en EE. UU. puede ver el precio y suscribirse, usá los entornos oficiales de prueba. Para saber si un video consiguió clientes, observá la campaña en producción, el territorio que informa la tienda, los primeros pagos y las devoluciones. El [experimento de 30 días](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md) puede terminar antes de que venzan las pruebas gratis.
+
+## Probar la experiencia estadounidense desde Argentina
+
+| Plataforma | Prueba sin cobrarle a un cliente | Qué mirar |
+|---|---|---|
+| iOS | [Hecho-oficial] En [App Store Connect](https://developer.apple.com/help/app-store-connect/test-in-app-purchases/manage-sandbox-apple-account-settings/) seleccioná Estados Unidos en el país de la cuenta **Sandbox**, guardá y volvé a iniciar sesión con esa cuenta de prueba en el dispositivo. [Sandbox](https://developer.apple.com/help/app-store-connect/test-in-app-purchases/overview-of-testing-in-sandbox) permite simular compras y acelerar renovaciones sin cargos. | [Hipótesis] Revisá precio, período y renovación. Probá una compra interrumpida y verificá que el servidor distinga el entorno de prueba. |
+| Android | [Hecho-oficial] Registrá una cuenta como *license tester* en Play Console. Con esa cuenta, [Play Billing Lab](https://developer.android.com/google/play/billing/test/regions-and-promos) permite elegir el país de prueba desde cualquier ubicación. Seleccioná EE. UU. y usá las [tarjetas de prueba de aprobación y rechazo](https://developer.android.com/google/play/billing/test/subscriptions?hl=en). Dejá desactivados los pagos reales. | [Hipótesis] Revisá moneda, oferta disponible, primer pago rechazado y recuperación. Comprobá que ninguna operación de prueba llegue al tablero de ventas. |
+
+**[Hipótesis]** Si falla la oferta en el entorno estadounidense, revisá la configuración del plan antes de invertir en pauta. Una prueba exitosa no comprueba alcance, aceptación de la cuenta comercial ni [retiro al banco argentino](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/tiendas-moviles.md).
+
+## Un enlace por variante que puedas distinguir
+
+**[Hipótesis]** Un equipo en Argentina publica dos demos en inglés sobre cómo presupuestar un trabajo. Identificá los enlaces como `igoficiosa` e `igoficiosb`. Si todos los videos comparten el mismo enlace de perfil, atribuile las visitas al perfil. Una fecha coincidente no identifica qué video vio cada comprador.
+
+**[Hecho-oficial]** En [App Store Connect → Analytics → Acquisition → Campaigns](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/) generá el enlace cuando la app ya tenga datos de Analytics. El parámetro `pt` identifica la cuenta de desarrollador y se obtiene al generar el primer enlace. El parámetro `ct` identifica la campaña y admite hasta 30 caracteres. Conservá la URL generada. La ruta `/us/` admite redirección a la tienda local del visitante.
+
+**[Hecho-oficial]** Google recomienda [Play Campaign URL Builder para anuncios de Android](https://support.google.com/analytics/answer/10917952?hl=en). La [guía de Google Play Juegos para PC](https://developer.android.com/games/playgames/user-acquisition?hl=es-419) ilustra el formato de parámetros codificados dentro de `referrer` y lo relaciona con Android móvil. Las reglas de conservación específicas de PC no se trasladan al teléfono.
+
+**[Hipótesis]** Este ejemplo en Python 3 permite comprobar la codificación del enlace Android sin acceder a ninguna cuenta. Reemplazá el paquete ficticio por el real antes de distribuirlo. Probá también la cadena de redirecciones desde el navegador integrado en la red.
+
+```python
+from urllib.parse import urlencode, urlsplit, parse_qs
+
+for variante in ("a", "b"):
+    etiquetas = {
+        "utm_source": "instagram",
+        "utm_medium": "organic_social",
+        "utm_campaign": "igoficios" + variante,
+    }
+    params = {"id": "com.example.oficios", "referrer": urlencode(etiquetas)}
+    url = "https://play.google.com/store/apps/details?" + urlencode(params)
+    recibido = parse_qs(urlsplit(url).query)["referrer"][0]
+    assert parse_qs(recibido) == {k: [v] for k, v in etiquetas.items()}
+    print(url)
+```
+
+**[Hipótesis]** La prueba local comprueba que los tres parámetros sobreviven a la codificación. Para comprobar la entrega, instalá desde Play en un entorno de prueba y contrastá la campaña recuperada con la esperada. Si falla ese paso, no asignes las ventas de esa instalación a la variante.
+
+**[Hecho-oficial]** Si necesitás que las capturas de la ficha coincidan con la demo, [Apple](https://developer.apple.com/help/app-store-connect/create-custom-product-pages/configure-multiple-product-page-versions/) y [Google](https://support.google.com/googleplay/android-developer/answer/9867158?hl=en) permiten crear fichas personalizadas con enlaces propios. En Play, `listing` selecciona una ficha. [Hipótesis] Primero compará los videos con la misma ficha. Después conservá el video y probá otra ficha. Si cambiás ambos a la vez, solo podés evaluar el conjunto.
+
+## Qué cuenta cada tienda
+
+| Paso | iOS | Android |
+|---|---|---|
+| Clic y descarga | [Hecho-oficial] [Apple](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/) cuenta la primera descarga dentro de las 24 horas de usar el enlace. Entre varios enlaces de campaña en la ventana, el más reciente recibe el crédito por ventas posteriores. Una [nueva descarga manual](https://developer.apple.com/help/app-store-connect-analytics/acquisition/acquisition/) restablece la fuente para eventos siguientes. | [Hecho-oficial] Desde junio de 2026, en [Listing conversion analysis](https://support.google.com/googleplay/android-developer/answer/9859173?hl=en) predominan los clics de usuarios únicos en instalar, abrir o prerregistrarse. Para adquisiciones completadas usá *Grow users*, *Statistics* o exportaciones. Separá usuarios nuevos de los que vuelven. |
+| Falta una campaña | [Hecho-oficial] Para [ver la campaña](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/) deben pasar al menos 24 horas y cinco usuarios distintos deben descargar por primera vez. Además, cada métrica necesita alcanzar cinco en el período elegido. | [Hecho-oficial] En [Play Console](https://support.google.com/googleplay/android-developer/answer/9859173?hl=en) filtrá por *Ads and referrals* para ver la fuente UTM. Podés desglosar por campaña. Un segmento pequeño puede quedar en *Other*. |
+| País | [Hecho-oficial] El [país de la venta](https://developer.apple.com/help/app-store-connect/reference/reporting/financial-report-fields) depende de la tienda de la cuenta Apple del comprador. | [Hecho-oficial] En [adquisición](https://support.google.com/googleplay/android-developer/answer/9859173?hl=en) se usa el país de registro de la cuenta Google. En [suscripciones](https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2), `regionCode` informa el país de facturación al otorgarla. La [orden](https://developers.google.com/android-publisher/api-ref/rest/v3/orders) tiene su propio `buyerAddress.buyerCountry`. |
+
+**[Hipótesis]** Etiquetá por separado «tienda US», «facturación US» y «sesión web de EE. UU.». No deduzcas domicilio ni lugar físico de una cuenta. Cuando el cruce campaña × territorio queda oculto, ampliá el intervalo o agrupá variantes para la próxima ronda. Conservá «sin desglose» en la medición original.
+
+## Separar la prueba gratis, el primer pago y las renovaciones
+
+### App Store
+
+1. **[Hecho-oficial]** En [Subscriptions](https://developer.apple.com/help/app-store-connect-analytics/monetization/subscriptions), la tasa de paso a pago usa las pruebas **terminadas**. El [informe detallado de eventos](https://developer.apple.com/documentation/analytics-reports/subscription-event.md) incluye campaña, territorio y tipo de evento. Permite distinguir inicios, conversiones y renovaciones agregadas. La columna de campaña falta en la versión estándar. Los datos diarios pueden tardar hasta tres días en completarse.
+2. **[Hecho-oficial]** En [App Store Purchases](https://developer.apple.com/documentation/analytics-reports/app-store-purchase.md), una cuenta que pagó puede aparecer en varias filas. Los usuarios pagadores no se suman entre filas. La fecha de descarga puede quedar vacía si pasaron más de 30 días. El [informe detallado](https://developer.apple.com/documentation/analytics-reports/privacy.md) aplica umbrales y agrega ruido estadístico incluso a las cifras de ventas e ingresos. [Hipótesis] Usá esa vista para comparar tendencias. Para cerrar el mes, conciliá con el [informe financiero por territorio, ventas y devoluciones](https://developer.apple.com/help/app-store-connect/reference/reporting/financial-report-fields).
+3. **[Hecho-oficial]** El [Subscriber ID](https://developer.apple.com/help/app-store-connect/reference/reporting/subscriber-report) puede reiniciarse después de cancelar todas las suscripciones y pasar 180 días sin volver, o por una transferencia de app. Si la app tiene cuentas propias, el UUID opcional [appAccountToken](https://developer.apple.com/documentation/appstoreserverapi/appaccounttoken.md) se devuelve en la información de compra y renovación. [Hipótesis] Mantenelo en el sistema privado de compras. No equivale a `ct` ni permite recuperar por sí solo el video de origen.
+
+### Google Play
+
+1. **[Hecho-oficial]** [Install Referrer](https://developer.android.com/google/play/installreferrer/library) proporciona la referencia y las marcas de tiempo del clic y del inicio de la instalación. Google recomienda consultarlo una sola vez al primer arranque y cerrar la conexión. El dato está disponible por 90 días y puede cambiar al reinstalar. [Hipótesis] Esa duración no define la ventana comercial para atribuir ventas. Conservá solo etiquetas válidas y registrá por separado «sin referencia» y «servicio no disponible».
+2. **[Hecho-oficial]** Al recibir una [notificación de suscripción](https://developer.android.com/google/play/billing/lifecycle/subscriptions), obtené el estado con `purchases.subscriptionsv2.get` desde el servidor. La [respuesta](https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2) identifica pruebas técnicas con `testPurchase`, puede incluir un identificador de cuenta ofuscado y trae el último pedido exitoso por ítem cuando corresponde. Un cambio de plan puede vincularse con la compra previa mediante `linkedPurchaseToken`.
+3. **[Hecho-oficial]** En [Orders](https://developers.google.com/android-publisher/api-ref/rest/v3/orders), revisá fase gratuita, importe, estado y devoluciones totales o parciales. Los [informes financieros](https://support.google.com/googleplay/android-developer/answer/2482017?hl=en) separan cargos, devoluciones y comisiones. [Hipótesis] Actualizá la misma orden ante notificaciones repetidas y conservá el historial de pedidos. El último pedido exitoso no alcanza para reconstruir toda la vida de la suscripción.
+
+### Regla de medición con datos ficticios
+
+**[Hipótesis]** En una app Android con cuentas propias y una sola suscripción, guardá la campaña válida al activar la cuenta, si tu implementación y permisos lo permiten. Definí antes de empezar el plazo de observación desde la activación. Contá una cuenta una vez si su primer pago confirmado corresponde a EE. UU. y conserva un importe positivo tras las devoluciones al corte. Una renovación suma ingresos de esa cuenta. Una compra sin vínculo con la campaña sigue en el total general. Excluí pruebas técnicas. Si el cruce solo existe en informes agregados, informá esa limitación y evitá asignar compras individuales.
+
+**[Cálculo propio]** Supongamos que se pudieron vincular todas las cuentas de una variante y que el gasto atribuible fue de USD 90. Las cuentas se activaron en la misma semana, con pruebas iniciadas en distintos días. Se confirmó el país de facturación de las compras. Es un corte preliminar hasta que venzan todas las pruebas. Las renovaciones corresponden a dos compradores que conservaron su primer pago.
+
+| Dato ficticio | Resultado |
+|---|---|
+| 12 pruebas iniciadas, 4 aún vigentes | 8 terminadas |
+| 4 primeros pagos de las 8 terminadas | 50% de conversión bruta de pruebas terminadas |
+| 1 de esos primeros pagos se devolvió por completo | 3 compradores nuevos netos al corte |
+| 2 renovaciones adicionales | 6 cargos en total antes del reembolso |
+| Costo por comprador nuevo neto | USD 90 ÷ 3 = **USD 30** |
+
+**[Cálculo propio]** Dividir USD 90 por seis cargos daría USD 15 por cargo. Ese importe es un 50% menor que el costo por comprador nuevo neto. [Comparador de campañas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/docs/alcance.html) · [Prueba del primer cobro](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md).
+
+## Privacidad y pauta
+
+**[Hecho-oficial]** Para anuncios compatibles, [AdAttributionKit](https://developer.apple.com/app-store/ad-attribution/) distingue instalación hasta 30 días después de un clic o hasta 24 horas después de una impresión apta sin clic. Son ventanas distintas de los enlaces de campaña de Analytics. AdAttributionKit por sí solo no requiere el permiso de seguimiento. [Apple](https://developer.apple.com/support/user-privacy-and-data-use/) exige autorización ATT para rastrear según su definición o acceder al identificador publicitario desde iOS 14.5 y prohíbe generar huellas para identificar dispositivos. [Google Play](https://support.google.com/googleplay/android-developer/answer/10787469?hl=en) exige reflejar también las prácticas de los SDK de terceros en la declaración de seguridad de datos.
+
+**[Hipótesis]** Nunca pongas correos, identificadores de cuenta o tokens de compra en los enlaces públicos. No sumes instalaciones que se adjudican la tienda y la red publicitaria. Si hay clics pero faltan descargas comprobables, revisá la ficha y la medición. Si hay altas y falta el primer pago, revisá oferta y facturación. Repetí la variante cuando el costo por comprador y el margen sigan cerrando tras renovaciones y devoluciones. Si no podés separar compradores nuevos por campaña, mantené abierta la decisión de aumentar el gasto.
+
+---
+Archivo: experimentos/margen-por-campania.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/margen-por-campania.md
+
+# Cuánto deja cada campaña después de captar compradores
+
+**[Hipótesis] 15/12/2026.** El costo por comprador sirve para comparar dos opciones si los clientes dejan un margen parecido en el mismo plazo. Si los planes, las renovaciones o los costos cambian, conviene calcular por separado lo que deja cada grupo.
+
+[Comparador sin conexión](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/docs/alcance.html) · [Prueba de 30 días](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md) · [Conciliar pedidos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/atribucion-web.md). Para abrir desde GitHub, descargá el HTML con **Download raw file** y abrilo localmente. El botón **Vaciar** borra los ejemplos. No compartas el CSV con datos reales.
+
+## Qué cargar
+
+**[Hipótesis]** Tomá dos grupos de compradores nuevos con país de facturación de EE. UU. y el mismo tiempo transcurrido desde su primer pago. Por ejemplo, para cubrir los primeros 30 días de cada cliente, esperá a que también el último los haya cumplido. Si faltan devoluciones por resolver o el seguimiento es más corto, marcá la comparación como preliminar.
+
+| Campo | Cómo calcular el total del grupo en USD |
+|---|---|
+| Ventas sin impuestos | Sumá lo cobrado por pedidos únicos después de descuentos y antes de restar comisiones, devoluciones y costos. Separá los impuestos indirectos que no son venta propia. Incluí renovaciones del mismo grupo dentro del plazo. |
+| Devoluciones y disputas perdidas | Restá el principal efectivamente revertido de esas mismas ventas, sin impuestos ni doble deducción. Un caso pendiente se prueba como escenario de riesgo aparte. |
+| Comisiones netas | Incluí las del proveedor, los cargos por disputas y los costos de procesamiento menos reintegros efectivos. Si ya partís del saldo neto, reconstruí el bruto antes de usar el modelo. [Qué devuelve cada proveedor](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/renovaciones-y-reembolsos.md). |
+| Entrega y uso | Sumá los costos que varían al servir a ese grupo. Por ejemplo minutos de audio, uso de modelos, soporte facturado o almacenamiento. Incluí consumos de compradores que después pidieron devolución. |
+| Captación | Sumá pauta, pago al creador, producción y gastos comerciales atribuibles a esa campaña. Para un único contrato repartido entre varias, documentá el reparto. Contá el tiempo de manera consistente. |
+| Compradores nuevos netos | Contá personas o empresas únicas adquiridas en el período que conserven un importe positivo. Una segunda compra no suma un comprador nuevo. Los reembolsados por completo salen del denominador, pero sus costos quedan. |
+
+**[Hipótesis]** Cero significa que se midió y fue cero. Dejá un campo vacío si se desconoce. Si falta país y solo hay totales globales, llevá esa comparación por separado. Si existe una campaña exclusivamente estadounidense sin desglose del gasto, indicá que se cargó todo el costo a los clientes de EE. UU. Evitá compararla con gastos prorrateados sin advertirlo.
+
+## La opción con compradores más baratos puede dejar menos
+
+**[Cálculo propio] 15/12/2026.** Ejemplo ficticio precargado en el simulador, continuación del [ensayo de alcance](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md). Supone clientes con distinto gasto medio, una ventana idéntica y costos de captación distintos.
+
+| Métrica | Campaña A | Campaña B |
+|---|---:|---:|
+| Vistas de EE. UU. estimadas | 4.000 | 6.000 |
+| Compradores nuevos netos | 6 | 3 |
+| Captación en USD | 90 | 120 |
+| Costo por comprador en USD | 15 | 40 |
+| Ventas del grupo en USD | 180 | 300 |
+| Devoluciones y disputas perdidas en USD | 20 | 15 |
+| Comisiones netas en USD | 12 | 18 |
+| Entrega y uso en USD | 28 | 47 |
+| Contribución antes de captación en USD | 120 | 220 |
+| Contribución previa por comprador en USD | 20 | 73,33 |
+| **Contribución después de captación en USD** | **30** | **100** |
+
+**[Cálculo propio]** A deja 180 − 20 − 12 − 28 − 90 = 30. B deja 300 − 15 − 18 − 47 − 120 = 100. B cuesta USD 25 más por comprador y deja USD 70 más en total. Todavía faltan costos fijos, impuestos propios, financiación, diferencias de cambio y retiro. El simulador opera en centavos y redondea por comprador al final. Para dividir usa el número de compradores nuevos netos. Con cero compradores, el costo por comprador queda sin definir y la pérdida total se puede calcular si se conocen los importes.
+
+### Prueba de sensibilidad
+
+**[Cálculo propio]** Si B sufriera una reversión adicional de USD 70 con todos los demás importes fijos, ambas dejarían USD 30. Si fuera de USD 80, B dejaría USD 20. En una devolución real hay que recalcular las comisiones, los cargos y los compradores que quedaron con saldo positivo. [Ciclo de cobro](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/renovaciones-y-reembolsos.md).
+
+**[Hipótesis]** Antes de duplicar presupuesto, repetí el ensayo y calculá el resultado sin el cliente que más aportó, manteniendo la inversión en captación. Si cambia el orden, explicá cuánto depende la decisión de una sola compra. Para una suscripción anual, separá lo ya cobrado del costo de prestar el resto del año. No proyectes futuras renovaciones como dinero disponible. Si importa el flujo de caja, cerrá también la [conciliación bancaria](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md).
+
+---
+Archivo: casos/adquisicion-argentina.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/adquisicion-argentina.md
+
+# Desde Argentina a EE. UU. · cómo se consiguió al cliente y qué se sabe del precio
+
+**Corte del 15/12/2026.** Se buscaron encargos reseñados por el comprador y datos de apps separados por mercado. Cuando existe una oficina en Argentina y otra en el exterior, se distingue el caso histórico con equipo local documentado de las campañas posteriores de ubicación incierta. Los ejemplos no constituyen una muestra de éxito ni una tabla de precios recomendados.
+
+## Qué canal probar según lo que se vende
+
+| Oferta | Mejor prueba localizada | Decisión de bajo costo |
+|---|---|---|
+| Edición de anuncios o miniaturas | [Autorreportado] [Dos ofertas de profesionales que dicen vivir en Argentina](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/clutch-fiverr.md), consultadas el 15/12/2026. Hay reseñas de clientes de EE. UU. y encargos en la banda de hasta USD 50. Uno de los pedidos figura cancelado pese a recibir la nota máxima. | [Hipótesis] Mostrá una entrega terminada y definí cuántas revisiones incluye el precio. Calculá cuánto tiempo puede llevar cada pedido con ese techo de precio. |
+| Desarrollo web o provisión de personal técnico | [Autorreportado] [Dos compradores estadounidenses de Devthion](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/clutch-fiverr.md), reseñas del 07/08/2025. Uno combina búsqueda y directorio. El otro, recomendación y directorio. | [Hipótesis] Armá una página para un solo problema con una demo en inglés. Preguntá por separado cómo te conocieron y qué miraron antes de contratarte. |
+| App para público general | [Secundario] [Google, 08/09/2015](https://blog.google/products/admob/admob-helps-etermax-crack-global-games/), *posiblemente desactualizado*. Ubicaba al equipo de Trivia Crack en Buenos Aires y al 60% de sus jugadores en EE. UU. | [Hipótesis] Probá una versión adaptada a situaciones del mercado y medí activaciones y compras por territorio. El caso tiene escala y antigüedad excepcionales. |
+
+## Qué puede dejar un encargo chico
+
+[Hecho-oficial] [Fiverr, ganancias](https://help.fiverr.com/hc/es/articles/9234443621137-Tu-p%C3%A1gina-de-ganancias), consulta 15/12/2026. Para un pedido completado, el profesional recibe el 80% del importe de compra, incluidos extras y propinas. La plataforma separa ingresos en proceso de liberación de saldo disponible.
+
+[Cálculo propio] 15/12/2026. Para conocer el límite de la oferta usamos un **pedido ficticio** de USD 50 completado, sin devolución, extras ni gastos adicionales. Al profesional le corresponderían USD 50 × 0,80 = USD 40 en plataforma. No conocemos el monto del pedido real. No se descuentan costos de retiro, gastos, cambio ni impuestos.
+
+| Horas totales del ejemplo | Ingreso por hora antes de otros costos |
+|---|---:|
+| 1 hora | USD 40 |
+| 2 horas | USD 20 |
+| 4 horas | USD 10 |
+
+[Hipótesis] Sumá el tiempo de propuestas que no cerraron, llamadas, preparación, edición y cambios. Si buscás obtener USD 20 por hora antes de otros gastos, el pedido del ejemplo admite hasta dos horas en total. Si el precio real fuera menor, ese tiempo también bajaría. Guardá la [conciliación privada](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md). Para la facturación y el tratamiento impositivo, confirmalo con un [contador](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md).
+
+## Un antecedente de una app con equipo en Buenos Aires
+
+[Secundario] [The Next Web, 27/11/2014](https://thenextweb.com/news/latin-american-mobile-game-trivia-crack-conquered-us-market), *posiblemente desactualizado*. En la etapa de expansión de Trivia Crack a EE. UU., los 80 integrantes trabajaban en las mismas oficinas de Buenos Aires. [Autorreportado] En la misma entrevista, el fundador describe cómo la comunidad proponía y calificaba preguntas, lo que les permitía incorporar temas específicos de cada país y de actualidad.
+
+[Secundario] [Google, 08/09/2015](https://blog.google/products/admob/admob-helps-etermax-crack-global-games/), *posiblemente desactualizado*. El 60% informado corresponde a jugadores. No consta qué proporción de compradores procedía de EE. UU. ni cuánto pagaban. Google promocionaba su acuerdo comercial con la empresa para monetizar la app con anuncios.
+
+[Hecho-oficial] Al 15/12/2026, [etermax](https://mcp.etermax.com/about) declara oficinas en distintos países. [Hipótesis] Por eso usamos solo el antecedente con equipo en Buenos Aires documentado. Descartamos campañas posteriores sin evidencia del lugar de operación. No corresponde cruzar ventas de una versión paga con descargas de otra ni atribuir el ingreso de un trimestre a una campaña de otro período.
+
+## Cómo generar evidencia mejor en una prueba propia
+
+[Hipótesis] 15/12/2026. Aplicá estas preguntas al [protocolo de 30 días](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md). Mantené los identificadores y los importes de terceros fuera del repositorio.
+
+1. **Para servicios**, registrá por separado el primer contacto, el lugar donde validaron tu trabajo, la propuesta aceptada, el pedido completado y el dinero disponible. Preguntá *How did you first hear about us?* y después *What did you check before deciding?* Si alguien cita Google y un directorio, anotá una venta con dos contactos.
+2. **Para una app**, elegí una sola ficha de tienda. Probá una demostración genérica y otra que resuelva una situación concreta del comprador estadounidense. Por ejemplo, para una app de presupuestos de pintura, usá medidas en pies cuadrados y precios de demostración en USD. Mantené estable la oferta y diferenciá los enlaces de campaña.
+3. **Antes de invertir**, compará para el mismo producto, país y período las primeras acciones completadas y los compradores nuevos después de devoluciones. Separá la pauta de lo orgánico. Una mejora repetida en el costo por comprador con margen suficiente justificaría ampliar la prueba. Si solo mejoran las descargas, revisá dónde se pierden los usuarios.
+
+[Hipótesis] Queda pendiente un caso con operación local demostrada, fuente de tráfico, comprador estadounidense, cargo conciliado y retiro argentino de la misma venta digital. El [registro de métricas conectadas a procesadores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/latam-verificados.md) permite contrastar montos de varios proyectos, pero no completa por sí solo esa cadena.
+
+---
+Archivo: foros/clutch-fiverr.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/clutch-fiverr.md
+
+# Clutch y Fiverr · qué cuenta quien contrató desde EE. UU.
+
+**Consulta del 15/12/2026.** Para buscar la primera venta sirve mirar el otro lado del mostrador. ¿Quién pidió el trabajo, por qué canal encontró al proveedor y qué recibió? Se seleccionaron fichas públicas que vinculan una operación declarada en Argentina con un cliente identificado en EE. UU. No se verificó la residencia fiscal de nadie, la ubicación de cada computadora ni el dinero recibido. Ninguna reseña se clasifica como [Verificado por pago].
+
+## Servicios acotados para creadores
+
+[Hecho-oficial] [Fiverr, ubicación de la cuenta](https://help.fiverr.com/hc/en-us/articles/360010558598-Creating-editing-your-freelancer-profile), consulta 15/12/2026. El país del perfil de quien ofrece el servicio se determina inicialmente al registrarse. Se puede solicitar una corrección. Para los dos ejemplos siguientes también se exigió que la descripción indicara que la persona vive o trabaja en Argentina. El país al lado de una reseña identifica al perfil del cliente. Su domicilio de facturación queda sin verificar.
+
+[Hecho-oficial] [Fiverr, condiciones para publicar reseñas](https://help.fiverr.com/hc/en-us/articles/47050730700561-Leaving-and-managing-reviews-on-Fiverr), consulta 15/12/2026. Algunos pedidos cancelados admiten opiniones. La plataforma indica que los identifica con una etiqueta. Leer la etiqueta importa incluso si la calificación es excelente.
+
+| Oferta y evidencia del comprador | Observación | Límite |
+|---|---|---|
+| [Autorreportado] [Edición de anuncios para Facebook](https://www.fiverr.com/andresrosales/edit-your-social-media-ads) · 15/12/2026 | El editor se declara radicado en Argentina. En una versión pública indexada aproximadamente cinco meses antes de la consulta se ven dos reseñas de EE. UU. Una menciona tres videos entregados. La otra muestra **cinco estrellas y la marca «Order Canceled»**. Ambas están en la franja de hasta USD 50. | El tope de una banda es distinto del precio exacto. La segunda reseña describe un cambio de planes del cliente. No corresponde contar dos ventas efectivamente cobradas ni inferir el rendimiento publicitario de los videos. |
+| [Autorreportado] [Miniaturas de deportes para YouTube](https://www.fiverr.com/aroncorredor/design-your-high-quality-sports-youtube-thumbnail) · 15/12/2026 | El diseñador declara vivir en Argentina. En la versión indexada aproximadamente seis meses antes de la consulta se ven dos reseñas de EE. UU. en la franja de hasta USD 50. Figuran duraciones de dos días y un día. | Ambas reseñas indicaban una antigüedad aproximada de un año en esa versión. No se conoce la fecha exacta. La duración de la orden no mide cuánto tardó en conseguir un cliente, las horas trabajadas ni el día del retiro. |
+
+[Autorreportado] 15/12/2026. Una lectura más reciente del [mismo servicio de edición](https://www.fiverr.com/andresrosales/edit-your-social-media-ads) mostró dos reseñas estadounidenses marcadas como colaboración en curso, con duraciones de cinco y dos días. La selección visible cambió y dejó de mostrar precios. Las reseñas destacadas rotan. Se informa qué se observó en cada lectura, sin reconstruir un historial completo ni sumar versiones. No se conservan los identificadores de los compradores. Si el rótulo ya no aparece, la observación histórica requiere nueva comprobación.
+
+[Hipótesis] Estas fichas respaldan la existencia de encargos vinculados a la producción para redes. El cliente compró un servicio de edición o diseño. No se sabe cómo encontró al profesional, cuánto gastó en pauta ni desde qué país se vieron las piezas terminadas. Para probar una oferta similar, especificá el material que tiene que aportar el comprador, la cantidad de piezas, los formatos, las revisiones y el criterio de entrega.
+
+## Servicios de software en un directorio B2B
+
+[Hecho-oficial] [Cómo verifica Clutch las reseñas](https://help.clutch.co/en/knowledge/how-clutch-verifies-reviews), consulta 15/12/2026. El proceso incluye identidad e historial laboral de quien reseña. La insignia de una reseña no permite auditar un depósito en un banco argentino.
+
+[Autorreportado] [Devthion en Clutch](https://clutch.co/profile/devthion), consulta 15/12/2026. El proveedor se presenta como agencia radicada en Argentina y lista una ubicación en Buenos Aires. Dos compradores describen cómo la encontraron. Para reproducir la lectura, buscá el título del proyecto en la ficha y abrí la respuesta del cliente sobre el canal de contacto.
+
+| Reseña y período del trabajo | Qué dijo el comprador | Qué falta |
+|---|---|---|
+| [Autorreportado] [Web Development & Design for Rental Solutions Company](https://clutch.co/profile/devthion) · 07/08/2025, proyecto de marzo a mayo de 2025 | Un director de North Attleboro, Massachusetts, menciona búsqueda en internet y Clutch. Encargó un sitio para el mercado de alquileres con panel y pagos. La ficha muestra el rango de USD 10.000 a 49.999 por proyecto. | No indica qué canal ocurrió primero, si la búsqueda fue orgánica o paga ni cuánto se acreditó. |
+| [Autorreportado] [IT Staff Augmentation for Telecommunications Company](https://clutch.co/profile/devthion) · 07/08/2025, proyecto de junio a octubre de 2024 | Una empresa de McKinney, Texas, menciona una recomendación y Clutch. Contrató incorporación de personal técnico. La ficha muestra la misma banda de precio. | El trabajo de 2024 es un antecedente *posiblemente desactualizado*. Las fechas de publicación coinciden. Se trata de dos relatos del mismo perfil comercial, sin muestra de todos sus clientes. |
+
+[Hipótesis] El directorio pudo ayudar a descubrir, comparar o validar una referencia. Clutch tiene interés comercial en la visibilidad de los proveedores y el proveedor tiene incentivos para obtener reseñas favorables. Las dos respuestas no justifican contratar un plan pago ni calcular una tasa de cierre.
+
+**[Hipótesis]** Para comparar captación desde Argentina se descartaron los encargos de proveedores con sedes en varios países sin prueba de dónde operaba el equipo de venta.
+
+[Cómo evaluar una prueba con bajo presupuesto](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/adquisicion-argentina.md) · [LinkedIn](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/linkedin.md) · [Qué registrar al cobrar](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md)
 
 ---
 Archivo: redes-sociales/casos-argentina.md
@@ -900,11 +1537,13 @@ for mes in (6, 12):
 
 **[Hipótesis]** Conservá fecha, zona y hora real de publicación. Programar para cuando la audiencia está despierta es una variable que podés observar. Cambiar la hora del teléfono mientras publicás en el mismo instante no prueba esa hipótesis. [TikTok](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/tiktok/algoritmo-y-dispositivo.md) · [YouTube](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/youtube-shorts.md).
 
+**[Hipótesis] 15/12/2026.** Elegí cómo verificar la compra según el destino de la pieza. [Atribución en web](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/atribucion-web.md) · [Pruebas de tiendas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/atribucion-apps.md) · [Margen por cohorte](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/margen-por-campania.md).
+
 ## Cómo conectar una pieza con el producto
 
 - **[Hecho-oficial] 15/12/2026.** [Google Analytics](https://support.google.com/analytics/answer/10917952?hl=es) admite etiquetar fuente, medio y campaña. El parámetro `utm_content` distingue las creatividades. [Hipótesis] Ejemplo de consulta para la URL propia, `?utm_source=instagram&utm_medium=organic_social&utm_campaign=oficios_us&utm_content=b03`. Comprobá que los redireccionamientos conserven las etiquetas. Si un perfil comparte un único enlace permanente, atribuí al perfil o al período. Sin enlace o código específico no se conoce el Reel de origen.
 - **[Hecho-oficial] 15/12/2026.** [App Store Connect](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/) considera la primera descarga dentro de las 24 h del enlace. Para ver una campaña indica un mínimo de 24 h y cinco usuarios distintos con primera descarga. Si hubo varios enlaces de campaña en la ventana, prevalece el más reciente para ventas posteriores. Un enlace con `/us/` puede redirigir a otra tienda local. [Hipótesis] Si el volumen es bajo, agrupá piezas por variante para que el informe sea legible y documentá la pérdida de precisión.
-- **[Hecho-oficial] 15/12/2026.** [Google Play Console](https://support.google.com/googleplay/android-developer/answer/9859173?hl=en) permite analizar la conversión de ficha por país, idioma y parámetros UTM. El país es el de registro de la cuenta Google. Para fuente UTM filtrá por anuncios y referencias. Los datos escasos pueden agruparse en «Otros».
+- **[Hecho-oficial] 15/12/2026.** [Google Play Console](https://support.google.com/googleplay/android-developer/answer/9859173?hl=en) permite analizar la conversión de ficha por país, idioma y parámetros UTM. El país es el de registro de la cuenta Google. Desde junio de 2026, los indicadores principales de la ficha cuentan clics únicos. Para instalaciones completadas, consultá [Estadísticas y exportaciones](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/atribucion-apps.md). Para fuente UTM filtrá por anuncios y referencias. Los datos escasos pueden agruparse en «Otros».
 - **[Hipótesis] 15/12/2026.** En servicios B2B, llevá una cuenta privada de consultas calificadas, reuniones realizadas y contratos cobrados. Si la única atribución es que un comprador dijo «te conocí por YouTube», marcala como declarada. No la sumes dos veces si también hay enlace. Evitá cargar correos, identificadores de clientes o tokens en URLs, planillas públicas y prompts.
 
 ## Cuando menos porcentaje significa más exposición
@@ -923,7 +1562,7 @@ for mes in (6, 12):
 
 **[Cálculo propio]** Estimación territorial = vistas × porcentaje ÷ 100. B consigue 2.000 vistas adicionales en EE. UU. aunque pierde 25 puntos de participación. Costo por comprador = gasto ÷ nuevos compradores netos. A cuesta USD 25 menos por comprador. Cero compras deja el costo por comprador sin definir. Si la campaña fue global y no podés separar gastos, el cociente gasto total ÷ compradores de EE. UU. carga todo el gasto a ese segmento. No lo compares con un costo estrictamente local.
 
-**[Hipótesis]** Si el objetivo son ventas, repetiría A antes de escalar. Si el objetivo es exposición, volvería a probar B. Para decidir cuánto pagar, compará el costo por comprador con el margen disponible en un horizonte explícito. Si una sola venta cambia el orden, buscá más observaciones antes de comprometer presupuesto.
+**[Hipótesis]** Si la contribución por comprador fuera similar y positiva, probaría de nuevo A por su menor costo de adquisición. En la [continuación del ejemplo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/margen-por-campania.md), B deja más margen total porque cambian el importe y los costos por comprador. Si el objetivo es exposición, volvería a probar B. Para decidir cuánto pagar, compará el costo por comprador con el margen disponible en un horizonte explícito. Si una sola venta cambia el orden, buscá más observaciones antes de comprometer presupuesto.
 
 ## Plantilla privada
 

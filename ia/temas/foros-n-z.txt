@@ -14,7 +14,7 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 
 # Qué se pudo comprobar y qué necesita una operación real
 
-**Corte documental del 14/12/2026.** En esta auditoría no se tramitaron altas, no se enviaron mensajes y no se movió dinero. Una guía pública puede probar requisitos o una modalidad de retiro. Las decisiones de identidad, producto y conciliación de una cuenta son individuales.
+**Corte documental del 15/12/2026.** [Diez preguntas ordenadas por prioridad y por producto](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/cobertura-argentina.md). En esta auditoría no se tramitaron altas, no se enviaron mensajes y no se movió dinero. Una guía pública puede probar requisitos o una modalidad de retiro. Las decisiones de identidad, producto y conciliación de una cuenta son individuales.
 
 ## Los cuatro interrogantes principales
 
@@ -28,6 +28,8 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 ## Alcance de redes desde Argentina
 
 **[Hipótesis] 15/12/2026.** En [las experiencias locales](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/casos-argentina.md) no encontramos una comparación que aísle el efecto de una eSIM sobre ventas estadounidenses. Quedan abiertos el alta argentina de [Creator Rewards por vistas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/tiktok/creator-rewards.md) y la disponibilidad efectiva de la ruta Argentina a EE. UU. en el catálogo publicitario de [cada formato de TikTok](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/tiktok/shop-y-publicidad.md). La primera requiere condiciones locales publicadas y habilitación individual. Para la segunda haría falta verificar la selección de país y la entrega de una campaña real. [Medición sin exponer información personal](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md).
+
+**[Hipótesis] 15/12/2026.** Ya se pueden separar [los programas que admiten residentes argentinos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/monetizacion-argentina.md), [el destino publicitario seleccionable](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/publicidad-desde-argentina.md) y [los clics originados en Google](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/busqueda-y-redes.md). Todavía falta una serie argentina con canal, cliente de EE. UU., primera compra, devolución, costos y acreditación local de la misma operación. Los [relatos del comprador](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/clutch-fiverr.md) cubren solo una parte. Para medir sin publicar datos personales, usá la [ficha de margen](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/margen-por-campania.md).
 
 ## Cuándo las alternativas ayudan
 
@@ -977,7 +979,7 @@ Búsquedas por palabra clave: pueden perder posts que no usan esos términos. No
 
 ## Cobrar por contenido en X desde Argentina después de septiembre de 2026
 
-**[Hecho-oficial] 14/12/2026.** [Creator Revenue Sharing](https://help.x.com/en/using-x/creator-revenue-sharing) terminó el 07/09/2026. X cerró la inscripción al esquema anterior el 07/08 y empezó a habilitar solicitudes de miembros anteriores para [Original Content Rewards](https://help.x.com/en/using-x/original-content-rewards) el 08/09. Los tutoriales que presentan cinco millones de impresiones orgánicas como regla vigente quedaron desactualizados. Argentina está en la lista publicada para el programa nuevo.
+**[Hecho-oficial] 14/12/2026.** [Creator Revenue Sharing](https://help.x.com/en/using-x/creator-revenue-sharing) terminó el 07/09/2026. X cerró la inscripción al esquema anterior el 07/08 y empezó a habilitar solicitudes de miembros anteriores para [Original Content Rewards](https://help.x.com/en/using-x/original-content-rewards) el 08/09. La cifra de cinco millones ya no describe el ingreso a Original Content Rewards. **[Hecho-oficial] 15/12/2026.** Sí figura en la [política de Suscripciones](https://help.x.com/en/rules-and-policies/subscriptions-policy), en tres meses, junto con otros requisitos. [Comparación de programas y mínimos de pago](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/monetizacion-argentina.md). Argentina está en la lista publicada para el programa nuevo.
 
 | Etapa | Qué muestra la fuente al 14/12/2026 |
 |---|---|

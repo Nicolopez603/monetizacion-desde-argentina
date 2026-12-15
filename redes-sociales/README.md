@@ -6,6 +6,17 @@
 
 [Probar dos campañas](https://nicolopez603.github.io/monetizacion-desde-argentina/alcance.html) · [Protocolo de 30 días](experimento.md) · [Preguntar a un asistente](https://nicolopez603.github.io/monetizacion-desde-argentina/#redes) · [Lectura sin conexión](../ia/temas/redes.txt)
 
+## Dónde mirar cuando los resultados no cierran
+
+| Duda | Ir a |
+|---|---|
+| ¿Cómo se enteró el cliente? | [Reseñas de compradores estadounidenses](../foros/clutch-fiverr.md) · [Casos por producto](../casos/adquisicion-argentina.md) · [Comunidades y catálogos](canales-de-nicho.md) |
+| ¿El video apareció en Google o en el feed? | [Search Console para perfiles sociales](busqueda-y-redes.md) |
+| ¿Puedo llegar a ese país mediante un anuncio? | [Google, Meta y formatos de TikTok](publicidad-desde-argentina.md) · [Privacidad y promoción](../lanzamiento/privacidad-y-publicidad.md) |
+| ¿Me puede pagar la plataforma desde Argentina? | [Programas, admisión y umbrales](monetizacion-argentina.md) |
+| ¿De qué campaña salió la compra? | [Web, Paddle, Polar y Gumroad](atribucion-web.md) · [iOS y Android](atribucion-apps.md) · [Enlaces a pagos externos](../decisiones/checkout-movil-eeuu.md) |
+| ¿Hay margen después del gasto? | [Ejemplo con sensibilidad](../experimentos/margen-por-campania.md) · [Reembolsos](../decisiones/renovaciones-y-reembolsos.md) · [Diez preguntas abiertas](../fuentes/cobertura-argentina.md) |
+
 ## Qué se pudo comprobar en Argentina
 
 | Observación | Qué decisión cambia |

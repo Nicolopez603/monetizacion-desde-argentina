@@ -80,6 +80,28 @@ class Pruebas(unittest.TestCase):
             self.assertTrue(item["seccion"])
             self.assertTrue(item["fuentes_del_pasaje"])
 
+    def test_captacion_y_conciliacion(self):
+        casos = [
+            ("Search Console perfiles", "redes-sociales/busqueda-y-redes"),
+            ("Play Billing Lab instalaciones", "redes-sociales/atribucion-apps"),
+            ("GA4 UTM Paddle", "redes-sociales/atribucion-web"),
+            ("Programas Gifts Medium", "redes-sociales/monetizacion-argentina"),
+            ("Pauta en Meta", "redes-sociales/publicidad-desde-argentina"),
+            ("GitHub Sponsors", "redes-sociales/canales-de-nicho"),
+            ("margen campañas", "experimentos/margen-por-campania"),
+            ("checkout externo Google Play", "decisiones/checkout-movil-eeuu"),
+            ("ingreso recurrente Polar mora", "decisiones/renovaciones-y-reembolsos"),
+            ("SIRCREB SIRCUPA", "argentina/recaudaciones"),
+            ("COPPA CCPA", "lanzamiento/privacidad-y-publicidad"),
+            ("cobertura pendientes", "fuentes/cobertura-argentina"),
+        ]
+        respuestas = self.consultar(*(herramienta("buscar_guia", consulta=q, limite=1) for q, _ in casos))
+        self.assertEqual(len(respuestas), len(casos))
+        for (q, ruta), res in zip(casos, respuestas):
+            datos = json.loads(res["result"]["content"][0]["text"])
+            self.assertFalse(datos["verificacion_en_vivo"])
+            self.assertEqual(datos["resultados"][0]["archivo"], ruta + ".md", q)
+
     def test_distribucion_argentina(self):
         casos = [("TikTok eSIM reloj", "tiktok/algoritmo-y-dispositivo"),
                  ("TikTok shop ads", "tiktok/shop-y-publicidad"),

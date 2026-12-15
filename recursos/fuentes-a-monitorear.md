@@ -74,6 +74,12 @@ Warrior Forum, affLIFT, BlackHatWorld: solo para detectar estafas o tácticas pr
 | Antes del 31/03/2027 | [Hecho-oficial] Al 14/12/2026 [Lemon Squeezy](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy) anunció el fin del procesamiento. [Hipótesis] Confirmar exportación de registros, renovaciones, reembolsos pendientes y último giro. | [Cobros](../decisiones/cobrar-desde-argentina.md) |
 | Cada cambio de producto, cuenta, contrato, país o medio de retiro | [Hipótesis] Volver a comprobar aprobación, moneda, pagador, tarifa y documento de ingreso para una misma venta. | [Matriz de producto](../decisiones/aprobacion-y-retiros.md) · [Cobro real](../experimentos/primer-cobro.md) |
 
+## Seguimiento de las pruebas de adquisición
+
+**[Hipótesis] 15/12/2026.** En cada revisión, contrastá las fuentes de [admisión y pagos](../redes-sociales/monetizacion-argentina.md), [países seleccionables en anuncios](../redes-sociales/publicidad-desde-argentina.md), [atribución de tienda](../redes-sociales/atribucion-apps.md) y [enlaces de pago](../decisiones/checkout-movil-eeuu.md). Antes de enero revisá [California y publicidad](../lanzamiento/privacidad-y-publicidad.md) y [recaudaciones argentinas](../argentina/recaudaciones.md). Antes de febrero revisá el tratamiento de las descargas externas en Play y los módulos de [YouTube](../redes-sociales/youtube-shorts.md). Distinguir cambios vigentes de anuncios a futuro y conservar fechas de ambos.
+
+**[Hipótesis]** Para mejorar la evidencia de las [diez prioridades](../fuentes/cobertura-argentina.md), preferir una operación con cliente estadounidense identificado por país, operador en Argentina, costo y cobro conciliado. Excluir casos de ubicación incierta, datos personales y material privado. El control documental no habilita el alta de cuentas, la contratación de campañas ni la publicación de comprobantes.
+
 ## Comprobación del repositorio
 
 **[Hipótesis]** Antes de integrar una actualización, ejecutar `python3 recursos/validar.py` desde la raíz del proyecto. El control local revisa el índice, las columnas de tablas, los enlaces internos, las anclas y la presencia de las referencias externas en el registro. No hace consultas de red. El resultado no demuestra que una página externa siga accesible ni que sus reglas estén vigentes.

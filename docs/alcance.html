@@ -54,6 +54,10 @@ input[aria-invalid=true]{border-color:#b73324;background:#fff2ea}
 .result tr{border-bottom:1px solid #38635c}
 .result td{font-weight:640}
 .result .row{gap:6px}
+.subhead{font-size:23px;margin-top:23px;padding-top:18px;border-top:1px solid var(--line)}
+.result .subhead{border-color:#38635c}
+.outcome td{color:var(--a);font-size:18px}
+#decision{line-height:1.5;margin-top:15px}
 details{margin-top:18px}
 summary{cursor:pointer;font-size:16px;font-weight:650}
 details p{margin-top:10px}
@@ -74,7 +78,7 @@ footer{padding-block:22px 32px}
 </header>
 <main>
 <h1>¿Cuánto público de EE. UU. conseguís?</h1>
-<p class="lead">Compará dos campañas con la misma ventana de medición. Mirá qué pasa con el volumen y cuánto cuesta sumar cada comprador.</p>
+<p class="lead">Compará dos campañas con la misma ventana de medición. Mirá cuántos compradores sumaste, cuánto costaron y qué margen dejaron.</p>
 <div class="grid">
 <section class="card">
 <div class="row"><h2>Dos campañas</h2><div class="row"><button id="clear" type="button">Vaciar</button><button id="reset" type="button">Ver ejemplo</button></div></div>
@@ -94,12 +98,29 @@ footer{padding-block:22px 32px}
 <tr><th scope="row" id="buyers">Compradores nuevos netos de EE. UU.</th>
 <td><input id="buyersA" aria-labelledby="buyers a" inputmode="numeric" autocomplete="off" value="6"></td>
 <td><input id="buyersB" aria-labelledby="buyers b" inputmode="numeric" autocomplete="off" value="3"></td></tr>
-<tr><th scope="row" id="spend">Gasto atribuible (USD)</th>
+<tr><th scope="row" id="spend">Captación (USD)</th>
 <td><input id="spendA" aria-labelledby="spend a" inputmode="decimal" autocomplete="off" value="90"></td>
 <td><input id="spendB" aria-labelledby="spend b" inputmode="decimal" autocomplete="off" value="120"></td></tr>
 </tbody></table>
 <p class="hint" id="hint"><strong>¿Qué porcentaje sirve?</strong> Usá el de la misma unidad, campaña y período. Si tenés vistas y solo conocés el porcentaje de seguidores de EE. UU., dejá el porcentaje vacío.</p>
-<p class="note">Cargá el volumen sin separadores de miles. Cambiar la unidad borra los volúmenes y porcentajes. Los demás campos pueden quedar vacíos si no los conocés.</p>
+<p class="note">Cargá el volumen sin separadores de miles. Cambiar la unidad borra los volúmenes y porcentajes. Para calcular solo el margen, dejá vacíos el volumen y el porcentaje. Un cero indica que mediste ese dato.</p>
+<h2 class="subhead">Margen en EE. UU.</h2>
+<p class="note">Opcional. Cargá los totales en USD de los clientes nuevos de cada campaña, incluidas sus devoluciones. Usá el mismo plazo desde la primera compra.</p>
+<table aria-label="Importes de la misma cohorte en USD"><thead><tr><th scope="col">USD</th><th scope="col">Campaña A</th><th scope="col">Campaña B</th></tr></thead><tbody>
+<tr><th scope="row" id="sales">Ventas sin impuestos</th>
+<td><input id="salesA" aria-labelledby="sales A" inputmode="decimal" autocomplete="off" value="180"></td>
+<td><input id="salesB" aria-labelledby="sales B" inputmode="decimal" autocomplete="off" value="300"></td></tr>
+<tr><th scope="row" id="refunds">Devoluciones y disputas perdidas</th>
+<td><input id="refundsA" aria-labelledby="refunds A" inputmode="decimal" autocomplete="off" value="20"></td>
+<td><input id="refundsB" aria-labelledby="refunds B" inputmode="decimal" autocomplete="off" value="15"></td></tr>
+<tr><th scope="row" id="fees">Comisiones netas</th>
+<td><input id="feesA" aria-labelledby="fees A" inputmode="decimal" autocomplete="off" value="12"></td>
+<td><input id="feesB" aria-labelledby="fees B" inputmode="decimal" autocomplete="off" value="18"></td></tr>
+<tr><th scope="row" id="delivery">Entrega y uso</th>
+<td><input id="deliveryA" aria-labelledby="delivery A" inputmode="decimal" autocomplete="off" value="28"></td>
+<td><input id="deliveryB" aria-labelledby="delivery B" inputmode="decimal" autocomplete="off" value="47"></td></tr>
+</tbody></table>
+<p class="note">Ingresá las ventas antes de devoluciones. Para calcular el margen completá los cuatro importes. Dejá en blanco lo que no conozcas.</p>
 <p class="note" id="error" role="alert"></p>
 </section>
 <section class="card result" aria-labelledby="metric">
@@ -119,6 +140,17 @@ footer{padding-block:22px 32px}
 <tr><th scope="row">USD por comprador</th><td id="costA"></td><td id="costB"></td></tr>
 </tbody></table>
 <p class="note" id="interpret"></p>
+<h2 class="subhead">Contribución en USD</h2>
+<table aria-label="Margen de clientes de EE. UU. en USD">
+<thead><tr><th scope="col">USD</th><th scope="col" class="a">A</th><th scope="col" class="b">B</th></tr></thead>
+<tbody>
+<tr><th scope="row">Ventas tras devoluciones</th><td id="netA"></td><td id="netB"></td></tr>
+<tr><th scope="row">Antes de captación</th><td id="beforeA"></td><td id="beforeB"></td></tr>
+<tr><th scope="row">Por comprador antes de captación</th><td id="limitA"></td><td id="limitB"></td></tr>
+<tr class="outcome"><th scope="row">Tras captación</th><td id="afterA"></td><td id="afterB"></td></tr>
+</tbody></table>
+<p id="decision" aria-live="polite"></p>
+<p class="note">Faltan costos fijos, impuestos propios y eventuales gastos de retiro. El margen no equivale al saldo del banco.</p>
 <p class="note">Un guion indica que falta un dato o que no se puede dividir por cero. Los resultados describen las campañas y no demuestran causalidad.</p>
 <div class="row" style="margin-top:18px"><button id="save" type="button">Descargar CSV ↓</button><span class="tag">Solo en tu dispositivo</span></div>
 </section>
@@ -128,6 +160,8 @@ footer{padding-block:22px 32px}
 <p><strong>Volumen de EE. UU.</strong> Multiplicamos las vistas o cuentas alcanzadas por el porcentaje estadounidense y dividimos por 100. Redondeamos cada estimación al entero más cercano antes de restar A de B. Si el panel redondea el porcentaje, el volumen es aproximado. Las barras toman el volumen mayor como referencia.</p>
 <p><strong>Sesiones y compradores.</strong> Cargá sesiones del sitio atribuidas a la campaña y compradores únicos nuevos de EE. UU. con al menos una compra válida tras devoluciones. Conservá el mismo criterio de atribución en A y B. No sumes audiencias de varias piezas como si fueran personas únicas.</p>
 <p><strong>Costo por comprador.</strong> Gasto atribuible dividido por compradores nuevos netos, en USD con dos decimales. Tomá el gasto de toda la campaña si el objetivo completo era adquirir clientes de EE. UU. Incluí producción y pauta con el mismo criterio en ambas campañas. Si desconocés un costo, dejalo en blanco.</p>
+<p><strong>Contribución.</strong> Sumá las ventas cobradas sin impuestos indirectos de la misma cohorte, incluidas las renovaciones dentro del plazo. Restá devoluciones y disputas perdidas sin duplicarlas, comisiones después de reintegros y costos variables como procesamiento de datos y soporte. Registrá los cargos por disputa en comisiones. Usá una base anterior a estas deducciones.</p>
+<p><strong>Umbral por comprador.</strong> Dividimos la contribución anterior a la captación por los compradores nuevos netos. Si es positiva, representa el costo medio de adquisición que la agotaría en este plazo. Una cifra negativa indica que la entrega ya da pérdida. Para calcular el total tras captación restamos una sola vez la inversión en producción y pauta. Compará las campañas con plazos y costos equivalentes.</p>
 <p><strong>Archivo CSV.</strong> Una fila por campaña. Separador de columnas de punto y coma, coma decimal y campos vacíos para resultados sin información. Guardá el CSV en privado antes de salir.</p>
 </details>
 </main>
@@ -135,16 +169,16 @@ footer{padding-block:22px 32px}
 <script>
 'use strict';
 const el=id=>document.getElementById(id);
-const fields=['total','pct','visits','buyers','spend'];
+const fields=['total','pct','visits','buyers','spend','sales','refunds','fees','delivery'];
 const sides=['A','B'];
-const labels=['volumen','porcentaje','sesiones','compradores','gasto'];
+const labels=['volumen','porcentaje','sesiones','compradores','captación','ventas','devoluciones','comisiones','entrega'];
 const fmt=(n,d=0)=>n==null?'—':n.toLocaleString('es-AR',{minimumFractionDigits:d,maximumFractionDigits:d});
 function read(side,errors){
   const data={side};
   fields.forEach((key,i)=>{
     const input=el(key+side), raw=input.value.trim(), n=Number(raw.replace(',','.'));
-    const decimal=key==='pct'||key==='spend';
-    const valid=!raw?key!=='total':(decimal?/^\d+(?:[.,]\d{1,2})?$/:/^\d+$/).test(raw)
+    const decimal=!['total','visits','buyers'].includes(key);
+    const valid=!raw?(key!=='total'||!el('pct'+side).value.trim()):(decimal?/^\d+(?:[.,]\d{1,2})?$/:/^\d+$/).test(raw)
       && Number.isFinite(n) && n<=(key==='pct'?100:1e11);
     input.setAttribute('aria-invalid',String(!valid));
     if(!valid) errors.push(side+' · '+labels[i]);
@@ -153,17 +187,29 @@ function read(side,errors){
   // Puntos básicos y centavos. Se limitan las entradas para operar con enteros seguros.
   data.geo=data.total==null||data.pct==null?null:Math.round(data.total*Math.round(data.pct*100)/10000);
   data.cost=data.spend==null||!data.buyers?null:Math.round(Math.round(data.spend*100)/data.buyers)/100;
+  const cents=v=>Math.round(v*100);
+  const {sales,refunds,fees,delivery,spend,buyers}=data;
+  if(sales!=null&&refunds!=null&&refunds>sales){
+    errors.push(side+' · devoluciones mayores que ventas del mismo grupo');
+    el('refunds'+side).setAttribute('aria-invalid','true');
+  }
+  const net=sales==null||refunds==null?null:cents(sales)-cents(refunds);
+  const before=net==null||fees==null||delivery==null?null:net-cents(fees)-cents(delivery);
+  data.net=net==null?null:net/100;
+  data.before=before==null?null:before/100;
+  data.limit=before==null||!buyers?null:Math.sign(before)*Math.round(Math.abs(before)/buyers)/100||0;
+  data.after=before==null||spend==null?null:(before-cents(spend))/100;
   return data;
 }
 function render(){
   const errors=[], [a,b]=sides.map(side=>read(side,errors)), unit=el('unit').value;
   const bad=errors.length>0;
-  el('save').disabled=bad;
-  el('error').textContent=bad?'Revisá '+errors.join(', ')+'. Volumen obligatorio y cantidades enteras de 0 a 100.000 millones. Gasto y porcentaje con hasta dos decimales. Máximo 100%.' :'';
+  el('save').disabled=bad||[a,b].every(r=>fields.every(key=>r[key]==null));
+  el('error').textContent=bad?'Revisá '+errors.join(', ')+'. Cada porcentaje requiere un volumen. Cantidades enteras de 0 a 100.000 millones. Importes y porcentaje con hasta dos decimales. Máximo 100%.' :'';
   const both=!bad&&a.geo!=null&&b.geo!=null;
   const diff=both?b.geo-a.geo:null;
   el('delta').textContent=bad?'Revisá los datos':!both?'Sin comparación':(diff>0?'+':'')+fmt(diff)+' '+(Math.abs(diff)===1?unit.slice(0,-1):unit);
-  let summary='Para comparar el volumen necesitamos ambos porcentajes de EE. UU.';
+  let summary='Para comparar el volumen necesitamos los dos totales y sus porcentajes de EE. UU.';
   if(both){
     if(diff>0&&b.pct<a.pct) summary='En B bajó el porcentaje estadounidense, pero subió el volumen estimado de EE. UU.';
     else if(diff<0&&b.pct>a.pct) summary='En B subió el porcentaje estadounidense, pero bajó el volumen estimado de EE. UU.';
@@ -177,22 +223,27 @@ function render(){
     el('visit'+id).textContent=bad?'—':fmt(r.visits);
     el('buyer'+id).textContent=bad?'—':fmt(r.buyers);
     el('cost'+id).textContent=bad?'—':fmt(r.cost,2);
+    for(const k of ['net','before','limit','after'])el(k+id).textContent=bad?'—':fmt(r[k],2);
   }
   el('interpret').textContent=bad||a.cost==null||b.cost==null?'':a.cost===b.cost?'Ambas campañas tienen el mismo costo por comprador al centavo.':
     'La campaña '+(a.cost<b.cost?'A':'B')+' tuvo el menor costo por comprador de EE. UU. con el gasto informado.';
+  const gap=a.after==null||b.after==null?null:Math.round(a.after*100)-Math.round(b.after*100);
+  el('decision').textContent=bad||gap==null?'':gap===0?'Las dos campañas dejan la misma contribución.':
+    'La campaña '+(gap>0?'A':'B')+' deja USD '+fmt(Math.abs(gap)/100,2)+' más tras captación.'+
+    (a.after<=0&&b.after<=0?' Ninguna deja un margen positivo en este plazo.':'');
   return bad?null:[a,b];
 }
 function csv(rows,unit){
-  const lines=['campaña;unidad;total;porcentaje_eeuu;volumen_estimado_eeuu;sesiones_eeuu;compradores_nuevos_netos_eeuu;gasto_usd;usd_por_comprador'];
+  const lines=['campaña;unidad;total;porcentaje_eeuu;volumen_estimado_eeuu;sesiones_eeuu;compradores_nuevos_netos_eeuu;gasto_usd;usd_por_comprador;ventas_usd;devoluciones_y_disputas_usd;comisiones_netas_usd;entrega_usd;ventas_netas_usd;antes_captacion_usd;antes_por_comprador_usd;tras_captacion_usd'];
   for(const r of rows){
-    lines.push([r.side,unit,r.total,r.pct,r.geo,r.visits,r.buyers,r.spend,r.cost]
+    lines.push([r.side,unit,r.total,r.pct,r.geo,r.visits,r.buyers,r.spend,r.cost,r.sales,r.refunds,r.fees,r.delivery,r.net,r.before,r.limit,r.after]
       .map(v=>v==null?'':String(v).replace('.',',')).join(';'));
   }
   return lines.join('\r\n')+'\r\n';
 }
 el('save').onclick=()=>{
   const rows=render();
-  if(!rows)return;
+  if(!rows||el('save').disabled)return;
   const link=document.createElement('a');
   link.href=URL.createObjectURL(new Blob(['\ufeff',csv(rows,el('unit').value)],{type:'text/csv;charset=utf-8'}));
   link.download='alcance-eeuu.csv';
