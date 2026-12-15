@@ -1,0 +1,86 @@
+[
+  {
+    "entidad": "ARCA",
+    "tema": "Monotributo",
+    "base": "Cuota ordinaria el día 20. Si es inhábil se desplaza al primer hábil siguiente.",
+    "control": "Revisar la agenda y prórrogas, sobre todo al cierre de año.",
+    "url": "https://www.arca.gob.ar/monotributo/ayuda/pagos.asp"
+  },
+  {
+    "entidad": "ARCA",
+    "tema": "Agenda por impuesto",
+    "base": "Calendario general y novedades, con excepciones por obligación y período.",
+    "control": "Verificar fecha individual en ARCA sin poner datos del contribuyente acá.",
+    "url": "https://www.arca.gob.ar/vencimientos/"
+  },
+  {
+    "entidad": "BCRA",
+    "tema": "Cobros de servicios",
+    "base": "Texto ordenado del 26/11/2026, punto 2.2. Regla general de 20 días hábiles. Excepciones condicionadas.",
+    "control": "Comparar versión, comunicación posterior, concepto y percepción con el banco.",
+    "url": "https://www.bcra.gob.ar/archivos/Pdfs/Texord/t-excbio.pdf#page=8"
+  },
+  {
+    "entidad": "BCRA",
+    "tema": "Días bancarios",
+    "base": "El calendario bancario se verifica por año. La fecha de cobro determina el intervalo a revisar.",
+    "control": "Revisar asuetos y días de operación del banco. No convertir un día hábil automáticamente en un día corrido.",
+    "url": "https://www.bcra.gob.ar/consulta-feriados-bancarios/"
+  },
+  {
+    "entidad": "ARCA",
+    "tema": "Participaciones societarias",
+    "base": "Régimen anual con vencimiento escalonado en julio según terminación.",
+    "control": "Verificar actos societarios con plazo distinto y eventuales prórrogas.",
+    "url": "https://arca.gob.ar/participaciones-societarias/regimen-de-informacion/presentacion.asp"
+  },
+  {
+    "entidad": "ARCA",
+    "tema": "Recategorización",
+    "base": "Revisión semestral de los parámetros de actividad si corresponde.",
+    "control": "Verificar escalas de febrero y agosto, requisitos y cambios de fechas.",
+    "url": "https://www.arca.gob.ar/monotributo/ayuda/recategorizacion.asp"
+  },
+  {
+    "entidad": "IRS",
+    "tema": "Declaración de entidad extranjera",
+    "base": "Formulario 5472 para entidades estadounidenses de dueño extranjero alcanzadas con operaciones reportables.",
+    "control": "Revisar revisión del formulario, plazo, canal y prórrogas con un CPA.",
+    "url": "https://www.irs.gov/instructions/i5472"
+  },
+  {
+    "entidad": "IRS",
+    "tema": "Calendario federal",
+    "base": "El 1120 ordinario vence el día 15 del cuarto mes en el supuesto de cierre calendario.",
+    "control": "Verificar excepciones y calendario aplicable antes de presentar.",
+    "url": "https://www.irs.gov/publications/p509"
+  },
+  {
+    "entidad": "Google Ads",
+    "tema": "Límite de facturación",
+    "base": "En la mayoría de las campañas ordinarias, hasta 2 veces el promedio diario y 30,4 veces al mes.",
+    "control": "Verificar tipo de presupuesto, cambios y moneda antes de escalar.",
+    "url": "https://support.google.com/google-ads/answer/10486637?hl=en"
+  },
+  {
+    "entidad": "TikTok Ads",
+    "tema": "Disponibilidad y mínimos",
+    "base": "El grupo con presupuesto total usa como referencia USD 20 por día. La modalidad diaria exige superar USD 20.",
+    "control": "Comprobar país de destino, cuenta, objetivo y mínimo antes de gastar.",
+    "url": "https://ads.tiktok.com/resources/help/article/about-lifetime-budgets"
+  },
+  {
+    "entidad": "Google Play",
+    "tema": "Experimentos de ficha",
+    "base": "Hasta dos variantes de prueba contra la ficha de control.",
+    "control": "Verificar número de variantes y tipo de conversión en Play Console.",
+    "url": "https://support.google.com/googleplay/android-developer/answer/12053285?hl=en"
+  },
+  {
+    "entidad": "Google Analytics",
+    "tema": "Enlaces de campaña",
+    "base": "Fuente, medio y campaña permiten comparar adquisición. Los valores diferencian mayúsculas de minúsculas.",
+    "control": "Verificar cambios en el etiquetado, el canal y la atribución antes de comparar.",
+    "url": "https://support.google.com/analytics/answer/10917952?hl=es"
+  }
+]

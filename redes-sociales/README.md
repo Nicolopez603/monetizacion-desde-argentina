@@ -6,6 +6,8 @@
 
 [Probar dos campañas](https://nicolopez603.github.io/monetizacion-desde-argentina/alcance.html) · [Protocolo de 30 días](experimento.md) · [Preguntar a un asistente](https://nicolopez603.github.io/monetizacion-desde-argentina/#redes) · [Lectura sin conexión](../ia/temas/redes.txt)
 
+**Ampliación del 15/12/2026** · [Comparar anuncios](anuncios-competencia.md) · [Automatizar publicaciones y elegir gestor](produccion.md) · [Contratar creadores en EE. UU.](contratar-ugc.md) · [Experimento con control](../experimentos/distribucion-argentina.md) · [Observatorio argentino](../casos/observatorio.md).
+
 ## Dónde mirar cuando los resultados no cierran
 
 | Duda | Ir a |

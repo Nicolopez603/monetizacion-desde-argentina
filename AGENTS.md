@@ -21,7 +21,7 @@ Para [redes sociales](redes-sociales/README.md) incluí únicamente experiencias
 ## Qué casos son comparables
 
 - Prioridad: residente en Argentina + cliente en EE. UU. + 2025–2026.
-- Después: otro país sin Stripe (Brasil antes de Stripe, Corea, China, India) con el mismo problema de cobro.
+- Usá solo experiencias con operación argentina explícita en el [observatorio](casos/observatorio.md). Los antecedentes comparativos de otros países no cuentan como prueba de disponibilidad ni de resultados desde Argentina.
 - Mucho cuidado con: founders con LLC y equipo afuera, casos con VC, posts de gente que vende LLC, Payoneer o herramientas (sesgo comercial).
 - Varios posts de una misma persona no son evidencia independiente. Autor ≠ comentaristas.
 

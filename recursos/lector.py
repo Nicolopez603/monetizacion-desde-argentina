@@ -37,7 +37,12 @@ def render(ruta):
             if nombre.endswith('.md') or nombre == 'guia.html':
                 clave = 'README.md' if nombre == 'guia.html' else nombre
                 return '<a href="#' + html.escape(clave + ('~' + parte if parte else '')) + '"'
-            destino = URL + nombre
+            # Abrir las herramientas desde el ZIP de la misma edición.
+            if nombre in {'docs/herramientas.html', 'docs/saas.html', 'docs/alcance.html',
+                          'docs/calculadoras.html', 'docs/index.html', 'ia/temas/operacion.txt'}:
+                destino = nombre + ('#' + parte if parte else '')
+            else:
+                destino = URL + nombre
         elif esquema not in ('https', 'http'):
             raise ValueError('Enlace no admitido en ' + ruta)
         return '<a target="_blank" rel="noopener noreferrer" href="' + html.escape(destino) + '"'

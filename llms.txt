@@ -24,6 +24,7 @@
 - [Casos, límites y correcciones](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/casos.txt): 11 capítulos y el registro de pendientes.
 - [Comunidades de la A a la M](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/foros-a-m.txt): 18 capítulos y el registro de pendientes.
 - [Comunidades de la N a la Z](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/foros-n-z.txt): 40 capítulos y el registro de pendientes.
+- [Operación desde Argentina, demanda, precios y continuidad](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/operacion.txt): 22 capítulos y el registro de pendientes.
 
 ## Optional
 

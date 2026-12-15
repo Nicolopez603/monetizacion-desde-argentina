@@ -1,0 +1,79 @@
+[
+  {
+    "id": "reformas",
+    "nicho": "Cambios de presupuesto de obra",
+    "cliente": "Contratista residencial que cotiza por ambiente",
+    "demanda": "[Autorreportado] Harvard JCHS, 22/10/2026. Proyecta cerca de USD 525.000 millones anuales de gasto en mejoras y reparaciones hasta el tercer trimestre de 2027.",
+    "competencia": "[Hecho-oficial] Joist Basics permite hasta cinco documentos al mes. Elite incluye órdenes de cambio.",
+    "prueba": "[Hipótesis] Compará dos presupuestos ficticios de formatos distintos y resumí las diferencias por ambiente antes de cargarlas en la herramienta de trabajo.",
+    "riesgo": "[Hipótesis] El gasto de obra incluye materiales y trabajo. Si ya gestionan todo en Joist, la función puede ser redundante.",
+    "url": "https://www.jchs.harvard.edu/blog/remodeling-spending-continues-stagnate",
+    "urlCompetencia": "https://www.joist.com/pricing/"
+  },
+  {
+    "id": "devoluciones",
+    "nicho": "Devoluciones por artículo y talle",
+    "cliente": "Responsable de una tienda de indumentaria en EE. UU.",
+    "demanda": "[Autorreportado] NRF y Happy Returns estimaron devoluciones del 19,3 % de las ventas en línea para 2025. La encuesta empresarial se centró en grandes comercios de EE. UU.",
+    "competencia": "[Hecho-oficial] Loop ofrece gestión de devoluciones y cambios en Shopify. Checkout+ se anuncia gratis para marcas con al menos 5.000 pedidos anuales.",
+    "prueba": "[Hipótesis] Usá archivos de venta y devolución ficticios para calcular el costo recuperable por variante y priorizar un cambio de ficha.",
+    "riesgo": "[Hipótesis] La tasa de cadenas grandes puede diferir de una tienda chica. Una devolución tampoco equivale al costo total del artículo.",
+    "url": "https://cdn.nrf.com/media-center/press-releases/consumers-expected-to-return-nearly-850-billion-in-merchandise-in-2025",
+    "urlCompetencia": "https://apps.shopify.com/loop-returns"
+  },
+  {
+    "id": "fotografia",
+    "nicho": "Control de entregas fotográficas",
+    "cliente": "Estudio independiente con varios pedidos de fotos",
+    "demanda": "[Hecho-oficial] BLS contabiliza unos 145.000 puestos de fotógrafo en EE. UU. en 2025. El 67 % correspondía a trabajadores por cuenta propia.",
+    "competencia": "[Hecho-oficial] Pixieset ofrece 3 GB de almacenamiento en su plan gratuito de galería.",
+    "prueba": "[Hipótesis] Compará localmente la lista de fotos elegidas con los nombres de archivos entregables sin subir imágenes.",
+    "riesgo": "[Hipótesis] Los puestos no equivalen a estudios. El sistema de galerías puede resolver el control sin otro producto.",
+    "url": "https://www.bls.gov/ooh/Media-and-Communication/Photographers.htm",
+    "urlCompetencia": "https://pixieset.com/pricing/"
+  },
+  {
+    "id": "paseos",
+    "nicho": "Cobertura de turnos de paseadores",
+    "cliente": "Pequeño equipo de cuidadores de mascotas",
+    "demanda": "[Autorreportado] APPA estimó USD 14.300 millones en otros servicios para mascotas en EE. UU. en 2025. La categoría incluye paseos y también seguros y otras actividades.",
+    "competencia": "[Hecho-oficial] Time To Pet muestra USD 72 mensuales en Team para dos usuarios activos y ofrece gestión de ausencias.",
+    "prueba": "[Hipótesis] Simulá una ausencia y sugerí reemplazos en una agenda ficticia con las restricciones horarias del equipo.",
+    "riesgo": "[Hipótesis] El proveedor ya identifica solapamientos. Confirmá si sigue costando asignar reemplazos tras la alerta.",
+    "url": "https://americanpetproducts.org/industry-trends-and-stats",
+    "urlCompetencia": "https://www.timetopet.com/pricing"
+  },
+  {
+    "id": "parques",
+    "nicho": "Cuaderno de viaje para parques",
+    "cliente": "Visitante que quiere registrar su viaje por parques de EE. UU.",
+    "demanda": "[Hecho-oficial] National Park Service registró más de 323 millones de visitas recreativas en 2025, incluidas visitas repetidas.",
+    "competencia": "[Hecho-oficial] La app gratuita del NPS ya ofrece mapas interactivos y recorridos.",
+    "prueba": "[Hipótesis] Probá un cuaderno imprimible y un video en inglés que muestren cómo registrar recuerdos de un parque.",
+    "riesgo": "[Hipótesis] Una visita al parque no identifica un comprador estadounidense. Hay una alternativa gratuita.",
+    "url": "https://www.nps.gov/orgs/1207/03-13-26-2025-visitation-statsitics.htm",
+    "urlCompetencia": "https://www.nps.gov/subjects/digital/nps-apps.htm"
+  },
+  {
+    "id": "mudanzas",
+    "nicho": "Reparto de tareas de mudanza",
+    "cliente": "Hogar que coordina una mudanza dentro de EE. UU.",
+    "demanda": "[Hecho-oficial] Census Bureau estima que en 2025 el 11,6 % de la población cambió de residencia y el 2,08 % se mudó a otro estado.",
+    "competencia": "[Hecho-oficial] PODS publicó el 24/06/2026 un calendario para mudanzas de larga distancia que empieza ocho semanas antes.",
+    "prueba": "[Hipótesis] Ofrecé una plantilla con fecha de mudanza, responsables y tareas que se reprograman si se posterga.",
+    "riesgo": "[Hipótesis] La demanda es ocasional. Evitá pedir direcciones reales o suplantar trámites postales.",
+    "url": "https://www.census.gov/topics/population/migration/guidance/acs-1yr.html",
+    "urlCompetencia": "https://www.pods.com/blog/the-ultimate-long-distance-moving-timeline"
+  },
+  {
+    "id": "propuestas",
+    "nicho": "Calendario interno de propuestas",
+    "cliente": "Pequeña empresa de EE. UU. que ya prepara ofertas federales",
+    "demanda": "[Hecho-oficial] La SBA informó cerca de USD 273.000 millones en contratos y subcontratos federales a pequeñas empresas en el año fiscal 2025.",
+    "competencia": "[Hecho-oficial] SAM.gov permite buscar sin cuenta y, con cuenta, guardar búsquedas y seguir cambios.",
+    "prueba": "[Hipótesis] Transformá una convocatoria pública no sensible en una lista de revisión con fechas y responsables. Pedí validación humana.",
+    "riesgo": "[Hipótesis] El cliente debe poder contratar al proveedor externo. Excluí documentos reservados y no ofrezcas presentar propuestas en su nombre.",
+    "url": "https://www.sba.gov/sba-newsroom/2026/06/25/sba-releases-fy25-scorecard-small-business-contracting/",
+    "urlCompetencia": "https://sam.gov/opportunities"
+  }
+]

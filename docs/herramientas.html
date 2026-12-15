@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Herramientas · Monetización desde Argentina</title>
+<style>
+:root{--ink:#123e36;--dim:#49655d;--paper:#f8f8f0;--dark:#083e38;--lime:#c8efa7;--line:#d5e2d9;--cream:#fff1cf;--hot:#923318}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,main,footer{max-width:1270px;padding:0 30px;margin:auto}header,.line,.row,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.line{justify-content:space-between}header{padding-block:16px;border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:11px;align-items:center;font-weight:700;line-height:1.25}.brand span{display:block;color:var(--dim);font-size:13px;font-weight:500}
+a,button{color:#125746;font-weight:610;text-underline-offset:3px}
+button,.btn,select,input,textarea{border:1px solid #b8cdc1;background:white;color:var(--ink);border-radius:9px;font:inherit;padding:10px 12px;min-height:44px;max-width:100%}
+button,.btn{cursor:pointer;font-weight:640;font-size:14px;text-decoration:none}button:hover,.btn:hover{background:#e3f0df}button:disabled{opacity:.55;cursor:default}
+.primary{background:var(--dark);color:white;border-color:var(--dark)}.primary:hover{background:#126150}input,textarea,select{width:100%}
+:focus-visible{outline:3px solid #c98430;outline-offset:3px}
+main{display:grid;grid-template-columns:212px minmax(0,1fr);gap:32px;margin-block:26px 36px}
+aside{align-self:start;position:sticky;top:12px;background:var(--dark);color:white;border-radius:18px;padding:14px 10px}
+aside nav{display:grid;gap:3px}
+aside a{display:flex;gap:12px;align-items:center;color:#f4faf6;border-radius:9px;text-decoration:none;font-size:14px;font-weight:560;min-height:46px;padding:10px}
+aside a span{font:13px ui-monospace,monospace;color:#b7d3c8}
+aside a:hover{background:#18584c}aside a[aria-current]{background:var(--lime);color:var(--dark);font-weight:750}aside a[aria-current] span{color:var(--dark)}
+.cap{font:650 12px/1.45 ui-monospace,monospace;letter-spacing:.065em;text-transform:uppercase;color:#436055}
+aside .cap{padding:8px 9px 13px;color:#bdd7c9}
+h1,h2,h3,p{margin:0}h1,h2,.amount{font:400 clamp(37px,4.3vw,60px)/1.07 Georgia,serif;letter-spacing:-.034em;text-wrap:balance}
+h1{margin:8px 0 12px}h2{font-size:clamp(25px,2.6vw,34px)}h3{font-size:18px}
+.lead{font-size:17px;color:var(--dim);max-width:72ch;margin-bottom:21px}
+.panel{min-width:0}.box,article{background:#fff;padding:20px;min-width:0;border-radius:16px;border:1px solid var(--line)}
+.cards,.two,.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.fields{gap:14px}.fields label,.row label,.input{font-size:14px;font-weight:620;display:grid;align-content:end;gap:5px;min-width:0}
+label input,label select,label textarea{font-weight:450;font-size:16px}input[type=checkbox]{width:18px;min-height:18px;height:18px;accent-color:var(--dark);margin:0;flex:none}
+label.tick{display:flex;align-items:center;gap:9px;cursor:pointer;font-size:14px;font-weight:570}
+.stack>*+*,article>*+*,.box>*+*{margin-top:13px}.muted,small,footer,.note{font-size:14px;color:var(--dim)}.note{background:#edf3e8;padding:12px;border-radius:10px}.alert{color:var(--hot);font-weight:640}.tag{border-radius:6px;font-size:12px;background:#e4f3dc;padding:4px 8px;color:#184e3b;font-weight:700}.warm{background:var(--cream);color:#775012}
+.dark{background:var(--dark);color:white;border-color:var(--dark)}.dark .cap,.dark .muted{color:#cee2d6}.amount{font-size:clamp(32px,4vw,46px);color:var(--lime);overflow-wrap:anywhere}
+.dark .alert{color:#ffce8e}.dark a{color:white}.box dl{margin-bottom:0}dl div{display:flex;justify-content:space-between;gap:15px;border-top:1px solid #3b675c;padding-block:9px}dt{font-size:15px}dd{font-weight:650;text-align:right;margin:0;overflow-wrap:anywhere}
+.filters{display:flex;align-items:end;gap:12px;flex-wrap:wrap}.filters>label{flex:1 1 160px;font-weight:620;font-size:14px}
+.sheet{overflow:auto;border-radius:12px;border:1px solid var(--line);background:white}table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{vertical-align:top;padding:13px;text-align:left;min-width:105px}th{background:#e7f0e5}tr+tr{border-top:1px solid var(--line)}td input{min-width:85px}
+ul,ol{padding-left:20px}article p{font-size:15px}.items>article+article{margin-top:14px}
+#scores{display:grid;gap:10px}#scores label{display:flex;align-items:center;gap:12px;justify-content:space-between;font-size:14px}#scores select{width:48%}.hint{font-size:13px;color:var(--dim)}
+.meter{height:9px;background:#336157;border-radius:6px;overflow:hidden}.meter i{display:block;height:100%;background:var(--lime)}
+.grow{flex:1 1 160px}.full{grid-column:1/-1}details summary{cursor:pointer;font-weight:650}details[open] summary{margin-bottom:12px}
+textarea{min-height:110px;resize:vertical;overflow-wrap:anywhere}footer{padding-block:18px;border-top:1px solid var(--line)}[hidden]{display:none!important}
+@media(max-width:960px){main{grid-template-columns:1fr;gap:22px}aside{position:static}aside nav{grid-template-columns:repeat(4,1fr)}aside .cap{display:none}aside a{gap:7px}main,header,footer{padding-inline:18px}}
+@media(max-width:680px){.cards,.two{grid-template-columns:1fr}aside nav{grid-template-columns:repeat(2,1fr)}.box,article{padding:15px}.fields{gap:10px}aside a{font-size:13px;padding:6px 8px;min-height:43px}nav{gap:6px}.btn{padding:9px;font-size:13px}main{margin-top:16px}main,header,footer{padding-inline:13px}.fields input{padding:9px 8px}.fields label{font-size:13px}.amount{font-size:36px}.lead{font-size:16px}td,th{padding:9px}}
+@media print{aside,header,footer,button,.btn{display:none}main{display:block}.dark,.dark .muted,.dark .cap,.amount{color:var(--ink);background:white}article,.box{break-inside:avoid}.sheet{overflow:visible}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 40 40" width="38" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#083e38"/><path d="M9 29V19h5v10m4 0V13h5v16m4 0V8h5v21" fill="#c8efa7"/><circle cx="11.5" cy="11.5" r="3" fill="#f5c279"/></svg><div>Monetización<span>Desde Argentina</span></div></div>
+<nav aria-label="Más herramientas"><a class="btn" href="calculadoras.html">Cobros</a><a class="btn" href="alcance.html">Margen real</a><a class="btn" href="index.html">Consultar con IA ↗</a></nav>
+</header>
+<main>
+<aside><div class="cap">Elegí una tarea</div><nav id="menu" aria-label="Herramientas">
+<a href="#mercado"><span>01</span>Oportunidades</a>
+<a href="saas.html"><span>02</span>SaaS e IA ↗</a>
+<a href="#pauta"><span>03</span>Simular anuncios</a>
+<a href="#gestores"><span>04</span>Gestores de redes</a>
+<a href="#utm"><span>05</span>Enlaces UTM</a>
+<a href="#agenda"><span>06</span>Calendario fiscal</a>
+<a href="#casos"><span>07</span>Casos argentinos</a>
+<a href="#radar"><span>08</span>Radar de cambios</a>
+<a href="#pares"><span>+</span>Ensayo de videos</a>
+</nav></aside>
+<div class="panel"><div class="cap">Argentina → EE. UU. &nbsp; / &nbsp; 15 dic 2026</div>
+<section id="p-mercado" class="stack">
+<h1>¿Qué problema vale la pena probar?</h1>
+<p class="lead">Explorá señales de demanda en Estados Unidos y evaluá qué evidencia tenés para ofrecer una solución desde Argentina.</p>
+<div class="filters"><label>Oportunidad<select id="market"></select></label><button id="exportMarkets">Comparar en CSV</button></div>
+<div class="two"><article id="signal"></article>
+<div class="box dark"><h2>¿Qué comprobaste?</h2><p class="muted">Evaluá tu caso en cada nicho. El avance refleja tus respuestas y no estima la rentabilidad.</p>
+<div id="scores"></div><div id="progress" aria-live="polite"></div><div class="meter"><i id="meter"></i></div><p id="next" class="muted"></p></div></div>
+<div class="box"><h2>Evidencia por oportunidad</h2><p class="muted">Una tarea pendiente vale cero, un indicio vale uno y una prueba directa vale dos. Los datos se pierden al cerrar la pestaña.</p><div id="ranking"></div></div>
+</section>
+<section id="p-pauta" class="stack" hidden>
+<h1>¿Cuánto podés gastar en anuncios?</h1>
+<p class="lead">Estimá compras, costo de adquisición y margen. Los valores iniciales son ficticios. Cambialos por datos de una campaña dirigida a EE. UU.</p>
+<div class="two">
+<div class="box"><div class="line"><h2>Supuestos en USD</h2><button id="adReset">Ejemplo</button></div>
+<div class="fields">
+<label>Presupuesto de pauta<input inputmode="decimal" id="budget" value="200"></label>
+<label>Producción total<input id="fixed" inputmode="decimal" value="50"></label>
+<label>CPM por mil impresiones<input id="cpm" inputmode="decimal" value="10"></label>
+<label>Clics por impresión (%)<input id="ctr" inputmode="decimal" value="1,5"></label>
+<label>Nuevos pagos por clic (%)<input id="cvr" inputmode="decimal" value="3"></label>
+<label>Reversión total (%)<input id="refund" inputmode="decimal" value="10"></label>
+<label>Venta por cliente sin IVA<input id="price" inputmode="decimal" value="49"></label>
+<label>Costo por alta paga<input id="variable" inputmode="decimal" value="9"></label>
+<label class="full">Objetivo de margen tras pauta y producción<input id="goal" inputmode="decimal" value="100"></label>
+</div><p class="muted">Costo por alta antes de devoluciones, incluidas comisiones netas y entrega. Se aplica también al cliente que revierte el pago. Suponemos una compra por alta y devoluciones totales. No incluye costos fijos de empresa, impuestos propios ni retiro.</p></div>
+<div class="box dark" aria-live="polite" id="adResults"></div></div>
+<div class="box"><h2>¿Qué pasa si la conversión cambia?</h2><div id="sens"></div><div class="row"><button id="adCsv">Descargar escenarios</button><a href="alcance.html">Comparar con campañas reales</a></div></div>
+</section>
+<section id="p-gestores" hidden class="stack">
+<h1>Elegí un gestor de redes</h1>
+<p class="lead">Compará el costo de gestionar Instagram, Facebook, TikTok y YouTube para cada marca. Una persona publica un video original por marca y semana en cuatro perfiles durante cuatro semanas. Instagram profesional, página de Facebook, TikTok y Shorts, en un espacio de trabajo. Sin exigir API, sin impuestos ni prueba de pago argentino.</p>
+<div class="box">
+<div class="filters"><label>Marcas<select id="brands"><option value="1">1 marca</option><option value="5">5 marcas</option><option value="10">10 marcas</option></select></label><button id="toolCsv">Descargar comparación</button></div>
+<div id="tools"></div><p class="muted">Corte documental del 15/12/2026. Los importes conocidos están en USD por mes. Cuando falta precio mensual, revisá las condiciones. Confirmá límites de publicaciones, usuarios, automatización, impuestos y acceso al tipo de cuenta antes de pagar.</p>
+</div>
+</section>
+<section id="p-utm" hidden class="stack">
+<h1>Un enlace por campaña</h1><p class="lead">Usá nombres públicos y sin datos personales. La vista previa se genera en tu dispositivo. El enlace no se visita ni se publica. El filtro no detecta todos los datos privados. Usá solo páginas públicas.</p>
+<div class="two"><div class="box"><div class="fields">
+<label class="full">Página de destino HTTPS<input id="landing" type="url" value="https://example.com/demo"></label>
+<label>Fuente<input id="src" value="youtube"></label><label>Medio<input id="medium" value="organic_social"></label>
+<label>Campaña<input id="campaign" value="oficios_us"></label><label>Contenido<input id="creative" value="video_b03"></label>
+<label class="full">Término opcional<input id="term"></label></div>
+<p class="muted">En las etiquetas, usá letras, números, guiones o espacios. Reemplazamos acentos y espacios. Preservamos parámetros ajenos a UTM y el fragmento. Usá solo destinos públicos, sin tokens, correos ni identificadores.</p></div>
+<div class="box"><h2>Vista previa</h2><textarea id="preview" readonly aria-label="Enlace generado"></textarea><p id="utmStatus" role="status"></p>
+<div class="row"><button id="copy" class="primary">Copiar enlace</button><button id="saveLink">Agregar a la lista</button></div>
+<small>Si varias piezas usan la misma biografía, vas a medir el enlace de la biografía.</small></div></div>
+<div class="box"><div class="line"><h2>Lista de campaña</h2><button id="linksCsv">Exportar CSV</button><button id="emptyLinks">Vaciar</button></div><div id="links"></div></div>
+</section>
+<section id="p-agenda" class="stack" hidden>
+<h1>Fechas que conviene revisar</h1>
+<p class="lead">Elegí las obligaciones que correspondan y descargá un calendario con aviso siete días antes. Son fechas de referencia y estimaciones al corte. Confirmalas con el contador, el banco o el CPA.</p>
+<div class="box"><div class="filters"><label>Área<select id="area"></select></label><label>Desde<input type="date" id="from" value="2026-12-15"></label><label>Hasta<input type="date" id="to" value="2027-12-31"></label></div>
+<div class="line"><label class="tick"><input type="checkbox" id="allDates">Seleccionar las visibles</label><button class="primary" id="ics">Descargar .ics</button></div>
+<p class="muted">Solo las filas de «Recordatorios» son avisos propios del día 15. Si el aviso de siete días ya pasó, revisá la fecha hoy. Importar el archivo es opcional. Confirmá los avisos en tu aplicación. Una copia descargada no se actualiza sola.</p>
+<div id="dates" class="items"></div></div>
+<div class="box"><h2>Plazo por cobro de servicios</h2><p>Simulá 20 días hábiles con dos criterios de inicio. Excluimos fines de semana y únicamente las fechas que agregues. Verificá los <a href="https://www.bcra.gob.ar/consulta-feriados-bancarios/" target="_blank" rel="noopener noreferrer">inhábiles bancarios</a> de todo el intervalo.</p>
+<div class="fields"><label>Posible percepción o acreditación<input id="when" type="date"></label><label>Inhábiles separados por coma<input id="exclude" placeholder="2026-12-25, 2027-01-01"></label></div>
+<p class="note" id="period" aria-live="polite"></p><p class="muted">No determina el hecho de cobro de un intermediario, la excepción a liquidar ni el vencimiento legal. Revisá el escenario más temprano con Comercio Exterior.</p></div>
+</section>
+<section id="p-casos" class="stack" hidden>
+<h1>¿Qué se pudo comprobar en Argentina?</h1>
+<p class="lead">Observatorio de evidencia pública. Cada ficha indica qué se conoce del origen, el mercado y el resultado. Las etapas no acreditan automáticamente pasos anteriores. «Pago» significa gasto declarado por el comprador. «Banco» es un relato histórico sin auditoría independiente.</p>
+<div class="box"><div class="filters"><label>Buscar<input id="caseQuery" placeholder="Canal, actividad o país"></label><label>Última etapa observada<select id="stage"><option value="">Todas</option><option value="audiencia">Audiencia</option><option value="contacto">Contacto</option><option value="venta">Venta</option><option value="pago">Pago</option><option value="banco">Banco</option></select></label><button id="casesCsv">Exportar CSV</button></div>
+<p id="caseCount" role="status" class="muted"></p></div>
+<div class="cards" id="cases"></div>
+</section>
+<section id="p-radar" class="stack" hidden>
+<h1>Radar de cambios</h1><p class="lead">Contrastá reglas publicadas y fechas anunciadas con sus fuentes oficiales. La copia local muestra el corte editorial. No consulta sitios ni vigencias en tiempo real.</p>
+<div class="box"><div class="filters"><label>Buscar por tema o entidad<input id="radarQuery" placeholder="BCRA, Google, IVA, IA…"></label><label>Vista<select id="radarType"><option value="">Todas las fichas</option><option value="vigencia">Fechas y cambios</option><option value="regla">Controles permanentes</option></select></label><button id="radarCsv">Descargar revisión</button></div><p id="radarCount" class="muted" role="status"></p></div>
+<div class="cards" id="radar"></div>
+</section>
+<section id="p-pares" class="stack" hidden>
+<h1>Probá dos enfoques de video</h1><p class="lead">Usá publicaciones originales comparables, con el mismo tiempo de observación. Ingresá un solo resultado por pieza, siempre con la misma definición.</p>
+<div class="two"><div class="box"><div class="line"><h2>Seis pares</h2><button id="pairReset">Vaciar</button></div>
+<label class="input">Diseño<select id="design"><option value="pares">Dos enfoques comparables</option><option value="series">Antes y después con control</option></select></label><p class="muted">Para el segundo diseño, A es antes y B después. La serie intervenida ocupa los pares 1 a 3 y el control los pares 4 a 6.</p><label class="input">Métrica<select id="metric"><option>Vistas de EE. UU.</option><option>Sesiones de EE. UU.</option><option>Activaciones de EE. UU.</option><option>Compradores de EE. UU.</option></select></label>
+<div id="pairInputs"></div><p class="muted">Datos iniciales ficticios. Si falta el desglose de un país, dejá la celda vacía. Cambiar diseño o métrica vacía la tabla.</p></div>
+<div class="box dark" id="pairResults" aria-live="polite"></div></div>
+<div class="row"><button id="pairCsv">Descargar pares</button><a href="alcance.html">Ver costos por campaña</a></div>
+</section>
+</div>
+</main>
+<footer>Edición del 15/12/2026 · Usá datos de ejemplo y guardá las exportaciones en privado. Sin cookies ni almacenamiento de tus entradas. <a href="https://github.com/Nicolopez603/monetizacion-desde-argentina" target="_blank" rel="noopener noreferrer">Repositorio abierto</a></footer>
+<script type="application/json" id="base">{"oportunidades":[{"id":"reformas","nicho":"Cambios de presupuesto de obra","cliente":"Contratista residencial que cotiza por ambiente","demanda":"[Autorreportado] Harvard JCHS, 22/10/2026. Proyecta cerca de USD 525.000 millones anuales de gasto en mejoras y reparaciones hasta el tercer trimestre de 2027.","competencia":"[Hecho-oficial] Joist Basics permite hasta cinco documentos al mes. Elite incluye órdenes de cambio.","prueba":"[Hipótesis] Compará dos presupuestos ficticios de formatos distintos y resumí las diferencias por ambiente antes de cargarlas en la herramienta de trabajo.","riesgo":"[Hipótesis] El gasto de obra incluye materiales y trabajo. Si ya gestionan todo en Joist, la función puede ser redundante.","url":"https://www.jchs.harvard.edu/blog/remodeling-spending-continues-stagnate","urlCompetencia":"https://www.joist.com/pricing/"},{"id":"devoluciones","nicho":"Devoluciones por artículo y talle","cliente":"Responsable de una tienda de indumentaria en EE. UU.","demanda":"[Autorreportado] NRF y Happy Returns estimaron devoluciones del 19,3 % de las ventas en línea para 2025. La encuesta empresarial se centró en grandes comercios de EE. UU.","competencia":"[Hecho-oficial] Loop ofrece gestión de devoluciones y cambios en Shopify. Checkout+ se anuncia gratis para marcas con al menos 5.000 pedidos anuales.","prueba":"[Hipótesis] Usá archivos de venta y devolución ficticios para calcular el costo recuperable por variante y priorizar un cambio de ficha.","riesgo":"[Hipótesis] La tasa de cadenas grandes puede diferir de una tienda chica. Una devolución tampoco equivale al costo total del artículo.","url":"https://cdn.nrf.com/media-center/press-releases/consumers-expected-to-return-nearly-850-billion-in-merchandise-in-2025","urlCompetencia":"https://apps.shopify.com/loop-returns"},{"id":"fotografia","nicho":"Control de entregas fotográficas","cliente":"Estudio independiente con varios pedidos de fotos","demanda":"[Hecho-oficial] BLS contabiliza unos 145.000 puestos de fotógrafo en EE. UU. en 2025. El 67 % correspondía a trabajadores por cuenta propia.","competencia":"[Hecho-oficial] Pixieset ofrece 3 GB de almacenamiento en su plan gratuito de galería.","prueba":"[Hipótesis] Compará localmente la lista de fotos elegidas con los nombres de archivos entregables sin subir imágenes.","riesgo":"[Hipótesis] Los puestos no equivalen a estudios. El sistema de galerías puede resolver el control sin otro producto.","url":"https://www.bls.gov/ooh/Media-and-Communication/Photographers.htm","urlCompetencia":"https://pixieset.com/pricing/"},{"id":"paseos","nicho":"Cobertura de turnos de paseadores","cliente":"Pequeño equipo de cuidadores de mascotas","demanda":"[Autorreportado] APPA estimó USD 14.300 millones en otros servicios para mascotas en EE. UU. en 2025. La categoría incluye paseos y también seguros y otras actividades.","competencia":"[Hecho-oficial] Time To Pet muestra USD 72 mensuales en Team para dos usuarios activos y ofrece gestión de ausencias.","prueba":"[Hipótesis] Simulá una ausencia y sugerí reemplazos en una agenda ficticia con las restricciones horarias del equipo.","riesgo":"[Hipótesis] El proveedor ya identifica solapamientos. Confirmá si sigue costando asignar reemplazos tras la alerta.","url":"https://americanpetproducts.org/industry-trends-and-stats","urlCompetencia":"https://www.timetopet.com/pricing"},{"id":"parques","nicho":"Cuaderno de viaje para parques","cliente":"Visitante que quiere registrar su viaje por parques de EE. UU.","demanda":"[Hecho-oficial] National Park Service registró más de 323 millones de visitas recreativas en 2025, incluidas visitas repetidas.","competencia":"[Hecho-oficial] La app gratuita del NPS ya ofrece mapas interactivos y recorridos.","prueba":"[Hipótesis] Probá un cuaderno imprimible y un video en inglés que muestren cómo registrar recuerdos de un parque.","riesgo":"[Hipótesis] Una visita al parque no identifica un comprador estadounidense. Hay una alternativa gratuita.","url":"https://www.nps.gov/orgs/1207/03-13-26-2025-visitation-statsitics.htm","urlCompetencia":"https://www.nps.gov/subjects/digital/nps-apps.htm"},{"id":"mudanzas","nicho":"Reparto de tareas de mudanza","cliente":"Hogar que coordina una mudanza dentro de EE. UU.","demanda":"[Hecho-oficial] Census Bureau estima que en 2025 el 11,6 % de la población cambió de residencia y el 2,08 % se mudó a otro estado.","competencia":"[Hecho-oficial] PODS publicó el 24/06/2026 un calendario para mudanzas de larga distancia que empieza ocho semanas antes.","prueba":"[Hipótesis] Ofrecé una plantilla con fecha de mudanza, responsables y tareas que se reprograman si se posterga.","riesgo":"[Hipótesis] La demanda es ocasional. Evitá pedir direcciones reales o suplantar trámites postales.","url":"https://www.census.gov/topics/population/migration/guidance/acs-1yr.html","urlCompetencia":"https://www.pods.com/blog/the-ultimate-long-distance-moving-timeline"},{"id":"propuestas","nicho":"Calendario interno de propuestas","cliente":"Pequeña empresa de EE. UU. que ya prepara ofertas federales","demanda":"[Hecho-oficial] La SBA informó cerca de USD 273.000 millones en contratos y subcontratos federales a pequeñas empresas en el año fiscal 2025.","competencia":"[Hecho-oficial] SAM.gov permite buscar sin cuenta y, con cuenta, guardar búsquedas y seguir cambios.","prueba":"[Hipótesis] Transformá una convocatoria pública no sensible en una lista de revisión con fechas y responsables. Pedí validación humana.","riesgo":"[Hipótesis] El cliente debe poder contratar al proveedor externo. Excluí documentos reservados y no ofrezcas presentar propuestas en su nombre.","url":"https://www.sba.gov/sba-newsroom/2026/06/25/sba-releases-fy25-scorecard-small-business-contracting/","urlCompetencia":"https://sam.gov/opportunities"}],"gestores":[{"plataforma":"Metricool","marcas":1,"plan":"Free","mensual":0,"condiciones":"Una marca y hasta 20 publicaciones al mes. Con 16 alcanza. Sin acceso a la API de Metricool.","url":"https://metricool.com/es/premium/"},{"plataforma":"Buffer","marcas":1,"plan":"Essentials","mensual":24,"condiciones":"4 canales, un usuario. El plan gratuito admite 3 canales. YouTube Shorts.","url":"https://support.buffer.com/en-us/articles/buffer-pricing-and-features-6pJrOPuzIt"},{"plataforma":"Zernio","marcas":1,"plan":"Social","mensual":12,"condiciones":"4 cuentas todo el mes. Incluye 2 sin cargo por equipo. Prorrateo diario. Las cuentas de anuncios suman aparte.","url":"https://docs.zernio.com/pricing/social"},{"plataforma":"SocialBee","marcas":1,"plan":"Bootstrap","mensual":29,"condiciones":"Un usuario y un espacio compartido. Incluye hasta 5 perfiles.","url":"https://help.socialbee.com/hc/en-us/articles/29979180746263--Which-Pricing-Plan-Should-I-Choose"},{"plataforma":"Metricool","marcas":5,"plan":"Starter 5","mensual":25,"condiciones":"Una cuenta por red y marca. Sujeto a uso razonable. Sin acceso a la API de Metricool.","url":"https://metricool.com/es/premium/"},{"plataforma":"Buffer","marcas":5,"plan":"Essentials","mensual":100,"condiciones":"20 canales, un usuario. El plan gratuito admite 3 canales. YouTube Shorts.","url":"https://support.buffer.com/en-us/articles/buffer-pricing-and-features-6pJrOPuzIt"},{"plataforma":"Zernio","marcas":5,"plan":"Social","mensual":78,"condiciones":"20 cuentas todo el mes. Incluye 2 sin cargo por equipo. Prorrateo diario. Las cuentas de anuncios suman aparte.","url":"https://docs.zernio.com/pricing/social"},{"plataforma":"SocialBee","marcas":5,"plan":"Bootstrap + 3 packs de 5 perfiles","mensual":74,"condiciones":"Un usuario y un espacio compartido. Base de USD 29 más 3 × USD 15. Confirmar complementos en la compra.","url":"https://help.socialbee.com/hc/en-us/articles/45076577199639-How-to-add-more-users-workspaces-or-profiles-without-upgrading-your-plan"},{"plataforma":"Metricool","marcas":10,"plan":"Starter 10","mensual":45,"condiciones":"Una cuenta por red y marca. Sujeto a uso razonable. Sin acceso a la API de Metricool.","url":"https://metricool.com/es/premium/"},{"plataforma":"Buffer","marcas":10,"plan":"Essentials","mensual":165,"condiciones":"40 canales, un usuario. El plan gratuito admite 3 canales. YouTube Shorts.","url":"https://support.buffer.com/en-us/articles/buffer-pricing-and-features-6pJrOPuzIt"},{"plataforma":"Zernio","marcas":10,"plan":"Social","mensual":138,"condiciones":"40 cuentas todo el mes. Incluye 2 sin cargo por equipo. Prorrateo diario. Las cuentas de anuncios suman aparte.","url":"https://docs.zernio.com/pricing/social"},{"plataforma":"SocialBee","marcas":10,"plan":"Bootstrap + 7 packs de 5 perfiles","mensual":134,"condiciones":"Un usuario y un espacio compartido. Base de USD 29 más 7 × USD 15. Confirmar complementos en la compra.","url":"https://help.socialbee.com/hc/en-us/articles/45076577199639-How-to-add-more-users-workspaces-or-profiles-without-upgrading-your-plan"}],"agenda":[{"fecha":"2026-12-21","area":"Monotributo","tipo":"Proyección","titulo":"Cuota de diciembre","detalle":"El 20 cae domingo. Aplicando la regla general se pasa al primer día hábil siguiente. Confirmá el calendario de ARCA.","url":"https://www.arca.gob.ar/monotributo/ayuda/pagos.asp"},{"fecha":"2026-12-23","area":"IVA","tipo":"Excepción","titulo":"IVA con terminación 8 o 9","detalle":"RG 5934/2026, art. 1. Para régimen general, declaración y saldo de noviembre. Para micro y pequeñas empresas alcanzadas, ingreso diferido de septiembre. No se extiende a todos los responsables.","url":"https://nuevaweb.boletinoficial.gob.ar/detalleAviso/primera/351691/20261211"},{"fecha":"2026-12-31","area":"Participaciones","tipo":"Corte","titulo":"Participaciones en el exterior","detalle":"Si te alcanza la RG 4697, relevá la situación al cierre. No es la fecha de presentación.","url":"https://www.argentina.gob.ar/normativa/nacional/norma-336337/actualizacion"},{"fecha":"2027-01-01","area":"IIBB","tipo":"Vigencia","titulo":"CABA y acreditaciones en cuentas de pago","detalle":"Inicio previsto del régimen SIRCUPA de CABA. Verificá jurisdicción, padrón y exclusiones antes de atribuir una recaudación.","url":"https://imagenes.agip.gob.ar/normativa/resoluciones/2026/agip/resolucion-n-432-agip2026"},{"fecha":"2027-01-01","area":"Privacidad","tipo":"Vigencia","titulo":"California, definición de empresa","detalle":"Actualización del umbral de ingresos de CCPA a USD 28.488.750. Hay otros criterios independientes.","url":"https://www.cppa.ca.gov/regulations/cpi_adjustment.html"},{"fecha":"2027-01-01","area":"IIBB","tipo":"Cambio anunciado","titulo":"SIRTAC en CABA","detalle":"Res. 431/AGIP/2026, arts. 9 y 30. Revisá las operaciones alcanzadas y la acreditación de exclusiones ante AGIP, incluso si solo exportás.","url":"https://imagenes.agip.gob.ar/normativa/resoluciones/2026/agip/resolucion-n-431-agip2026"},{"fecha":"2027-01-12","area":"IA","tipo":"Cambio anunciado","titulo":"Escrituras de caché en Gemini 4","detalle":"Se anuncia una tarifa de 1,25 veces el precio base de entrada del nivel de servicio. Revisá los modelos y las tarifas antes de presupuestar.","url":"https://ai.google.dev/gemini-api/docs/pricing"},{"fecha":"2027-01-31","area":"YouTube","tipo":"Acción","titulo":"Revisar y aceptar módulos de monetización","detalle":"Solo para quienes quieran seguir monetizando mediante las funciones correspondientes del YPP. Leé las condiciones en Studio con anticipación.","url":"https://support.google.com/youtube/answer/12843009?hl=en"},{"fecha":"2027-02-01","area":"YouTube","tipo":"Cambio anunciado","titulo":"Nuevos umbrales en YouTube","detalle":"Verificá los requisitos de ingreso a anuncios y Premium y las reglas de actividad. No confundir con el acceso temprano.","url":"https://support.google.com/youtube/answer/12843009?hl=en"},{"fecha":"2027-02-01","area":"Apps","tipo":"Cambio anunciado","titulo":"Google Play, descargas externas en EE. UU.","detalle":"Plazo anunciado para reportar y pagar por las descargas exitosas alcanzadas en External Content Links. Los cargos por transacciones tienen otra fecha.","url":"https://support.google.com/googleplay/android-developer/answer/15582165?hl=en"},{"fecha":"2027-02-05","area":"Monotributo","tipo":"Proyección","titulo":"Recategorización de febrero","detalle":"Revisá los 12 meses anteriores y si corresponde recategorizar. Fecha ordinaria sujeta a prórroga.","url":"https://www.arca.gob.ar/monotributo/ayuda/recategorizacion.asp"},{"fecha":"2027-03-01","area":"Apps","tipo":"Cambio anunciado","titulo":"Google Play, vendedor por territorio","detalle":"Revisá el paso al esquema de mercado en las tiendas enumeradas. Comprobá si afecta los países donde está publicada tu app.","url":"https://support.google.com/googleplay/android-developer/answer/7645364?hl=en"},{"fecha":"2027-03-01","area":"IA","tipo":"Cambio anunciado","titulo":"OpenAI, modalidad Ultrafast","detalle":"La promoción de GPT-6.2 Astra y Sol finaliza el 28/02 en hora del Pacífico. Desde el 01/03, Ultrafast pasa a seis veces la tarifa Standard. No modifica por sí sola el ejemplo Standard del simulador.","url":"https://developers.openai.com/api/docs/pricing"},{"fecha":"2027-03-31","area":"Plataformas","tipo":"Cambio anunciado","titulo":"Fin de procesamiento en Lemon Squeezy","detalle":"Migrá antes de esta fecha. Verificá renovaciones, bajas, saldos y último giro por separado.","url":"https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy"},{"fecha":"2027-04-15","area":"LLC","tipo":"Proyección","titulo":"EE. UU., 1120 pro forma con 5472","detalle":"Solo si corresponde a la entidad y hubo transacción reportable. Cierre calendario 31/12/2026 y sin prórroga. Confirmá con el CPA el canal de envío y el 7004.","url":"https://www.irs.gov/instructions/i5472"},{"fecha":"2027-06-01","area":"LLC","tipo":"Proyección","titulo":"Delaware, impuesto anual de LLC","detalle":"Año 2026, LLC alcanzada en Delaware. USD 400 según la tasa consultada. No trasladar a otros estados o entidades.","url":"https://corp.delaware.gov/alt-entitytaxinstructions/"},{"fecha":"2027-07-28","area":"Participaciones","tipo":"Proyección","titulo":"RG 4697, terminación 0 a 3","detalle":"Presentación ordinaria por el período 2026 solo para los sujetos alcanzados. Revisá prórrogas antes de presentar.","url":"https://arca.gob.ar/participaciones-societarias/regimen-de-informacion/presentacion.asp"},{"fecha":"2027-07-29","area":"Participaciones","tipo":"Proyección","titulo":"RG 4697, terminación 4 a 6","detalle":"Presentación ordinaria por el período 2026 solo para los sujetos alcanzados. Revisá prórrogas antes de presentar.","url":"https://arca.gob.ar/participaciones-societarias/regimen-de-informacion/presentacion.asp"},{"fecha":"2027-07-30","area":"Participaciones","tipo":"Proyección","titulo":"RG 4697, terminación 7 a 9","detalle":"Presentación ordinaria por el período 2026 solo para los sujetos alcanzados. Revisá prórrogas antes de presentar.","url":"https://arca.gob.ar/participaciones-societarias/regimen-de-informacion/presentacion.asp"},{"fecha":"2027-08-05","area":"Monotributo","tipo":"Proyección","titulo":"Recategorización de agosto","detalle":"Comprobá las escalas publicadas y el período. Fecha ordinaria sujeta a prórroga.","url":"https://www.arca.gob.ar/monotributo/ayuda/recategorizacion.asp"}],"radar":[{"entidad":"ARCA","tema":"Monotributo","base":"Cuota ordinaria el día 20. Si es inhábil se desplaza al primer hábil siguiente.","control":"Revisar la agenda y prórrogas, sobre todo al cierre de año.","url":"https://www.arca.gob.ar/monotributo/ayuda/pagos.asp"},{"entidad":"ARCA","tema":"Agenda por impuesto","base":"Calendario general y novedades, con excepciones por obligación y período.","control":"Verificar fecha individual en ARCA sin poner datos del contribuyente acá.","url":"https://www.arca.gob.ar/vencimientos/"},{"entidad":"BCRA","tema":"Cobros de servicios","base":"Texto ordenado del 26/11/2026, punto 2.2. Regla general de 20 días hábiles. Excepciones condicionadas.","control":"Comparar versión, comunicación posterior, concepto y percepción con el banco.","url":"https://www.bcra.gob.ar/archivos/Pdfs/Texord/t-excbio.pdf#page=8"},{"entidad":"BCRA","tema":"Días bancarios","base":"El calendario bancario se verifica por año. La fecha de cobro determina el intervalo a revisar.","control":"Revisar asuetos y días de operación del banco. No convertir un día hábil automáticamente en un día corrido.","url":"https://www.bcra.gob.ar/consulta-feriados-bancarios/"},{"entidad":"ARCA","tema":"Participaciones societarias","base":"Régimen anual con vencimiento escalonado en julio según terminación.","control":"Verificar actos societarios con plazo distinto y eventuales prórrogas.","url":"https://arca.gob.ar/participaciones-societarias/regimen-de-informacion/presentacion.asp"},{"entidad":"ARCA","tema":"Recategorización","base":"Revisión semestral de los parámetros de actividad si corresponde.","control":"Verificar escalas de febrero y agosto, requisitos y cambios de fechas.","url":"https://www.arca.gob.ar/monotributo/ayuda/recategorizacion.asp"},{"entidad":"IRS","tema":"Declaración de entidad extranjera","base":"Formulario 5472 para entidades estadounidenses de dueño extranjero alcanzadas con operaciones reportables.","control":"Revisar revisión del formulario, plazo, canal y prórrogas con un CPA.","url":"https://www.irs.gov/instructions/i5472"},{"entidad":"IRS","tema":"Calendario federal","base":"El 1120 ordinario vence el día 15 del cuarto mes en el supuesto de cierre calendario.","control":"Verificar excepciones y calendario aplicable antes de presentar.","url":"https://www.irs.gov/publications/p509"},{"entidad":"Google Ads","tema":"Límite de facturación","base":"En la mayoría de las campañas ordinarias, hasta 2 veces el promedio diario y 30,4 veces al mes.","control":"Verificar tipo de presupuesto, cambios y moneda antes de escalar.","url":"https://support.google.com/google-ads/answer/10486637?hl=en"},{"entidad":"TikTok Ads","tema":"Disponibilidad y mínimos","base":"El grupo con presupuesto total usa como referencia USD 20 por día. La modalidad diaria exige superar USD 20.","control":"Comprobar país de destino, cuenta, objetivo y mínimo antes de gastar.","url":"https://ads.tiktok.com/resources/help/article/about-lifetime-budgets"},{"entidad":"Google Play","tema":"Experimentos de ficha","base":"Hasta dos variantes de prueba contra la ficha de control.","control":"Verificar número de variantes y tipo de conversión en Play Console.","url":"https://support.google.com/googleplay/android-developer/answer/12053285?hl=en"},{"entidad":"Google Analytics","tema":"Enlaces de campaña","base":"Fuente, medio y campaña permiten comparar adquisición. Los valores diferencian mayúsculas de minúsculas.","control":"Verificar cambios en el etiquetado, el canal y la atribución antes de comparar.","url":"https://support.google.com/analytics/answer/10917952?hl=es"}],"casos":[{"id":"afiliacion-shop","canal":"TikTok Shop","producto":"Afiliación de productos","fecha":"2026-11-27","argentina":"Operación declarada desde Argentina.","eeuu":"Programa de EE. UU., país de los compradores desconocido.","evidencia":"[Autorreportado] Declara unos USD 40 en comisiones el primer mes. Ofrece servicios de producción.","falta":"Elegibilidad, devoluciones, liquidación y retiro. El programa exige radicación en EE. UU.","url":"https://es.linkedin.com/posts/mariana-constantin_un-video-con-1000-vistas-y-ninguna-venta-activity-7532203790406676480-ES2q","etapa":"venta"},{"id":"integraciones-colorado","canal":"Referidos","producto":"10Pines · integraciones e IA","fecha":"2026-11-05","argentina":"Empresa con una ubicación declarada en Buenos Aires.","eeuu":"Cliente de Denver, Colorado.","evidencia":"[Autorreportado] El comprador atribuye el contacto a una recomendación. Informa ampliaciones y renovaciones desde 2025.","falta":"Importe confidencial, ubicación de cada colaborador y banco.","url":"https://clutch.co/profile/10pines?page=2","etapa":"venta"},{"id":"video-esim","canal":"Instagram","producto":"Videos promocionales con IA","fecha":"2026-11-02","argentina":"El autor declara producción desde Argentina.","eeuu":"Una captura muestra 39% de EE. UU. en audiencia.","evidencia":"[Autorreportado] Publicaciones en X mencionan eSIM y proxy. Otra aclara la compra de una cuenta previa, prohibida por Instagram.","falta":"Denominador, período del 39%, control previo, compradores e independencia comercial.","url":"https://x.com/iancccho/status/2117312690448126125","etapa":"audiencia"},{"id":"extension-oregon","canal":"Contacto previo","producto":"10Pines · herramientas para desarrollo","fecha":"2026-10-30","argentina":"Mismo proveedor de Buenos Aires que en el caso de Colorado.","eeuu":"Cliente de Beaverton, Oregón.","evidencia":"[Autorreportado] El cliente indica trato profesional previo con directivos y un primer hito de entrega.","falta":"Origen inicial del vínculo, terminación, pago y banco.","url":"https://clutch.co/profile/10pines?page=2","etapa":"venta"},{"id":"reels-diseno","canal":"Instagram","producto":"Servicios de diseño","fecha":"2026-10-19","argentina":"La persona dice vivir en Argentina.","eeuu":"4% de cuentas alcanzadas de EE. UU. según seguimiento.","evidencia":"[Autorreportado] Cuenta multilingüe, unos 20 días de actividad intensa y ventana de 30 días. Después promocionó publicaciones.","falta":"Detalle por pieza, gasto y altas estadounidenses atribuibles.","url":"https://www.reddit.com/r/InstagramMarketing/comments/1x992i5/has_anyone_successfully_changed_the_geographic/","etapa":"audiencia"},{"id":"infantil-medios","canal":"YouTube y otras redes","producto":"El Reino Infantil · catálogo multilingüe","fecha":"2026-02-06","argentina":"Empresa con sede declarada en Buenos Aires.","eeuu":"EE. UU. lidera los ingresos en redes según la entrevista.","evidencia":"[Autorreportado] México encabeza la audiencia. Se reporta ingreso comercial agregado de varias redes.","falta":"Sin desglose de facturación, RPM, dispositivo, pago emitido o retiro.","url":"https://www.forbesargentina.com/negocios/el-reino-infantil-canal-ninos-mas-visto-espanol-youtube-inicia-una-nueva-etapa-ceo-uruguayo-n85869/amp","etapa":"venta"},{"id":"web-massachusetts","canal":"Búsqueda y Clutch","producto":"Devthion · sitio de alquileres","fecha":"2025-08-07","argentina":"Agencia con ubicación declarada en Buenos Aires.","eeuu":"Comprador de North Attleboro, Massachusetts.","evidencia":"[Autorreportado] El comprador menciona búsqueda y Clutch. Proyecto de marzo a mayo de 2025.","falta":"Primer canal, precio exacto y monto recibido.","url":"https://clutch.co/profile/devthion","etapa":"venta"},{"id":"swift-misiones","canal":"Transferencia bancaria","producto":"Trabajo para clientes del exterior","fecha":"2024-08-09","argentina":"El autor abrió la cuenta en su localidad de Misiones.","eeuu":"Identifica clientes en Estados Unidos y una prueba de giro.","evidencia":"[Autorreportado] Posiblemente desactualizado. El mismo autor informa haber cobrado varias veces por banco tras la consulta inicial.","falta":"No identifica cada orden, precio, primera venta, neto ni tiempo de disponibilidad.","url":"https://www.reddit.com/r/merval/comments/1c6a0kk/comment/lhb1ndq/","etapa":"banco"},{"id":"fintech-ny","canal":"Búsqueda web","producto":"404 Software Crafters · software financiero","fecha":"2023-04-12","argentina":"Equipo declarado en Buenos Aires.","eeuu":"Empresa compradora de Nueva York.","evidencia":"[Autorreportado] Posiblemente desactualizado. La firma compradora menciona búsqueda y comparación de reseñas. Declara invertir menos de USD 10.000.","falta":"Gasto exacto, captación paga u orgánica, banco y monto neto.","url":"https://clutch.co/profile/404-software-crafters","etapa":"pago"},{"id":"mendoza-energia","canal":"Servicios B2B","producto":"Wakapi · software de energía","fecha":"2021-11-26","argentina":"Desarrollo del software desde Mendoza según la nota.","eeuu":"Cliente estadounidense Budderfly.","evidencia":"[Secundario] Posiblemente desactualizado. La nota describe al equipo local como proveedor del desarrollo desde la etapa inicial. Se basa en un comunicado.","falta":"Primer canal de captación, valor del contrato, cobros, banco y lugar de la gestión comercial.","url":"https://www.diariouno.com.ar/economia/empresa-software-mendoza-impulso-al-top-ten-compania-energia-estados-unidos-n879591","etapa":"venta"},{"id":"app-shopify","canal":"Shopify App Store","producto":"TITANPush · aplicación para comercios","fecha":"2021-11-04","argentina":"La empresa declara sede y domicilio legal en Buenos Aires.","eeuu":"Una tienda figura en Estados Unidos.","evidencia":"[Autorreportado] Posiblemente desactualizado. La reseña en inglés muestra 27 minutos de uso. La app admite instalación gratuita.","falta":"Origen de tráfico, domicilio del autor, contratación paga y retención.","url":"https://apps.shopify.com/titanpush/reviews","etapa":"contacto"},{"id":"frontend-ny","canal":"Sitios freelance","producto":"404 Software Crafters · interfaces","fecha":"2021-04-30","argentina":"Mismo equipo de Buenos Aires que en el caso financiero.","eeuu":"Comprador de Nueva York.","evidencia":"[Autorreportado] Posiblemente desactualizado. Descubrió un perfil freelance y declaró gastar unos USD 80.000 entre dos proyectos desde 2016.","falta":"Importe de cada hito, primer pago, sitio exacto y neto bancario.","url":"https://clutch.co/profile/404-software-crafters","etapa":"pago"},{"id":"vivos-salta","canal":"TikTok","producto":"Personaje visual y transmisiones en vivo","fecha":"2021-04-13","argentina":"Producción relatada desde Salta.","eeuu":"El creador destaca el apoyo de seguidores estadounidenses.","evidencia":"[Autorreportado] Posiblemente desactualizado. Describe apoyo del público de EE. UU. y transmisiones en vivo.","falta":"Porcentaje, tipo de conexión, regalos por territorio y retiro.","url":"https://www.infobae.com/sociedad/2021/04/13/michelo-el-robot-salteno-que-empezo-bailando-en-la-calle-y-se-convirtio-en-el-argentino-con-mas-seguidores-en-tiktok/","etapa":"audiencia"},{"id":"youtube-ingles","canal":"YouTube","producto":"Canal en inglés","fecha":"2021-01-18","argentina":"Una persona en los comentarios dice vivir en Argentina.","eeuu":"Declara mayoría de espectadores de EE. UU.","evidencia":"[Autorreportado] Posiblemente desactualizado. El comentario menciona contenido en inglés. La publicación principal pertenece a otra persona.","falta":"Porcentaje, formato, fechas del panel, monetización y cobro.","url":"https://www.reddit.com/r/PartneredYoutube/comments/l00qn3/changing_youtube_channel_location_country_of/","etapa":"audiencia"}]}</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const base=JSON.parse(el('base').textContent);
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const show=(id,html)=>{el(id).innerHTML=html};
+const plain=(id,txt)=>{el(id).textContent=txt};
+const fmt=(x,d=2)=>Number.isFinite(x)?x.toLocaleString('es-AR',{minimumFractionDigits:d,maximumFractionDigits:d}):'—';
+const usd=x=>Number.isFinite(x)?'USD '+fmt(x):'—';
+const link=(u,t)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(u)+'">'+esc(t)+' ↗</a>';
+const tag=(s,warm=false)=>'<span class="tag'+(warm?' warm':'')+'">'+esc(s)+'</span>';
+const option=(k,s)=>'<option value="'+esc(k)+'">'+esc(s)+'</option>';
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function table(headers,rows){
+ return '<div class="sheet"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')+
+ '</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+function summary(rows){return '<dl>'+rows.map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>'}
+function download(name,text,type){
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([text],{type:type+';charset=utf-8'}));a.download=name;
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+}
+function csv(rows){
+ const field=v=>{
+   if(typeof v==='number')return Number.isFinite(v)?String(v).replace('.',','):'';
+   let s=String(v??'').replace(/[\r\n\t]/g,' ');
+   if(/^\s*[-=+@]/.test(s))s="'"+s;
+   return '"'+s.replace(/"/g,'""')+'"';
+ };
+ return '\ufeff'+rows.map(r=>r.map(field).join(';')).join('\r\n')+'\r\n';
+}
+const exportTable=(name,rows)=>download(name+'.csv',csv(rows),'text/csv');
+function selectPage(){
+ const hash=location.hash.slice(1);
+ const key=['mercado','pauta','gestores','utm','agenda','casos','radar','pares'].includes(hash)?hash:'mercado';
+ for(const x of document.querySelectorAll('.panel section'))x.hidden=x.id!=='p-'+key;
+ for(const x of document.querySelectorAll('#menu a')){
+   if(x.getAttribute('href')==='#'+key)x.setAttribute('aria-current','page');
+   else x.removeAttribute('aria-current');
+ }
+ document.title=el('p-'+key).querySelector('h1').textContent+' · Argentina';
+}
+window.addEventListener('hashchange',selectPage);
+selectPage();
+
+// Descubrimiento. Los puntos pertenecen a la evidencia que aporta el lector.
+const topics=base.oportunidades;
+const criteria=['Problema repetido','Acceso al comprador','Diferencia comprobada','Intención de pago','Entrega viable con margen'];
+const actions=['Verificá un pedido de ayuda recurrente en el oficio.','Identificá un canal legítimo con compradores del mercado elegido.','Probá la tarea en la alternativa y medí qué queda sin resolver.','Mostrá un precio y medí una compra o un compromiso concreto.','Medí costo variable, soporte y tiempo antes de escalar.'];
+const scores=topics.map(()=>criteria.map(()=>0));
+show('market',topics.map((v,i)=>option(i,v.nicho)).join(''));
+show('scores',criteria.map((v,i)=>'<label>'+esc(v)+'<select id="s'+i+'">'+option(0,'Pendiente')+option(1,'Indicio')+option(2,'Prueba directa')+'</select></label>').join(''));
+function ranked(){return topics.map((v,i)=>({i,title:v.nicho,total:scores[i].reduce((a,b)=>a+b,0)})).sort((a,b)=>b.total-a.total)}
+function rank(){
+ const i=Number(el('market').value), v=topics[i], sorted=ranked();
+ const total=sorted.find(r=>r.i===i).total;
+ const weak=scores[i].indexOf(Math.min(...scores[i]));
+ plain('progress',total+' de 10 puntos de evidencia');
+ el('meter').style.width=(10*total)+'%';
+ plain('next',total===10?'Repetí la prueba con otro comprador antes de ampliar la inversión.':actions[weak]);
+ show('ranking',table(['Nicho','Puntos','Pruebas directas'],sorted.map(r=>[esc(r.title),r.total+' / 10',String(scores[r.i].filter(n=>n===2).length)])));
+}
+function choose(){
+ const i=Number(el('market').value),v=topics[i];
+ show('signal',tag('Mercado estadounidense')+'<h2>'+esc(v.nicho)+'</h2><p>'+esc(v.cliente)+'</p><p>'+esc(v.demanda)+' '+link(v.url,'Fuente')+'</p><p>'+esc(v.competencia)+' '+link(v.urlCompetencia,'Alternativa')+'</p><p class="note">'+esc(v.prueba)+'</p><p class="muted">'+esc(v.riesgo)+'</p>');
+ criteria.forEach((_,k)=>{el('s'+k).value=String(scores[i][k])});rank();
+}
+criteria.forEach((_,k)=>el('s'+k).onchange=()=>{scores[Number(el('market').value)][k]=Number(el('s'+k).value);rank()});
+el('market').onchange=choose;choose();
+el('exportMarkets').onclick=()=>exportTable('oportunidades',[['nicho','cliente',...criteria,'puntos','demanda','competencia','prueba','riesgo','fuente','alternativa'],...ranked().map(r=>{
+ const v=topics[r.i];return [r.title,v.cliente,...scores[r.i],r.total,v.demanda,v.competencia,v.prueba,v.riesgo,v.url,v.urlCompetencia];
+})]);
+
+// Pauta. Valores esperados, sin redondear las conversiones intermedias.
+const adIds=['budget','fixed','cpm','ctr','cvr','refund','price','variable','goal'];
+function dec(raw,max=1e7,places=4){
+ const s=String(raw).trim().replace(',','.');
+ return /^\d+(\.\d+)?$/.test(s)&&(s.split('.')[1]||'').length<=places&&Number(s)<=max?Number(s):null;
+}
+function forecast(x){
+ const {budget,fixed,cpm,ctr,cvr,refund,price,variable,goal}=x;
+ if(adIds.some(k=>!Number.isFinite(x[k])||x[k]<0)||cpm<=0||Math.max(ctr,cvr,refund)>100)return null;
+ const impressions=budget*1000/cpm,clicks=impressions*ctr/100, orderRate=1000/cpm*ctr/100*cvr/100;
+ const paid=budget*orderRate,kept=paid*(100-refund)/100,unit=price*(100-refund)/100-variable;
+ const sales=kept*price,cac=kept>0?(budget+fixed)/kept:null;
+ const lift=orderRate*unit-1;
+ const margin=budget*lift-fixed;
+ const target=goal+fixed;
+ const needed=target===0?0:lift>1e-12?Math.ceil((target/lift)*100-1e-8)/100:null;
+ const threshold=clicks>0&&unit>0?(budget+fixed)/clicks/unit*100:null;
+ return {impressions,clicks,paid,kept,sales,cac,unit,margin,needed,threshold,lift};
+}
+let adRows=[];
+function ads(){
+ const x={};
+ for(const k of adIds){
+   x[k]=dec(el(k).value,['ctr','cvr','refund'].includes(k)?100:1e7);
+   el(k).setAttribute('aria-invalid',String(x[k]===null||(k==='cpm'&&!x[k])));
+ }
+ const r=forecast(x);el('adCsv').disabled=!r;adRows=[];
+ if(!r){show('adResults','<p class="alert">Completá todos los importes y porcentajes. Usá CPM mayor a cero, tasas entre 0 y 100, hasta cuatro decimales y valores de hasta diez millones.</p>');show('sens','');return}
+ const threshold=r.threshold==null?'Sin base':r.threshold>100+1e-10?'Supera el 100 %':fmt(r.threshold)+' %';
+ const note=r.needed==null?'Con estos supuestos, gastar más no alcanza el objetivo. Revisá costos, precio o conversión.':
+ 'Este cálculo supone que el costo y la conversión se mantienen al escalar. No es una promesa de ventas ni un mínimo de la plataforma.';
+ show('adResults','<p class="cap">Margen esperado tras captación</p><p class="amount">'+usd(r.margin)+'</p>'+
+ summary([['Impresiones',fmt(r.impressions,0)],['Clics',fmt(r.clicks)],['Primeros pagos',fmt(r.paid)],['Compradores netos',fmt(r.kept)],['Ventas netas',usd(r.sales)],['Contribución por pago antes de captar',usd(r.unit)],['Costo por comprador neto',usd(r.cac)],['Conversión de equilibrio',threshold],['Pauta total para el objetivo',r.needed==null?'Inalcanzable':usd(r.needed)]])+
+ '<p>'+esc(note)+'</p><p class="muted">Los decimales de compradores representan promedios esperados. Cada resultado real es entero.</p>');
+ const scenarios=[...new Set([x.cvr/2,x.cvr,Math.min(100,x.cvr*1.5)])].map(cvr=>({cvr,...forecast({...x,cvr})}));
+ show('sens',table(['Pagos / clics','Compradores netos','Costo por comprador','Margen'],scenarios.map(v=>[fmt(v.cvr,5)+' %',fmt(v.kept),usd(v.cac),usd(v.margin)])));
+ adRows=[['pauta','produccion','cpm','ctr_pct','conversion_pct','reversion_pct','precio','costo_alta','objetivo','compradores_netos','costo_por_neto','margen','pauta_objetivo'],...scenarios.map(r=>[...adIds.map(k=>k==='cvr'?r.cvr:x[k]),r.kept,r.cac,r.margin,r.needed].map(v=>v==null?'':Number(v.toFixed(6))))];
+}
+adIds.forEach(k=>el(k).oninput=ads);
+el('adReset').onclick=()=>{adIds.forEach(k=>el(k).value=el(k).defaultValue);ads()};
+el('adCsv').onclick=()=>exportTable('pauta',adRows);ads();
+
+function toolsRows(){
+ return base.gestores.filter(r=>r.marcas===Number(el('brands').value)).sort((a,b)=>(a.mensual??Infinity)-(b.mensual??Infinity));
+}
+function managers(){
+ const rows=toolsRows();
+ show('tools','<p class="note">Una persona, '+Number(el('brands').value)*4+' perfiles y '+Number(el('brands').value)*16+' publicaciones en cuatro semanas. El mismo video adaptado a cada perfil.</p><div class="cards">'+
+ rows.map(r=>'<article><div class="line"><h3>'+esc(r.plataforma)+'</h3>'+tag(r.mensual==null?'Cotizar':usd(r.mensual),r.mensual==null)+'</div><p>'+esc(r.plan)+'</p><p>'+esc(r.condiciones)+'</p><p class="muted">'+(r.mensual==null?'Sin precio mensual comprobado':usd(r.mensual/r.marcas)+' por marca')+' · '+link(r.url,'Ver precio')+'</p></article>').join('')+'</div>');
+}
+el('brands').onchange=managers;managers();
+el('toolCsv').onclick=()=>exportTable('gestores',[['gestor','marcas','plan','usd_mes','condiciones','fuente'],...toolsRows().map(r=>[r.plataforma,r.marcas,r.plan,r.mensual,r.condiciones,r.url])]);
+
+// No visitar el enlace. Mantener aparte UTMs y parámetros funcionales.
+const utmIds=['landing','src','medium','campaign','creative','term'];
+const slug=x=>fold(x.trim()).replace(/\s+/g,'_');
+function makeLink(x){
+ const raw=x.landing.trim();
+ if(!/^https:\/\//i.test(raw)||raw.length>2000)return null;
+ try{
+   const u=new URL(raw);
+   let decoded=raw;
+   for(let i=0;i<3;i++){
+     if(/@|[\u0000-\u001f]|(?:[?&#;/]|^)(?:token|access[_-]?token|auth|authorization|secret|key|api[_-]?key|pass(?:word)?|sess(?:ion)?(?:[_-]?id)?|sid|email|user[_-]?id|sig(?:nature)?|code|id[_-]?token|refresh[_-]?token|jwt|x-amz-[a-z-]+|phone|ticket|bearer|auth[_-]?token)\s*=/i.test(decoded))return null;
+     if(!/%[a-f0-9]{2}/i.test(decoded))break;
+     decoded=decodeURIComponent(decoded);
+   }
+   if(!u.hostname||u.username||u.password||/%[0-9a-f]{2}/i.test(decoded)||decoded.includes('@'))return null;
+   for(const k of [...u.searchParams.keys()]){
+     if(/^(token|secret|pass(word)?|key|api_key|auth|access_token|session|email|user_id|signature|code)$/i.test(k))return null;
+     if(/^utm_/i.test(k))u.searchParams.delete(k);
+   }
+   for(const [k,v] of Object.entries({source:x.src,medium:x.medium,campaign:x.campaign,content:x.creative,term:x.term})){
+     const name=slug(v);
+     if(!name&&(k==='content'||k==='term'))continue;
+     if(!/^[a-z0-9][a-z0-9_-]{0,99}$/.test(name))return null;
+     u.searchParams.set('utm_'+k,name);
+   }
+   return u.href;
+ }catch{return null}
+}
+let saved=[];
+function utm(){
+ const value=makeLink(Object.fromEntries(utmIds.map(k=>[k,el(k).value])));
+ el('preview').value=value||'';el('copy').disabled=el('saveLink').disabled=!value;
+ plain('utmStatus',value?'Revisá el destino y probá las redirecciones antes de distribuirlo.':'Completá un destino HTTPS público y etiquetas válidas de hasta 100 caracteres. Evitá datos sensibles.');
+}
+utmIds.forEach(k=>el(k).oninput=utm);utm();
+function listLinks(){
+ el('linksCsv').disabled=el('emptyLinks').disabled=!saved.length;
+ show('links',saved.length?table(['Campaña','Pieza','Destino'],saved.map(s=>[esc(s[1]),esc(s[2]),'<span style="overflow-wrap:anywhere">'+esc(s[0])+'</span>'])):'<p class="muted">Agregá enlaces para descargarlos juntos.</p>');
+}
+el('copy').onclick=async()=>{
+ const v=el('preview').value;if(!v)return;
+ try{await navigator.clipboard.writeText(v);plain('utmStatus','Enlace copiado.')}
+ catch{el('preview').focus();el('preview').select();plain('utmStatus','Texto seleccionado. Copialo con Ctrl+C o ⌘C.')}
+};
+el('saveLink').onclick=()=>{
+ const url=el('preview').value;if(!url)return;
+ if(saved.some(v=>v[0]===url)){plain('utmStatus','Ese enlace ya está en la lista.');return}
+ saved.push([url,slug(el('campaign').value),slug(el('creative').value)]);listLinks();plain('utmStatus','Agregado a la lista local.');
+};
+el('emptyLinks').onclick=()=>{saved=[];listLinks();plain('utmStatus','Lista vacía.')};
+el('linksCsv').onclick=()=>exportTable('enlaces',[['url','campaña','contenido'],...saved]);listLinks();
+
+// Fechas civiles en UTC. La zona del lector no debe correr un día el vencimiento.
+function civil(s){
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(s)||s.slice(0,4)<'1900'||s.slice(0,4)>'9900')return null;
+ const date=new Date(s+'T00:00:00Z');
+ return Number.isFinite(+date)&&date.toISOString().slice(0,10)===s?date:null;
+}
+const pretty=s=>s.split('-').reverse().join('/');
+function business(s,excluded,inclusive){
+ const d=civil(s);if(!d)return null;
+ let n=0;if(!inclusive)d.setUTCDate(d.getUTCDate()+1);
+ while(n<20){
+   const date=d.toISOString().slice(0,10);
+   if(d.getUTCDay()%6!==0&&!excluded.has(date))n++;
+   if(n===20)return date;
+   d.setUTCDate(d.getUTCDate()+1);
+ }
+}
+function simulate(){
+ const s=el('when').value, list=el('exclude').value.split(',').map(x=>x.trim()).filter(Boolean);
+ if(!civil(s)||list.some(x=>!civil(x)))return plain('period','Completá la fecha y revisá los inhábiles con formato AAAA-MM-DD.');
+ const omit=new Set(list);
+ plain('period','Día 20 contando desde ese día hábil si corresponde, '+pretty(business(s,omit,true))+'. Desde el día siguiente, '+pretty(business(s,omit,false))+'. Simulación sin feriados automáticos.');
+}
+el('when').oninput=el('exclude').oninput=simulate;simulate();
+const extra=Array.from({length:12},(_,i)=>({fecha:'2027-'+String(i+1).padStart(2,'0')+'-15',area:'Recordatorios',tipo:'Hipótesis',titulo:'Control mensual de monotributo',detalle:'Recordatorio voluntario para revisar el próximo pago. No es un vencimiento.',url:base.agenda.find(r=>r.area==='Monotributo').url}));
+const events=[...base.agenda,...extra].sort((a,b)=>a.fecha.localeCompare(b.fecha));
+const selected=new Set();
+show('area',option('','Todas')+[...new Set(events.map(r=>r.area))].sort().map(x=>option(x,x)).join(''));
+function line75(line){
+ const enc=new TextEncoder();let out='',bytes=0;
+ for(const char of line){
+   const len=enc.encode(char).length;
+   if(bytes+len>75){out+='\r\n ';bytes=1}
+   out+=char;bytes+=len;
+ }
+ return out;
+}
+const calText=s=>s.replace(/\\/g,'\\\\').replace(/\r\n|\r|\n/g,'\\n').replace(/[,;]/g,'\\$&');
+function calendar(rows,now=new Date()){
+ const stamp=now.toISOString().replace(/[-:]/g,'').replace(/\.\d+Z/,'Z');
+ const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Monetizacion desde Argentina//Agenda ES//ES','CALSCALE:GREGORIAN'];
+ const seen=new Set();
+ for(const r of rows){
+   const day=r.fecha.replace(/-/g,''), uid=day+'-'+fold(r.area+'-'+r.titulo).replace(/[^a-z0-9]+/g,'-')+'@monetizacion-ar.invalid';
+   if(seen.has(uid))continue;
+   seen.add(uid);
+   lines.push('BEGIN:VEVENT','UID:'+uid,'DTSTAMP:'+stamp,'DTSTART;VALUE=DATE:'+day,'TRANSP:TRANSPARENT',
+   'SUMMARY:'+calText(r.tipo+' · '+r.titulo),'DESCRIPTION:'+calText(r.area+'. '+r.detalle+'\n'+r.url),'URL:'+r.url,
+   'BEGIN:VALARM','TRIGGER:-P7D','ACTION:DISPLAY','DESCRIPTION:'+calText('Revisar '+r.titulo),'END:VALARM','END:VEVENT');
+ }
+ return [...lines,'END:VCALENDAR',''].map(line75).join('\r\n');
+}
+let visible=[];
+function syncDays(){
+ const n=visible.filter(i=>selected.has(i)).length;
+ el('allDates').checked=n>0&&n===visible.length;el('allDates').indeterminate=n>0&&n<visible.length;el('allDates').disabled=!visible.length;
+ el('ics').disabled=!n;plain('ics','Descargar .ics ('+n+')');
+}
+function dates(){
+ const a=el('area').value,from=el('from').value,to=el('to').value;
+ visible=[];let html='';
+ if(!civil(from)||!civil(to)||from>to)html='<p>Revisá ambas fechas y el orden del intervalo.</p>';
+ else events.forEach((r,i)=>{
+   if((a&&r.area!==a)||r.fecha<from||r.fecha>to)return;
+   visible.push(i);
+   html+='<article><label class="tick"><input id="d'+i+'" type="checkbox" '+(selected.has(i)?'checked':'')+'>'+pretty(r.fecha)+' · '+esc(r.titulo)+'</label><p>'+tag(r.area)+' '+tag(r.tipo,true)+'</p><p>'+esc(r.detalle)+' '+link(r.url,'Comprobar')+'</p></article>';
+ });
+ show('dates',html||'<p>No hay fechas visibles con estos filtros.</p>');
+ visible.forEach(i=>el('d'+i).onchange=()=>{if(el('d'+i).checked)selected.add(i);else selected.delete(i);syncDays()});
+ syncDays();
+}
+el('allDates').onchange=()=>{for(const i of visible)if(el('allDates').checked)selected.add(i);else selected.delete(i);dates()};
+for(const id of ['area','from','to'])el(id).onchange=dates;
+el('ics').onclick=()=>{const rows=visible.filter(i=>selected.has(i)).map(i=>events[i]);if(rows.length)download('agenda-argentina.ics',calendar(rows),'text/calendar')};dates();
+
+// Fichas de evidencia, sin consultas externas.
+const matches=(o,id)=>fold(el(id).value.trim()).split(/\s+/).every(term=>fold(Object.values(o).join(' ')).includes(term));
+function casesFiltered(){return base.casos.filter(r=>(!el('stage').value||el('stage').value===r.etapa)&&matches(r,'caseQuery'))}
+function cases(){
+ const list=casesFiltered();
+ plain('caseCount',list.length+' de '+base.casos.length+' fichas · Filtrá por el último hecho documentado.');
+ el('casesCsv').disabled=!list.length;
+ show('cases',list.map(r=>'<article>'+tag(r.etapa)+' '+tag(r.fecha,true)+'<h2>'+esc(r.producto)+'</h2><p class="cap">'+esc(r.canal)+'</p><p><b>Argentina · </b>'+esc(r.argentina)+'</p><p><b>EE. UU. · </b>'+esc(r.eeuu)+'</p><p>'+esc(r.evidencia)+'</p><p class="note"><b>Por comprobar · </b>'+esc(r.falta)+'</p>'+link(r.url,'Ver fuente')+'</article>').join('')||'<p>No hay fichas que documenten esa combinación. Probá otra etapa.</p>');
+}
+function records(name,list){if(list.length){const keys=Object.keys(list[0]);exportTable(name,[keys,...list.map(r=>keys.map(k=>r[k]))])}}
+el('stage').onchange=el('caseQuery').oninput=cases;el('casesCsv').onclick=()=>records('casos',casesFiltered());cases();
+const watch=[...base.agenda.map(r=>({tipo:'vigencia',etiqueta:r.tipo,fecha:r.fecha,entidad:r.area,tema:r.titulo,base:r.detalle,control:'Confirmar el alcance y las prórrogas antes de actuar.',url:r.url})),
+ ...base.radar.map(r=>({tipo:'regla',etiqueta:'Control periódico',fecha:'',...r}))];
+function controls(){return watch.filter(r=>(!el('radarType').value||el('radarType').value===r.tipo)&&matches(r,'radarQuery'))}
+function radar(){
+ const list=controls();
+ plain('radarCount',list.length+' de '+watch.length+' fichas · Un control periódico no implica que haya cambiado una regla.');
+ el('radarCsv').disabled=!list.length;
+ show('radar',list.map(r=>'<article>'+tag(r.etiqueta)+' '+(r.fecha?tag(pretty(r.fecha),true):'')+'<h2>'+esc(r.tema)+'</h2><p class="cap">'+esc(r.entidad)+'</p><p>'+esc(r.base)+'</p><p class="note">'+esc(r.control)+'</p>'+link(r.url,'Consultar fuente')+'</article>').join('')||'<p>Sin coincidencias. Quitá un filtro.</p>');
+}
+el('radarType').onchange=el('radarQuery').oninput=radar;el('radarCsv').onclick=()=>records('radar',controls());radar();
+
+// Pares, una sola métrica y una sola ventana por comparación.
+const examples=[[40,52],[27,37],[105,95],[19,33],[60,60],[24,900]];
+const field=(side,i,n)=>'<input aria-label="Par '+(i+1)+' '+side+'" id="'+side+i+'" inputmode="numeric" value="'+n+'">';
+show('pairInputs',table(['Par','A','B'],examples.map(([a,b],i)=>[String(i+1),field('a',i,a),field('b',i,b)])));
+function median(xs){
+ if(!xs.length)return null;
+ const sorted=[...xs].sort((a,b)=>a-b),i=Math.floor(xs.length/2);
+ return xs.length%2?sorted[i]:(sorted[i-1]+sorted[i])/2;
+}
+function compare(rows){
+ const valid=rows.filter(r=>r.a!==null&&r.b!==null);
+ const diffs=valid.map(r=>r.b-r.a);
+ const top=valid.reduce((best,r)=>!best||Math.max(r.a,r.b)>Math.max(best.a,best.b)?r:best,null);
+ return {n:valid.length,mid:median(diffs),wins:diffs.filter(n=>n>0).length,loss:diffs.filter(n=>n<0).length,tie:diffs.filter(n=>n===0).length,drop:top?.i,other:median(valid.filter(r=>r!==top).map(r=>r.b-r.a))};
+}
+let pairRows=[];
+function series(rows){
+ const diff=r=>r.b-r.a;
+ const intervention=median(rows.filter(r=>r.i<=3).map(diff));
+ const control=median(rows.filter(r=>r.i>3).map(diff));
+ return {intervention,control,effect:intervention===null||control===null?null:intervention-control};
+}
+function robust(rows,fn){
+ const values=rows.map(r=>fn(rows.filter(x=>x!==r))).filter(Number.isFinite);
+ if(!values.length)return '<p>Faltan pares para repetir la medición.</p>';
+ const min=Math.min(...values),max=Math.max(...values);
+ return '<p>Al excluir un par completo por vez, el resultado va de '+fmt(min,1)+' a '+fmt(max,1)+'. '+(min<=0&&max>=0?'El intervalo contiene el cero. Repetí la prueba.':'Comprobá que el cambio supere el mínimo fijado antes de publicar.')+'</p>';
+}
+function pairs(){
+ let bad=false;
+ const value=k=>{const x=el(k),raw=x.value.trim(),v=dec(raw,1e12,0);const error=raw!==''&&v===null;
+  if(error)bad=true;x.setAttribute('aria-invalid',String(error));return v};
+ pairRows=examples.map((_,i)=>({i:i+1,a:value('a'+i),b:value('b'+i)}));
+ const valid=pairRows.filter(r=>r.a!==null&&r.b!==null);
+ const r=compare(valid),grouped=el('design').value==='series';
+ el('pairCsv').disabled=bad||!r.n;
+ if(bad||!r.n)return plain('pairResults',bad?'Ingresá enteros no negativos de hasta un billón.':'Completá ambos lados de un par. Un cero observado es válido.');
+ if(grouped){
+   if(r.n!==6)return plain('pairResults','Completá los tres pares por serie. Si un dato no está disponible, la comparación queda inconclusa.');
+   const t=series(valid);
+   return show('pairResults','<p class="cap">Cambio de la serie intervenida menos cambio del control</p><p class="amount">'+fmt(t.effect,1)+'</p><p>'+esc(el('metric').value)+'</p>'+
+   summary([['Mediana del cambio en los pares 1 a 3',fmt(t.intervention,1)],['Mediana del cambio en los pares 4 a 6',fmt(t.control,1)]])+robust(valid,v=>series(v).effect)+'<p>Resultado exploratorio, sin atribución causal.</p>');
+ }
+ show('pairResults','<p class="cap">Mediana de B menos A</p><p class="amount">'+fmt(r.mid,1)+'</p><p>'+esc(el('metric').value)+'</p>'+
+ summary([['Mediana A',fmt(median(valid.map(r=>r.a)),1)],['Mediana B',fmt(median(valid.map(r=>r.b)),1)],['Pares completos',r.n+' / 6'],['Gana B',r.wins],['Gana A',r.loss],['Empates',r.tie],['Mediana al quitar el par '+r.drop,fmt(r.other,1)]])+
+ robust(valid,v=>compare(v).mid)+'<p>También quitamos el par con la pieza de mayor valor. Si hay empate sale el primero. Un cambio de signo indica fragilidad. No prueba causalidad ni significación estadística.</p>');
+}
+examples.forEach((_,i)=>{el('a'+i).oninput=el('b'+i).oninput=pairs});
+el('design').onchange=el('metric').onchange=el('pairReset').onclick=()=>{examples.forEach((_,i)=>{el('a'+i).value=el('b'+i).value=''});pairs()};
+el('pairCsv').onclick=()=>exportTable('pares',[['diseño','metrica','par','A','B','diferencia_B_menos_A'],...pairRows.map(r=>[el('design').value,el('metric').value,r.i,r.a,r.b,r.a===null||r.b===null?'':r.b-r.a])]);pairs();
+</script></body></html>

@@ -4,11 +4,15 @@ Guía abierta para vender **software, servicios, aplicaciones y contenido digita
 
 **Edición del 15 de diciembre de 2026** · [Índice](INDEX.md) · [Para asistentes de IA](ia/README.md) · [Fuentes](recursos/revision-enlaces.md) · [Cómo contribuir](CONTRIBUTING.md)
 
+**Primera visita** · [15 decisiones para empezar desde Argentina](sintesis/hoja-de-ruta.md) · [14 casos y sus límites](casos/observatorio.md) · [Ingresos Brutos en las 24 jurisdicciones](argentina/mapa-federal.md) · [Agenda de control](argentina/agenda.md).
+
 ## Herramientas abiertas
 
 | Para qué | Acceso |
 |---|---|
-| Preparar una pregunta con sus fuentes | [Elegir asistente y descargar el TXT](https://nicolopez603.github.io/monetizacion-desde-argentina/) · 10 temas y 30 ejemplos para ChatGPT, Claude, Grok Bot y otros asistentes. |
+| Elegir qué probar y cuánto gastar | [Herramientas locales](docs/herramientas.html) · Oportunidades, anuncios, gestores, enlaces de campaña, agenda, casos, radar y comparación de videos. [Fórmulas y uso](experimentos/herramientas.md). |
+| Medir el margen de un SaaS con IA | [Simular clientes, costos, bajas y consumo](docs/saas.html) · [Supuestos](decisiones/economia-ia.md). |
+| Preparar una pregunta con sus fuentes | [Elegir asistente y descargar el TXT](https://nicolopez603.github.io/monetizacion-desde-argentina/) · 11 temas y 45 ejemplos para ChatGPT, Claude, Grok Bot y otros asistentes. |
 | Medir alcance y compras en EE. UU. | [Comparar dos campañas y descargar un CSV](https://nicolopez603.github.io/monetizacion-desde-argentina/alcance.html) · País, volumen, costo por comprador y contribución después de captación. |
 | Comparar cobros | [Simular comisiones, saldo y retiro](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#cobros) · Siete modalidades comerciales y una personalizada. |
 | Llegar a un objetivo | [Estimar ventas por mes](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#meta) · Costos de entrega, gastos, umbral y retiro. |
@@ -16,7 +20,7 @@ Guía abierta para vender **software, servicios, aplicaciones y contenido digita
 | Conectar un agente local | [Servidor MCP de lectura](ia/mcp/uso.txt) · Busca y lee los capítulos públicos con Python 3.10 o posterior. |
 | Revisar la evidencia | [Proceso de revisión semanal](recursos/fuentes-a-monitorear.md) · [Primer control](recursos/revisiones/2026-12-14.md). |
 
-**Sin conexión.** Descargá el proyecto, descomprimilo y abrí `docs/index.html`, `docs/calculadoras.html` o `docs/alcance.html`. Los escenarios se procesan en el dispositivo. Los botones para copiar o descargar funcionan sin entregar los valores a un proveedor de IA. Al visitar un enlace externo o compartir contenido en otro servicio se aplican las condiciones de ese sitio.
+**Sin conexión.** En GitHub, elegí la rama de esta edición y usá Code → Download ZIP. Descomprimí el proyecto y abrí en tu navegador `docs/herramientas.html`, `docs/saas.html`, `docs/index.html`, `docs/calculadoras.html` o `docs/alcance.html`. Los escenarios se procesan en el dispositivo. Los botones para copiar o descargar funcionan sin entregar los valores a un proveedor de IA. Al visitar un enlace externo o compartir contenido en otro servicio se aplican las condiciones de ese sitio.
 
 ## Redes sociales desde Argentina hacia EE. UU.
 

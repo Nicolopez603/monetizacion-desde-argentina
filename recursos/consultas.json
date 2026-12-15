@@ -8,6 +8,28 @@
       ["Vender por primera vez a una empresa", "Quiero vender software desde Argentina a una empresa en EE. UU. Compará transferencia directa y reventa por plataforma. Explicá costos, validaciones, documentación y riesgos de confundir la primera venta con el primer cobro en el banco."]
     ]
   },
+  "operacion": {
+    "name": "Demanda, precios y operación desde Argentina",
+    "detail": "Quince decisiones con casos, pruebas de mercado, costos, agenda y continuidad.",
+    "file": "ia/temas/operacion.txt",
+    "samples": [
+      ["Comprobar si vale la pena una eSIM", "Contrastá el caso de X con otros testimonios locales, identificá explicaciones alternativas y proponé una medición válida de audiencia y compradores en EE. UU."],
+      ["Estudiar anuncios sin copiar", "Compará qué puede inferirse de un anuncio de Meta, TikTok y Google. Prepará una ficha sin atribuirle facturación al competidor."],
+      ["Elegir qué construir", "De las siete tareas del mercado estadounidense, elegí dos que se puedan probar con datos ficticios. Identificá alternativas y señales para abandonar."],
+      ["Presupuestar publicación", "Compará 1, 5 y 10 marcas en cuatro redes. Separá acceso a API de programación manual."],
+      ["Auditar casos argentinos", "Contá por etapa los casos del observatorio. Mostrá qué prueba la experiencia de Misiones y por qué no se puede unir con la venta de otro creador."],
+      ["Mejorar la ficha de una app", "Diseñá una comparación de ficha para EE. UU. en Play y Apple. Explicá cada denominador y cómo medir una compra posterior."],
+      ["Negociar UGC", "Redactá un pedido en inglés para una demo, una publicación y autorización publicitaria. Identificá costos y derechos por separado."],
+      ["Evaluar afiliación", "Compará un programa que admite altas con otro pausado. Verificá elegibilidad del tráfico, reversión y dinero retirable desde Argentina."],
+      ["Decidir un precio", "Recalculá el ejemplo de precios al primer pago y tras una renovación. Indicá qué cambia con reembolsos y soporte."],
+      ["Proponer una demo B2B", "Revisá qué obligaciones pueden aplicar a una oferta desde Argentina a EE. UU. Distinguí una solicitud previa de una campaña y no envíes nada."],
+      ["Poner límites al consumo de IA", "Usá costos de texto, caché, voz e imagen. Recalculá con consumo alto y distinguí margen, caja y recupero."],
+      ["Investigar una jurisdicción", "Compará dos provincias argentinas, una con texto expreso de IIBB y otra inconclusa. Fechá el artículo y prepará preguntas para el contador."],
+      ["Evaluar un foro", "Separá respuestas y autor de una fuente descartada. ¿Qué falta acreditar sobre país, fecha, incentivo, compra y retiro?"],
+      ["Comprar o vender un negocio", "Compará venta de un dominio, activos de un SaaS y participaciones. Identificá restricciones y preguntas para banco, abogado y contador."],
+      ["Migrar renovaciones", "Armá un ensayo ficticio para una migración de Lemon Squeezy. Incluí plazos, prueba de doble cobro, reversión, respaldo y control de caja."]
+    ]
+  },
   "redes": {
     "name": "Redes desde Argentina hacia EE. UU.",
     "detail": "Qué influye en la distribución, qué muestran los casos argentinos y cómo medir ventas por país.",

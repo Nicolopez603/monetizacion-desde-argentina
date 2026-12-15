@@ -1,0 +1,98 @@
+[
+  {
+    "plataforma": "Metricool",
+    "marcas": 1,
+    "plan": "Free",
+    "mensual": 0,
+    "condiciones": "Una marca y hasta 20 publicaciones al mes. Con 16 alcanza. Sin acceso a la API de Metricool.",
+    "url": "https://metricool.com/es/premium/"
+  },
+  {
+    "plataforma": "Buffer",
+    "marcas": 1,
+    "plan": "Essentials",
+    "mensual": 24,
+    "condiciones": "4 canales, un usuario. El plan gratuito admite 3 canales. YouTube Shorts.",
+    "url": "https://support.buffer.com/en-us/articles/buffer-pricing-and-features-6pJrOPuzIt"
+  },
+  {
+    "plataforma": "Zernio",
+    "marcas": 1,
+    "plan": "Social",
+    "mensual": 12,
+    "condiciones": "4 cuentas todo el mes. Incluye 2 sin cargo por equipo. Prorrateo diario. Las cuentas de anuncios suman aparte.",
+    "url": "https://docs.zernio.com/pricing/social"
+  },
+  {
+    "plataforma": "SocialBee",
+    "marcas": 1,
+    "plan": "Bootstrap",
+    "mensual": 29,
+    "condiciones": "Un usuario y un espacio compartido. Incluye hasta 5 perfiles.",
+    "url": "https://help.socialbee.com/hc/en-us/articles/29979180746263--Which-Pricing-Plan-Should-I-Choose"
+  },
+  {
+    "plataforma": "Metricool",
+    "marcas": 5,
+    "plan": "Starter 5",
+    "mensual": 25,
+    "condiciones": "Una cuenta por red y marca. Sujeto a uso razonable. Sin acceso a la API de Metricool.",
+    "url": "https://metricool.com/es/premium/"
+  },
+  {
+    "plataforma": "Buffer",
+    "marcas": 5,
+    "plan": "Essentials",
+    "mensual": 100,
+    "condiciones": "20 canales, un usuario. El plan gratuito admite 3 canales. YouTube Shorts.",
+    "url": "https://support.buffer.com/en-us/articles/buffer-pricing-and-features-6pJrOPuzIt"
+  },
+  {
+    "plataforma": "Zernio",
+    "marcas": 5,
+    "plan": "Social",
+    "mensual": 78,
+    "condiciones": "20 cuentas todo el mes. Incluye 2 sin cargo por equipo. Prorrateo diario. Las cuentas de anuncios suman aparte.",
+    "url": "https://docs.zernio.com/pricing/social"
+  },
+  {
+    "plataforma": "SocialBee",
+    "marcas": 5,
+    "plan": "Bootstrap + 3 packs de 5 perfiles",
+    "mensual": 74,
+    "condiciones": "Un usuario y un espacio compartido. Base de USD 29 más 3 × USD 15. Confirmar complementos en la compra.",
+    "url": "https://help.socialbee.com/hc/en-us/articles/45076577199639-How-to-add-more-users-workspaces-or-profiles-without-upgrading-your-plan"
+  },
+  {
+    "plataforma": "Metricool",
+    "marcas": 10,
+    "plan": "Starter 10",
+    "mensual": 45,
+    "condiciones": "Una cuenta por red y marca. Sujeto a uso razonable. Sin acceso a la API de Metricool.",
+    "url": "https://metricool.com/es/premium/"
+  },
+  {
+    "plataforma": "Buffer",
+    "marcas": 10,
+    "plan": "Essentials",
+    "mensual": 165,
+    "condiciones": "40 canales, un usuario. El plan gratuito admite 3 canales. YouTube Shorts.",
+    "url": "https://support.buffer.com/en-us/articles/buffer-pricing-and-features-6pJrOPuzIt"
+  },
+  {
+    "plataforma": "Zernio",
+    "marcas": 10,
+    "plan": "Social",
+    "mensual": 138,
+    "condiciones": "40 cuentas todo el mes. Incluye 2 sin cargo por equipo. Prorrateo diario. Las cuentas de anuncios suman aparte.",
+    "url": "https://docs.zernio.com/pricing/social"
+  },
+  {
+    "plataforma": "SocialBee",
+    "marcas": 10,
+    "plan": "Bootstrap + 7 packs de 5 perfiles",
+    "mensual": 134,
+    "condiciones": "Un usuario y un espacio compartido. Base de USD 29 más 7 × USD 15. Confirmar complementos en la compra.",
+    "url": "https://help.socialbee.com/hc/en-us/articles/45076577199639-How-to-add-more-users-workspaces-or-profiles-without-upgrading-your-plan"
+  }
+]

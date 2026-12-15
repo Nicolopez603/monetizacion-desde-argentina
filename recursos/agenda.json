@@ -1,0 +1,162 @@
+[
+  {
+    "fecha": "2026-12-21",
+    "area": "Monotributo",
+    "tipo": "Proyección",
+    "titulo": "Cuota de diciembre",
+    "detalle": "El 20 cae domingo. Aplicando la regla general se pasa al primer día hábil siguiente. Confirmá el calendario de ARCA.",
+    "url": "https://www.arca.gob.ar/monotributo/ayuda/pagos.asp"
+  },
+  {
+    "fecha": "2026-12-23",
+    "area": "IVA",
+    "tipo": "Excepción",
+    "titulo": "IVA con terminación 8 o 9",
+    "detalle": "RG 5934/2026, art. 1. Para régimen general, declaración y saldo de noviembre. Para micro y pequeñas empresas alcanzadas, ingreso diferido de septiembre. No se extiende a todos los responsables.",
+    "url": "https://nuevaweb.boletinoficial.gob.ar/detalleAviso/primera/351691/20261211"
+  },
+  {
+    "fecha": "2026-12-31",
+    "area": "Participaciones",
+    "tipo": "Corte",
+    "titulo": "Participaciones en el exterior",
+    "detalle": "Si te alcanza la RG 4697, relevá la situación al cierre. No es la fecha de presentación.",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-336337/actualizacion"
+  },
+  {
+    "fecha": "2027-01-01",
+    "area": "IIBB",
+    "tipo": "Vigencia",
+    "titulo": "CABA y acreditaciones en cuentas de pago",
+    "detalle": "Inicio previsto del régimen SIRCUPA de CABA. Verificá jurisdicción, padrón y exclusiones antes de atribuir una recaudación.",
+    "url": "https://imagenes.agip.gob.ar/normativa/resoluciones/2026/agip/resolucion-n-432-agip2026"
+  },
+  {
+    "fecha": "2027-01-01",
+    "area": "Privacidad",
+    "tipo": "Vigencia",
+    "titulo": "California, definición de empresa",
+    "detalle": "Actualización del umbral de ingresos de CCPA a USD 28.488.750. Hay otros criterios independientes.",
+    "url": "https://www.cppa.ca.gov/regulations/cpi_adjustment.html"
+  },
+  {
+    "fecha": "2027-01-01",
+    "area": "IIBB",
+    "tipo": "Cambio anunciado",
+    "titulo": "SIRTAC en CABA",
+    "detalle": "Res. 431/AGIP/2026, arts. 9 y 30. Revisá las operaciones alcanzadas y la acreditación de exclusiones ante AGIP, incluso si solo exportás.",
+    "url": "https://imagenes.agip.gob.ar/normativa/resoluciones/2026/agip/resolucion-n-431-agip2026"
+  },
+  {
+    "fecha": "2027-01-12",
+    "area": "IA",
+    "tipo": "Cambio anunciado",
+    "titulo": "Escrituras de caché en Gemini 4",
+    "detalle": "Se anuncia una tarifa de 1,25 veces el precio base de entrada del nivel de servicio. Revisá los modelos y las tarifas antes de presupuestar.",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  {
+    "fecha": "2027-01-31",
+    "area": "YouTube",
+    "tipo": "Acción",
+    "titulo": "Revisar y aceptar módulos de monetización",
+    "detalle": "Solo para quienes quieran seguir monetizando mediante las funciones correspondientes del YPP. Leé las condiciones en Studio con anticipación.",
+    "url": "https://support.google.com/youtube/answer/12843009?hl=en"
+  },
+  {
+    "fecha": "2027-02-01",
+    "area": "YouTube",
+    "tipo": "Cambio anunciado",
+    "titulo": "Nuevos umbrales en YouTube",
+    "detalle": "Verificá los requisitos de ingreso a anuncios y Premium y las reglas de actividad. No confundir con el acceso temprano.",
+    "url": "https://support.google.com/youtube/answer/12843009?hl=en"
+  },
+  {
+    "fecha": "2027-02-01",
+    "area": "Apps",
+    "tipo": "Cambio anunciado",
+    "titulo": "Google Play, descargas externas en EE. UU.",
+    "detalle": "Plazo anunciado para reportar y pagar por las descargas exitosas alcanzadas en External Content Links. Los cargos por transacciones tienen otra fecha.",
+    "url": "https://support.google.com/googleplay/android-developer/answer/15582165?hl=en"
+  },
+  {
+    "fecha": "2027-02-05",
+    "area": "Monotributo",
+    "tipo": "Proyección",
+    "titulo": "Recategorización de febrero",
+    "detalle": "Revisá los 12 meses anteriores y si corresponde recategorizar. Fecha ordinaria sujeta a prórroga.",
+    "url": "https://www.arca.gob.ar/monotributo/ayuda/recategorizacion.asp"
+  },
+  {
+    "fecha": "2027-03-01",
+    "area": "Apps",
+    "tipo": "Cambio anunciado",
+    "titulo": "Google Play, vendedor por territorio",
+    "detalle": "Revisá el paso al esquema de mercado en las tiendas enumeradas. Comprobá si afecta los países donde está publicada tu app.",
+    "url": "https://support.google.com/googleplay/android-developer/answer/7645364?hl=en"
+  },
+  {
+    "fecha": "2027-03-01",
+    "area": "IA",
+    "tipo": "Cambio anunciado",
+    "titulo": "OpenAI, modalidad Ultrafast",
+    "detalle": "La promoción de GPT-6.2 Astra y Sol finaliza el 28/02 en hora del Pacífico. Desde el 01/03, Ultrafast pasa a seis veces la tarifa Standard. No modifica por sí sola el ejemplo Standard del simulador.",
+    "url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "fecha": "2027-03-31",
+    "area": "Plataformas",
+    "tipo": "Cambio anunciado",
+    "titulo": "Fin de procesamiento en Lemon Squeezy",
+    "detalle": "Migrá antes de esta fecha. Verificá renovaciones, bajas, saldos y último giro por separado.",
+    "url": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy"
+  },
+  {
+    "fecha": "2027-04-15",
+    "area": "LLC",
+    "tipo": "Proyección",
+    "titulo": "EE. UU., 1120 pro forma con 5472",
+    "detalle": "Solo si corresponde a la entidad y hubo transacción reportable. Cierre calendario 31/12/2026 y sin prórroga. Confirmá con el CPA el canal de envío y el 7004.",
+    "url": "https://www.irs.gov/instructions/i5472"
+  },
+  {
+    "fecha": "2027-06-01",
+    "area": "LLC",
+    "tipo": "Proyección",
+    "titulo": "Delaware, impuesto anual de LLC",
+    "detalle": "Año 2026, LLC alcanzada en Delaware. USD 400 según la tasa consultada. No trasladar a otros estados o entidades.",
+    "url": "https://corp.delaware.gov/alt-entitytaxinstructions/"
+  },
+  {
+    "fecha": "2027-07-28",
+    "area": "Participaciones",
+    "tipo": "Proyección",
+    "titulo": "RG 4697, terminación 0 a 3",
+    "detalle": "Presentación ordinaria por el período 2026 solo para los sujetos alcanzados. Revisá prórrogas antes de presentar.",
+    "url": "https://arca.gob.ar/participaciones-societarias/regimen-de-informacion/presentacion.asp"
+  },
+  {
+    "fecha": "2027-07-29",
+    "area": "Participaciones",
+    "tipo": "Proyección",
+    "titulo": "RG 4697, terminación 4 a 6",
+    "detalle": "Presentación ordinaria por el período 2026 solo para los sujetos alcanzados. Revisá prórrogas antes de presentar.",
+    "url": "https://arca.gob.ar/participaciones-societarias/regimen-de-informacion/presentacion.asp"
+  },
+  {
+    "fecha": "2027-07-30",
+    "area": "Participaciones",
+    "tipo": "Proyección",
+    "titulo": "RG 4697, terminación 7 a 9",
+    "detalle": "Presentación ordinaria por el período 2026 solo para los sujetos alcanzados. Revisá prórrogas antes de presentar.",
+    "url": "https://arca.gob.ar/participaciones-societarias/regimen-de-informacion/presentacion.asp"
+  },
+  {
+    "fecha": "2027-08-05",
+    "area": "Monotributo",
+    "tipo": "Proyección",
+    "titulo": "Recategorización de agosto",
+    "detalle": "Comprobá las escalas publicadas y el período. Fecha ordinaria sujeta a prórroga.",
+    "url": "https://www.arca.gob.ar/monotributo/ayuda/recategorizacion.asp"
+  }
+]

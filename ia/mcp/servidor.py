@@ -162,6 +162,28 @@ decisiones/renovaciones-y-reembolsos.md
 experimentos/margen-por-campania.md
 foros/clutch-fiverr.md
 fuentes/cobertura-argentina.md
+argentina/agenda.md
+argentina/mapa-federal.md
+casos/observatorio.md
+decisiones/afiliados.md
+decisiones/compraventa-negocios.md
+decisiones/continuidad.md
+decisiones/economia-ia.md
+decisiones/precios-y-pruebas.md
+experimentos/distribucion-argentina.md
+experimentos/herramientas.md
+foros/alcance-fuentes-descartadas.md
+foros/clutch-compradores-eeuu.md
+foros/merval-giros-eeuu.md
+foros/resenas-shopify-ar.md
+foros/youtube-primer-retiro.md
+lanzamiento/aso-eeuu.md
+lanzamiento/prospeccion-b2b.md
+redes-sociales/anuncios-competencia.md
+redes-sociales/contratar-ugc.md
+redes-sociales/produccion.md
+sintesis/hoja-de-ruta.md
+sintesis/oportunidades-eeuu.md
 lanzamiento/privacidad-y-publicidad.md
 redes-sociales/atribucion-apps.md
 redes-sociales/atribucion-web.md
@@ -199,6 +221,28 @@ def normalizar(texto):
 
 OMITIR = set("como el desde lo la los las de por para y a que en un una al puedo me se mi es cuanto del cuando quiero si".split())
 CLAVES = {
+    "mapa-federal": "provincias jurisdicciones mapa federal cordoba mendoza chubut tucuman",
+    "agenda": "agenda calendario fechas vencimientos prorrogas ics",
+    "observatorio": "observatorio casos testimonios banco declarados",
+    "produccion": "metricool zernio buffer socialbee automatizar gestores marcas",
+    "anuncios-competencia": "biblioteca anuncios creatividades competidores transparency ads library",
+    "contratar-ugc": "ugc billo joinbrands creadores contratacion licencias",
+    "prospeccion-b2b": "prospeccion outbound can spam dmarc entregabilidad correo b2b",
+    "aso-eeuu": "aso variantes ficha app store optimization",
+    "oportunidades-eeuu": "oportunidades nichos problemas demanda pixieset",
+    "economia-ia": "tokens inferencia cache precios ia voz costos imagen",
+    "continuidad": "migracion renovaciones lemon continuidad respaldo contingencia",
+    "compraventa-negocios": "vender comprar compraventa negocio flippa acquire dominios",
+    "afiliados": "afiliados comisiones partnerstack recomendaciones affiliate",
+    "precios-y-pruebas": "experimento precios ab cohortes pruebas conversion",
+    "distribucion-argentina": "pares series ensayo control argentina",
+    "herramientas": "herramientas descargables offline simuladores",
+    "resenas-shopify-ar": "titanpush reseñas shopify",
+    "merval-giros-eeuu": "misiones swift merval",
+    "youtube-primer-retiro": "comentarios youtube primer retiro",
+    "clutch-compradores-eeuu": "compradores clutch colorado",
+    "alcance-fuentes-descartadas": "descartados fuentes excluidas",
+    "hoja-de-ruta": "quince decisiones hoja de ruta",
     "atribucion-apps": "referrer sandbox play billing lab descargas instalaciones clics atribucion apps",
     "atribucion-web": "checkout utm analytics ga4 metadata webhook web pixel aaip datos",
     "busqueda-y-redes": "search console perfiles google generativeai seo busqueda posicionamiento",

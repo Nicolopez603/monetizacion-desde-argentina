@@ -82,6 +82,13 @@ class Pruebas(unittest.TestCase):
 
     def test_captacion_y_conciliacion(self):
         casos = [
+            ("Metricool Zernio", "redes-sociales/produccion"),
+            ("mapa federal provincias", "argentina/mapa-federal"),
+            ("UGC JoinBrands", "redes-sociales/contratar-ugc"),
+            ("costo inferencia tokens", "decisiones/economia-ia"),
+            ("flippa compraventa", "decisiones/compraventa-negocios"),
+            ("observatorio", "casos/observatorio"),
+            ("ASO variantes", "lanzamiento/aso-eeuu"),
             ("Search Console perfiles", "redes-sociales/busqueda-y-redes"),
             ("Play Billing Lab instalaciones", "redes-sociales/atribucion-apps"),
             ("GA4 UTM Paddle", "redes-sociales/atribucion-web"),
