@@ -1,0 +1,9 @@
+# BlackHatWorld — señal: BAJA (útil para ver tácticas de riesgo y entender qué evitar)
+Se scrapearon 6 hilos (2020–2025). **Nada específico de Argentina con datos utilizables.**
+- [Autorreportado] Stripe/Shopify Payments con LLC de no-residente: reporte de fricción con SSN; respuesta común: usar EIN y formar con Stripe Atlas (13/01/2025). https://www.blackhatworld.com/seo/how-to-verify-stripe-and-shopify-payments-without-an-ssn-for-non-us-citizens.1676275/
+- [Autorreportado] [Compra de cuentas de Stripe o PayPal, 06/05/2025](https://www.blackhatworld.com/seo/stripe-paypal-with-usa-llc-from-banned-country.1711897/). [Hipótesis] Riesgo alto de baneo, retención de fondos y responsabilidad legal por suplantación o falsedad según el caso. [Políticas y alcance](../fuentes/foros.md). No usar.
+- [Autorreportado] [Cuenta de tercero, 06/02/2024](https://www.blackhatworld.com/seo/can-i-receive-google-adsense-payments-to-someone-elses-bank-account.1569188/), posiblemente desactualizado. [Hecho-oficial] 14/12/2026. [Google](https://support.google.com/adsense/answer/6025222?hl=en) admite esa designación bancaria con coincidencia exacta de datos. No equivale a ceder la cuenta o simular identidad. La [excepción argentina](../decisiones/cambios-bcra.md) para mantener USD requiere cuenta propia.
+- [Autorreportado] Hilos de 2020 y 2025 describen fricciones con datos del beneficiario. El material de 2020 puede estar desactualizado. Revisá [Payoneer y perfiles actuales](../decisiones/proveedores-y-costos.md).
+- Hilo OnlyFans agency payouts Argentina (no leído) y "SMM panel/verificaciones de teléfono": **ignorar**, rubros de riesgo.
+
+**[Hipótesis] 14/12/2026.** Utilizar los relatos para identificar señales de riesgo. Las reglas y el contrato del proveedor tienen prioridad. [Matriz de riesgo](../fuentes/foros.md).

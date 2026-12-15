@@ -1,0 +1,10 @@
+# r/Newsletters · cómo conseguir y renovar patrocinios
+
+**Lectura del 14/12/2026.** Dos publicaciones de autores distintos, con audiencias y mercados diferentes. La comunidad es pública. No hay verificación de bancos, países fiscales ni moneda del símbolo $.
+
+| Publicación | Evidencia | Qué limita la comparación |
+|---|---|---|
+| [Fundadores en Hong Kong, 01/02/2026](https://www.reddit.com/r/Newsletters/comments/1qsjxfc/tips_to_find_sponsorship/) | [Autorreportado] La publicación de tres años tenía 1.105 suscriptores y un grupo de WhatsApp de 320 miembros. El editor afirma que dos empresas lo contactaron y pagaron entre $300 y $500 cada una. Entregaba sección, banner y menciones en la comunidad. Había probado espacios gratis al llegar a 800 lectores. | Paquete combinado, comunidad local y encuentros presenciales. No especifica si eran HKD o USD. Las pruebas sin cargo deben identificarse como tales en el historial comercial. |
+| [Boletín urbano, 07/12/2026](https://www.reddit.com/r/Newsletters/comments/1yes65d/anyone_successfully_monetizing_a_local_newsletter/) | [Autorreportado] Unas 3.000 suscripciones, entre 40% y 45% de aperturas y casi 10.000 seguidores en Instagram. Casi todas las ventas de patrocinios fueron únicas. Algunas campañas tuvieron menos de diez clics. | No hay conteo auditado ni ventas atribuidas por la marca. Un comentarista del 08/12 propone una oferta por edición, un enlace medible y un informe al cierre. Es una propuesta del comentarista, sin resultado observado. |
+
+**[Hipótesis] 14/12/2026.** Al cotizar, distinguir menciones en el boletín, derechos de uso y difusión en otros canales. Acordar qué acción atribuir y pedirle al anunciante el resultado. Medir renovaciones sobre campañas que ya llegaron al momento de renovar. El [segundo caso](https://www.reddit.com/r/Newsletters/comments/1yes65d/anyone_successfully_monetizing_a_local_newsletter/) muestra el costo de interpretar aperturas como ventas. [Decisión sobre patrocinios y alternativas](../decisiones/ingresos-de-creadores.md).

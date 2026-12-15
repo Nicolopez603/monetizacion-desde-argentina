@@ -1,0 +1,454 @@
+Monetización desde Argentina | Corte documental del 14/12/2026
+Fuente y atribución: https://github.com/Nicolopez603/monetizacion-desde-argentina
+Texto original bajo CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Las fuentes de terceros conservan sus condiciones. Los enlaces no indican verificación en vivo.
+Los capítulos de decisiones y sus correcciones tienen prioridad sobre testimonios y antecedentes.
+Para normas y tarifas, comprobar fecha, jurisdicción y vigencia en las fuentes primarias.
+Si falta información, identificar la pregunta pendiente. Usar ejemplos sin datos personales.
+
+Tema: Estrategia, demanda y mercados
+
+---
+Archivo: pendientes.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/pendientes.md
+
+# Qué se pudo comprobar y qué necesita una operación real
+
+**Corte documental del 14/12/2026.** En esta auditoría no se tramitaron altas, no se enviaron mensajes y no se movió dinero. Una guía pública puede probar requisitos o una modalidad de retiro. Las decisiones de identidad, producto y conciliación de una cuenta son individuales.
+
+## Los cuatro interrogantes principales
+
+| Punto | Certeza alcanzada | Prueba que aún falta | Criterio para decidir |
+|---|---|---|---|
+| Aprobación de IA y contenido | [Hecho-oficial] [Matriz de 18 categorías](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/aprobacion-y-retiros.md), incluyendo criterios de restricción, supervisión y usos excluidos. | Alta y aprobación del producto publicado, con términos, demo y ejemplos que correspondan a la versión real. | [Hipótesis] Si la modalidad está excluida, descartar ese proveedor para esa oferta. Guardar decisión escrita ante ambigüedad. |
+| Paddle a caja de ahorro USD | [Hecho-oficial] [Países, modalidad internacional, cargo y corte](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/proveedores-y-costos.md) y [campos de conciliación y rastreo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md). | No se encontró un comprobante público que reúna alta argentina, producto, pagador, giro, banco, moneda, costo y cierre cambiario. | [Hipótesis] Es una vía para evaluar. Antes de asumir que liquida en USD, comprobar cuenta elegible, ordenante, banco intermediario y respaldo del ingreso. |
+| Comienzo de los 20 días hábiles | [Hecho-oficial] [BCRA 2.2 y boletos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md). El contrato, disponibilidad del saldo y carácter de la plataforma aportan evidencia. | Un criterio público que fije la misma fecha para todas las marcas, reservas y mínimos de retiro. | [Hipótesis] Contrastar las fechas plausibles. Si el circuito falla con la primera, resolverlo antes de vender. [Dos fechas y una remesa](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md). |
+| Importe y destinatario de la Factura E | [Hecho-oficial] [Contratos y conciliación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/facturacion-mor.md) y [análisis de precedentes e IVA de cargos extranjeros](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/precedentes-fiscales-mor.md). | Criterio expreso que resuelva en bloque las tres marcas, versiones, ventas mixtas y naturaleza de cada descuento. | [Hipótesis] Identificar jurídicamente cada pago. Separar reventa de intermediación, contraprestación de gasto y tratamiento fiscal de contabilidad de caja. |
+
+## Cuándo las alternativas ayudan
+
+- **[Hecho-oficial] 14/12/2026.** [Wallbit y Santander](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/billeteras-y-bancos.md) publican un circuito específico para servicios. [Hipótesis] Es una vía para el caso admitido. No prueba que cualquier remesa agregada de un MoR sea válida en ese circuito.
+- **[Hecho-oficial] 14/12/2026.** [Steam](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/mercados-digitales.md) documenta el pago internacional por SWIFT. [Hipótesis] Es pertinente para catálogo aceptado y requiere analizar regalías. No sirve para disfrazar servicios profesionales.
+- **[Hecho-oficial] 14/12/2026.** [Notion y otras tiendas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/distribucion-en-ingles.md) y [creadores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md) tienen opciones para distintos países. [Hipótesis] Distinguir moneda de venta, saldo, giro y acreditación local. Preguntar si corresponde certificación del punto 5.8.2 al recibir pesos.
+- **[Hipótesis]** También quedan límites de cobertura. [IIBB](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/jurisdicciones.md) desarrolla CABA y provincia de Buenos Aires, más Convenio Multilateral. [Destino](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/impuestos-en-destino.md) cubre cuatro estados de EE. UU. como casos de contraste y otros cinco países. Los grupos cerrados, anuncios sin comprobante y vínculos comerciales se registran como tales. [Comunidades](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/mapa-comunidades.md).
+
+## Qué documento permitiría cerrar cada punto
+
+**[Hipótesis]** Para una operación real, vincular con una clave interna el contrato de ese día, pedido, detalle por entidad, descuentos, disponibilidad, factura, retiro, comprobantes del banco y extracto. Guardar la documentación de clientes fuera del repositorio. La [ficha de comprobación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md) sirve para registrar los resultados, incluidas demoras y rechazos. Confirmalo con un contador y con el banco. [Cuestionario](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md).
+
+---
+Archivo: sintesis/que-modelo-elegir.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/que-modelo-elegir.md
+
+# Qué modelo conviene según producto, presupuesto y comprador
+
+**[Hipótesis] 14/12/2026.** El punto de partida es la transacción que se quiere repetir. Una operación asistida, una descarga, una licencia y un pago publicitario tienen costos, contratos y tiempos distintos. Esta matriz permite elegir sin presuponer experiencia, proyectos, empleo, ubicación provincial ni audiencia previa.
+
+## Comparación para decidir
+
+**[Hipótesis]** Los importes de prueba son límites de gasto voluntarios para comparar alternativas, no mínimos técnicos ni precios típicos. Suponen equipo e Internet disponibles. Excluyen horas, asesoramiento, impuestos y publicidad. Las tasas externas se identifican en la sección siguiente.
+
+| Situación y presupuesto de ensayo | Qué ofrecer | Ruta posible desde Argentina | Qué medir antes de invertir más |
+|---|---|---|---|
+| Conocimiento aplicable a un cliente, USD 0–50 | Servicio delimitado con entregables y aceptación escrita. | Empresa extranjera a banco local por transferencia. [Documentación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md) y E si corresponde. | Tiempo total de venta y entrega, anticipo, saldo, fecha de ingreso y precio efectivo por hora. |
+| Necesidad de una sola vez, USD 0–50 | Plantilla, libro, paquete de recursos o licencia perpetua. | [Etsy, Notion, KDP o itch.io](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/mercados-digitales.md) según contenido. Alternativas de venta directa con revisión de categoría. | Conversión, costo fijo por unidad y soporte posterior. Evitar transformar sin aviso una adaptación manual en producto automatizado. |
+| Uso frecuente, USD 50–150 | SaaS acotado con precio por cuenta, uso o equipo. | [Paddle, Polar, Creem o Dodo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/aprobacion-y-retiros.md) para software aprobado. También contrato B2B directo. | Segunda renovación, margen por cuenta, costo de procesamiento, retenciones, reservas y cancelaciones. |
+| La demanda ya existe en una tienda, USD 0–150 | Plugin, complemento, API u otro componente integrado. | [Canales especializados](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/distribucion-en-ingles.md). Distinguir descubrimiento, facturación y retiro. | Instalación a uso real, costo de revisión, cambios de API, comisión, acceso a compradores y salida de la tienda. |
+| Hay una necesidad móvil, preparar la tarifa de publicación | App con función que aproveche sensores, cámara, movilidad o uso sin conexión. | [App Store o Google Play](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/tiendas-moviles.md). Revisar contrato por país y método de pago. | Activación, compra por país, uso en el segundo ciclo y demora de la liquidación. |
+| Existe una comunidad o capacidad editorial, USD 0–50 | Canal, newsletter, curso, afiliación o patrocinio. | [Ingresos de creadores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md). Distinguir plataforma, anunciante y consumidor. | Margen por mil vistas, por lector y por hora de producción. Medir geografía, devoluciones y plazo de aprobación de comisiones. |
+| Existe una demo jugable o herramienta de escritorio | Juego, recurso o software admitido. | [Steam o itch.io](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/mercados-digitales.md). | Ventas ajustadas, costo de alta, fuente de regalías, devoluciones y giro documentado. |
+
+**[Hecho-oficial] 14/12/2026.** Publicar en [Google Play](https://support.google.com/googleplay/android-developer/answer/6112435?hl=en) cuesta USD 25 por alta y [Apple Developer](https://developer.apple.com/programs/whats-included) USD 99 anuales o equivalente. [Steam Direct](https://partner.steamgames.com/steamdirect) cobra USD 100 por producto, recuperables en condiciones. Para una persona humana, la excepción de liquidación de exportaciones de servicios exige condiciones que se analizan en [BCRA](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md). Confirmalo con un contador y el banco.
+
+**[Hipótesis]** Si el presupuesto disponible no cubre la publicación, validar con muestra, demostración o piloto sin aceptar pagos hasta dejar resuelta la ruta. Si existe un comprador de mayor importe que pide una factura, analizar venta B2B antes de automatizar el checkout. Si el público está disperso entre países, calcular el costo de [mantener impuestos y reglas de consumo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/impuestos-en-destino.md) en venta directa.
+
+**[Autorreportado] 14/12/2026.** Los [datos de Stripe, RevenueCat y ChartMogul](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/datos-de-mercado.md) aportan denominadores. Los casos siguientes ayudan a entender el proceso.
+
+## Tiempo observado al primer dólar
+
+**[Hipótesis] 14/12/2026.** Separá preparación, publicación de precio, primera venta, saldo habilitado, emisión del giro y acreditación bancaria. En YouTube sumá la admisión publicitaria y la primera ganancia. Las siguientes observaciones no forman una distribución estadística. Se eligieron hitos que los autores fecharon, con diferencias de audiencia, canal y esfuerzo. No encontré una mediana comparable para residentes argentinos que vendan a EE. UU. en cada modelo.
+
+| Modelo | Primer hito con dinero y evidencia | Contrapeso y tiempo adicional hasta cobrar |
+|---|---|---|
+| Servicio B2B | [Hipótesis] 14/12/2026. Sin serie confiable del primer contrato en el conjunto de servicios profesionales. [Prueba propuesta](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/primeros-90-dias.md) con revisión a los 14 y 45 días. | No afirmar que el resultado llega «en semanas». El cliente puede tener alta de proveedor y plazo de pago propio. Negociar hito de aceptación y anticipo. |
+| Producto digital | [Autorreportado] [Kit Notion, 04/06/2025](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-notion.md), primera venta en menos de 24 h y USD 59 el día uno. | [Autorreportado] [Otro creador, 29/05/2026](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-digitalproductsellers.md), seguía en cero tras 14 días. Conocer la venta no informa el retiro. |
+| SaaS | [Autorreportado] [InstantRank, 15/02/2026](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-saas-microsaas-indiehackers.md), tres días desde lanzamiento. [Tutti, 2025](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/latam-verificados.md), en torno a un mes tras lanzamiento, con desarrollo previo. | [Autorreportado] [BuildBase, 06/09/2026](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/indie-hackers.md), meses, más de 100 registros y primer cliente de USD 99/mes. [Sync2Sheets, 10/07/2021](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/casos-indie-hackers.md), un par de días tras publicar precios después de trabajar desde mayo. Histórico, posiblemente desactualizado. |
+| App móvil | [Autorreportado] [Radiogram, 12/08/2026](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-iosprogramming-androiddev.md), unas tres semanas hasta una licencia de USD 24,99. [Andrade, 12/02/2026](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/indie-hackers.md), dos meses al primer suscriptor. | [Hecho-oficial] [Apple](https://developer.apple.com/help/app-store-connect/getting-paid/overview-of-receiving-payments), hasta 45 días desde el cierre fiscal bajo condiciones. [Google](https://support.google.com/paymentscenter/answer/7159355?hl=en), inicia giros el 15 siguiente sujeto al umbral. |
+| YouTube | [Autorreportado] [Canal de escritorio, 17/07/2025](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-partneredyoutube.md), USD 2,13 el primer día completo ya monetizado. [Viajes, agosto de 2026](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/youtube-comentarios.md), cinco meses aproximados desde publicar hasta monetizar y otros cuatro hasta superar USD 100. | [Autorreportado] [Otro canal, 29/03/2026](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-newtubers.md), empezó en 2021, estuvo inactivo y recibió su primer pago en 2026. No se conoce el día exacto en que devengó USD 1. |
+
+## Qué números usar para cortar la prueba
+
+**[Cálculo propio] 14/12/2026.** Si probás un SaaS a USD 29 y el costo incremental de procesamiento por suscriptor fuera USD 6, el margen parcial sería 29 − 1,95 de [Checkout](https://www.paddle.com/pricing) − 6 = USD 21,05. Con USD 40 de infraestructura al mes y un [giro de USD 15](https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts), se necesitan tres pagos para cubrir USD 55, pero cuatro para superar el mínimo de plataforma. Con cuatro pagos el resultado parcial da USD 29,20. Si el costo variable sube a USD 18, se necesitan siete pagos para cubrir USD 55. Los USD 6, 18 y 40 son supuestos para probar sensibilidad. Reemplazalos por tus consumos y facturas. Faltan horas, impuestos, FX, soporte y devoluciones.
+
+**[Hipótesis] 14/12/2026.** Instrumentá por cliente ejecuciones, minutos, tokens, reintentos, costos de servicios y horas de soporte. Fijá tope y aviso de uso antes de vender un plan ilimitado. Para comparar con servicios, dividí el margen después de gastos por horas de venta, entrega y soporte. [Registro](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md).
+
+## Qué dato cambiaría la decisión
+
+- **[Hipótesis] 14/12/2026.** Si ya tenés compras recurrentes, empezá directamente por software. Si la audiencia compra una vez, priorizá el kit. Si el cliente necesita capacidad móvil, probá una sola tienda. [Referencias de mercado](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/tiendas-moviles.md).
+- **[Hipótesis] 14/12/2026.** Un pedido de W-9 o cobro por ACH merece indagar el requisito de compras. Una LLC unipersonal sin elección fiscal especial no convierte por sí sola al propietario extranjero en persona estadounidense. [IRS](https://www.irs.gov/instructions/iw8ben) · [alternativas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/estructura-legal.md).
+- **[Hipótesis] 14/12/2026.** Si ningún proveedor documenta el último tramo o si el precio no cubre el costo real, pausá esa ruta. Si se acerca la exclusión, prepará el régimen general con el contador. [Preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+---
+Archivo: sintesis/datos-de-mercado.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/datos-de-mercado.md
+
+# Primer dólar, ventas mensuales y retención · cómo leer las muestras
+
+**Revisión del 14/12/2026.** Se usa [Autorreportado] para una empresa que publica análisis de sus propias cuentas o clientes. Estos datos agregados son distintos de un extracto individual o una estadística oficial. Los tres proveedores venden servicios a quienes desarrollan o cobran software. No se identificó una serie que mida al mismo tiempo operación desde Argentina, residencia fiscal, comprador estadounidense y primer giro conciliado por modelo.
+
+## Una venta y una cuenta con dinero disponible responden preguntas diferentes
+
+| Pregunta | Evidencia | Límite de la comparación |
+|---|---|---|
+| ¿Qué proporción factura rápido tras constituir? | [Autorreportado] [Stripe Atlas, cohorte 2025](https://stripe.com/blog/stripe-atlas-startups-in-2025-year-in-review). Análisis de 23.000 empresas creadas en el año. El 20% cobró al primer cliente dentro de los primeros 30 días desde la incorporación. | Puede haber desarrollo, audiencia y ventas previas a la incorporación. Incluye muchos países. Stripe comercializa el servicio de constitución. |
+| ¿Cuánto tarda el subgrupo rápido? | [Autorreportado] [Misma cohorte](https://stripe.com/blog/stripe-atlas-startups-in-2025-year-in-review). Entre quienes procesaron pagos dentro de los tres primeros meses, mediana de 34 días en 2025 frente a 38 en 2024. | El resto queda fuera de esa mediana. No usar «34 días» como plazo esperado para cualquier emprendimiento ni como plazo para recibir un giro local. |
+| ¿Cuánto tarda una app que cruza un hito? | [Autorreportado] [RevenueCat 2026, hitos desde el lanzamiento](https://www.revenuecat.com/state-of-subscription-apps/). El total de categorías muestra 58 días de mediana para USD 1.000 mensuales y 109 para USD 10.000. | Mirar a la vez la proporción que alcanza cada hito. Son aplicaciones de suscripción de una plataforma, con diferencias de adquisición, madurez, precios y geografía. |
+| ¿Cuánto cuesta sostener la base? | [Autorreportado] [ChartMogul, noviembre 2026](https://chartmogul.com/benchmarks/). Mediana mensual de bajas de clientes 5,6% y de pérdida de MRR 5,8%. Retención anual de clientes 57,8%. | Las medianas de métricas distintas no describen una empresa única. Serie dinámica, global. Cambia por ingreso medio por cuenta. |
+
+## El sesgo de mirar solo a quienes llegaron
+
+**[Autorreportado]** [RevenueCat, State of Subscription Apps 2026](https://www.revenuecat.com/state-of-subscription-apps/), secciones de tiempo al hito y porcentaje de apps nuevas que lo alcanzan en sus dos primeros años. Lectura del 14/12/2026.
+
+| Categoría | Mediana de días hasta USD 1.000 al mes entre quienes llegan | Alcanzan USD 1.000 al mes | Alcanzan USD 10.000 al mes |
+|---|---:|---:|---:|
+| Conjunto | 58 | 17,3% | 4,6% |
+| Juegos | 32 | 20,0% | 8,9% |
+| Negocios | 113 | 14,7% | 1,6% |
+
+**[Cálculo propio]** Como escala visual, en 1.000 apps hipotéticas con esas proporciones agregadas, 173 llegarían a USD 1.000 mensuales y 46 a USD 10.000. No se suman esos dos grupos. Para 1.000 apps de negocios serían 147 y 16 respectivamente. Es una traducción aritmética de la muestra, no una proyección para Argentina.
+
+**[Autorreportado]** [RevenueCat 2026](https://www.revenuecat.com/state-of-subscription-apps/), mira dos cortes de conversión. El capítulo de sede del desarrollador y el capítulo del embudo por geografía presentan indicadores parecidos. En este último la mediana de descarga a pago a 35 días para Norteamérica es **2,56%** y el percentil 90 alcanza 11,3%. Ninguno identifica compradores estadounidenses de un desarrollador argentino en forma aislada.
+
+**[Cálculo propio]** Con 5.000 descargas y una tasa simulada de 2,56%, se obtienen 128 pagadores en esa ventana. Multiplicar por el precio de lista deja fuera planes, devoluciones, baja, comisión, retención y fecha de liquidación. [Tiendas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/tiendas-moviles.md).
+
+## Un SaaS necesita reemplazar bajas antes de crecer
+
+**[Autorreportado]** [ChartMogul, noviembre 2026](https://chartmogul.com/benchmarks/). En su corte por precio, con ingreso medio por cuenta inferior a USD 25, la mediana de baja mensual de clientes es 6%. Por encima de USD 1.000 resulta 3,6%. El informe es descriptivo y no demuestra que subir el precio reduzca la baja.
+
+**[Cálculo propio]** Supuestos de 200 suscriptores a USD 19 y 6% de bajas en el período, sin variaciones de tarifa. Ingreso mensual inicial de USD 3.800. Se pierden 12 clientes y USD 228 de ingreso recurrente. Hacen falta 12 altas del mismo precio solo para recuperar el punto de partida. Otra modalidad con cobro anual exige observar renovación por cohorte y separar caja anticipada de ingreso devengado.
+
+## Registro mínimo para replicar
+
+**[Hipótesis] 14/12/2026.** Por cada producto y país guardar fecha de primera muestra, primera oferta con precio, pago real de tercero, activación, saldo liberado, giro, acreditación documentada, primer uso repetido y primera renovación. Registrar también los que siguen sin vender con fecha de última observación. Conservar muestra y denominador al calcular tasas. [Primeros pagos narrados por sus autores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/que-modelo-elegir.md) · [Directorio argentino y limitaciones](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/trustmrr-argentina-2026-12-14.md) · [Operación por operación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md).
+
+## Dos controles para interpretar relatos individuales
+
+**[Autorreportado] 14/12/2026.** El autor de [r/Entrepreneur](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-entrepreneur.md) mide siete años desde su primer intento, con varios proyectos. En [r/juststart](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-juststart.md), un editor informa un aumento mensual de ingresos con tráfico casi estable. Ninguno acredita resultados específicos de Argentina.
+
+**[Hipótesis]** Registrar a quienes siguen sin ventas al final del período. Para cada oferta, publicar la proporción que vendió dentro de la ventana junto al tiempo entre quienes vendieron. Para ingresos por contenido, medir además qué porcentaje desaparece si se pierde la URL de mayor rendimiento.
+
+---
+Archivo: sintesis/primeros-90-dias.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/primeros-90-dias.md
+
+# Protocolo de validación en 90 días
+
+**[Hipótesis] Fecha de diseño 14/12/2026.** Son cortes de revisión propuestos para experimentar con poco presupuesto. No son tiempos normales ni promesas de lograr una venta. Seleccionar una variante por vez y anotar también los experimentos sin resultados. [Plazos y tasas observadas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/datos-de-mercado.md).
+
+## Días 1 a 14 · elegir la transacción
+
+- [ ] Escribir en una línea en inglés quién compra, qué recibe, en qué plazo, precio total, política de cancelación y país de uso.
+- [ ] Comparar al menos una oferta alternativa que el comprador use hoy. Registrar moneda, fecha y versión. Separar el precio con impuesto del precio antes de impuestos.
+- [ ] Determinar si hay prestación humana, acceso automatizado, licencia, cesión o regalía. Verificar [quién vende y factura](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/precedentes-fiscales-mor.md) y [qué cambia en destino](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/impuestos-en-destino.md).
+- [ ] Preparar una operación de ejemplo. Confirmar con contador y banco [ordenante, percepciones, documentación y plazos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md). Documentar el costo máximo que se acepta perder sin depender del retiro.
+
+## Días 15 a 45 · probar que existe demanda
+
+| Modelo | Experimento mínimo | Señal útil | Señal que obliga a revisar |
+|---|---|---|---|
+| Servicio B2B | Alcance, muestra y cotización para una tarea delimitada. | Un comprador acepta precio, proceso y fecha de pago. | Hay interés pero compras exige otro tipo de entidad, seguro o derechos. |
+| SaaS o API | Demo con límite de uso, precio y mecanismo de baja visible. | Un cliente paga y vuelve a ejecutar la función central. | Solo hay pruebas gratis o cada operación cuesta más que lo cobrado. |
+| Descargable | Una versión de muestra con licencia y guía de uso. | Desconocidos lo compran y usan sin asistencia continua. | Cada venta exige adaptación manual o el mercado prohíbe la categoría. |
+| Aplicación | Prototipo de una capacidad nativa y prueba en dispositivo real. | Uso repetido, conversión por tienda y país. | Los usuarios podrían resolver lo mismo sin instalar o no completan el alta. |
+| Contenido | Serie acotada alrededor de una misma necesidad. Etiquetar enlaces por publicación. | Se suscriben, recomiendan o compran desde el mercado buscado. | Solo crecen vistas desde países o temas ajenos a la oferta. |
+| Juegos y recursos | Página con muestra jugable o descargable y precio verificable. | Compra, uso o lista de deseados que luego convierte. | Las rebajas concentran ventas sin margen ni interés posterior. |
+
+**[Hipótesis]** Para captar interesados, elegir [un canal donde ya buscan ese producto](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/distribucion-en-ingles.md). Registrar visitas calificadas, intentos, rechazos y ventas. Antes de enviar mensajes, revisar [reglas por país](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/lanzamiento/venta-responsable.md). Una lista de espera sin precio acredita curiosidad, todavía falta disposición a pagar.
+
+## Días 46 a 90 · comprobar entrega, cobro y repetición
+
+- [ ] Hacer primero una prueba en entorno de ensayo. En la venta genuina, mantener vinculadas autorización de compra, documento del vendedor, liquidación, retención, retiro y constancia bancaria. [Ficha](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md).
+- [ ] Distinguir saldo pendiente de disponible. Si hay un vencimiento cambiario anterior al corte, se consulta en ese momento. Nunca esperar al día 90 para regularizarlo.
+- [ ] Simular en entorno de prueba una devolución, disputa y cancelación. Verificar próximos cargos, acceso y respaldo fiscal. [Casos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/aprobacion-y-retiros.md).
+- [ ] Medir margen por operación y por hora. Descontar tiempo de venta, entrega, soporte, infraestructura, devoluciones, retiro, conversión y tributos que correspondan.
+- [ ] Si aún no hubo pago, registrar el punto exacto donde se pierde la oportunidad. Si hubo venta sin retiro, resolver elegibilidad y banco antes de aumentar volumen.
+
+## Decidir con un control verificable
+
+**[Hipótesis]** Escalar si hay comprador verificable, resultado entregado, margen y circuito de ingreso documentado. Mantener la venta única cuando no hay uso recurrente. Corregir el medio de cobro si la venta fue rentable pero el saldo quedó inmovilizado. Suspender el canal cuando exige datos falsos, viola políticas o carece de salida documentable. [Qué dato cambiaría la decisión](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/que-modelo-elegir.md#qué-dato-cambiaría-la-decisión) · [Prueba por canal](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/plantilla.md).
+
+---
+Archivo: sintesis/distribucion-en-ingles.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/distribucion-en-ingles.md
+
+# Distribución en inglés desde Argentina · tiendas, extensiones, plugins y APIs
+
+**Corte 14/12/2026.** Las fechas de consulta de todas las tablas y secciones corresponden a ese día. Los contratos y anuncios con fecha propia se distinguen expresamente. El alcance es una actividad desarrollada desde Argentina. No se creó ninguna cuenta ni se hizo una transferencia.
+
+**[Hipótesis] Decisión.** Conviene elegir primero dónde el comprador ya busca la función. Hay canales que concentran demanda y controlan la cobranza, otros que remiten al vendedor y otros que exigen un contrato aparte. Antes de construir una integración, hay que poder seguir una venta, un reembolso y el primer giro. [Guía de comprobación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md) · [preguntas para el banco](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md).
+
+## 1. Cómo leer la oportunidad
+
+| Producto y canal | [Hecho-oficial] Quién cobra y bajo qué condiciones | [Hipótesis] Qué sigue abierto para operar desde Argentina |
+|---|---|---|
+| Plantilla de Notion | [Notion directo](https://www.notion.com/help/selling-on-marketplace) incluye Argentina, revende y abona en moneda local fuera de EE. UU. También permite una ficha con pago externo. | Presupuestar ARS en la vía directa. Verificar documentación cambiaria y mínimo particular. |
+| Plantilla, componente o vectores para Framer | [Framer](https://www.framer.com/help/articles/accept-payments-in-the-community/) deriva al enlace de pago del creador. El vendedor también gestiona la entrega. | Hace falta un proveedor que acepte el tipo de archivo, domicilio y retiro. |
+| Extensión de Chrome | [Chrome Web Store](https://developer.chrome.com/docs/webstore/program-policies/policies) admite monetización sujeta a sus políticas. | Validar cobro externo, permisos, datos y acceso después de la renovación. |
+| Complemento de WordPress | [WordPress.org](https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/) admite acceso a un servicio externo sustantivo o extensión premium aparte. | Directorio para alcanzar usuarios. Hay que resolver el pago y soporte comercial por separado. |
+| Extensión de WooCommerce | [Woo](https://developer.woocommerce.com/docs/woo-marketplace/payouts-and-revenue-share) entrega 70% del ingreso neto del producto y usa Tipalti. | La [matriz de Tipalti](https://help.tipalti.com/hc/en-us/articles/31314361313815-Payment-methods-coverage-US-ROW) contempla Argentina. Ver qué modalidades habilita el programa concreto. |
+| App pública de Shopify | [Shopify](https://shopify.dev/docs/apps/launch/shopify-app-store/app-store-requirements) exige su sistema de facturación salvo excepción comunicada. | Verificar método y moneda por país en el panel de Hyperwallet antes de comprometer un giro en USD. |
+| App de Jira o Confluence | [Atlassian](https://developer.atlassian.com/platform/marketplace/pricing-payment-and-billing/) tiene cobro integrado con umbral de USD 500. | Admisión y desembolso argentino pendientes de prueba. El umbral importa para desarrollos de poco volumen. |
+| Plugin de IDE | [JetBrains](https://www.jetbrains.com/legal/docs/plugins_site/developer-agreement/) transfiere a cuenta propia y emite la factura por cuenta del proveedor. | Resolver por escrito el conflicto potencial con la Factura E. |
+| API de pago por suscripción o excedentes | [Rapid](https://docs.rapidapi.com/docs/payouts-and-finance) paga solo por PayPal. | Cotizar el tramo de PayPal al banco y documentar la fecha de percepción. |
+| Software vendido directamente desde web propia | [Freemius](https://freemius.com/help/documentation/selling-with-freemius/supported-countries/) incluye Argentina y actúa como revendedor. | Publica varias vías de pago. No garantiza que todas funcionen con una cuenta local particular. Hay que generar tráfico propio. |
+
+## 2. Plantillas digitales · la diferencia entre Notion y Framer
+
+**[Hecho-oficial] 14/12/2026.** [Notion en español](https://www.notion.com/es/help/selling-on-marketplace) y [en inglés](https://www.notion.com/help/selling-on-marketplace) incluyen Argentina entre los países admitidos para venta directa. El proceso requiere lista de espera, aprobación de Notion y alta con Stripe. La revisión puede tardar meses. La elegibilidad del creador dentro del programa de Notion es distinta del alta para operar una [cuenta Stripe independiente](https://stripe.com/global).
+
+- **[Hecho-oficial]** En la [vía directa](https://www.notion.com/help/selling-on-marketplace), Notion es el merchant of record, procesa en USD, gestiona el impuesto regional al comprador y descuenta 8% más USD 0,40 por operación. Para creadores fuera de EE. UU. informa pago en moneda local y 1% adicional por conversión. Los fondos esperan 14 días. La plataforma inicia pagos cada dos semanas, los jueves a las 9 del Pacífico, con mínimo general de USD 20 que puede ser mayor según país.
+- **[Cálculo propio]** Si una plantilla se vende en USD 29 sin impuestos adicionales, tras el descuento de USD 2,72 quedan USD 26,28. Si se aplica el 1% al saldo por convertir, el equivalente previo al tipo efectivo resulta USD 26,02. A USD 5 quedan USD 4,20 antes de conversión, por lo que hacen falta cinco ventas para alcanzar el mínimo general. Una sola venta a USD 29 ya lo supera, pero no adelanta el calendario. [Tarifas](https://www.notion.com/es/help/selling-on-marketplace).
+- **[Hecho-oficial]** Con [cobro externo](https://www.notion.com/help/selling-on-marketplace), la venta no aparece en la analítica de ventas directas de Notion. El bloqueo contra redistribución entre espacios solo está disponible en las plantillas gratuitas o vendidas directamente en Marketplace. Si se publica también en otra tienda, Notion recomienda duplicar la plantilla y generar otra URL para evitar que la entrega redirija al pago.
+- **[Hipótesis]** Para una conciliación verificable, enlazar compra y devolución por el mismo identificador `acquisitionId`. Guardar fecha, `listingPrice`, `totalCustomerPayment` y, cuando esté, `sellerTransferAmount` en centavos. Estos campos del [webhook para vendedores verificados](https://www.notion.com/help/selling-on-marketplace) permiten reconstruir etapas y comparar contra el extracto. No inferir país del comprador a partir del idioma.
+
+**[Hecho-oficial] 14/12/2026.** [Framer](https://www.framer.com/help/articles/how-the-creator-program-works/) anuncia que el creador conserva el 100% de las ventas de plantillas. [El comprador sale a una página de pago externa](https://www.framer.com/help/articles/accept-payments-in-the-community/). El costo de esa página, el giro y la atención posterior siguen siendo relevantes. Solo las plantillas, entre los productos del Marketplace, pueden generar además comisión por un plan elegible contratado a través del enlace de remix. Los planes Enterprise están excluidos.
+
+**[Hipótesis] Prueba.** Para un catálogo en inglés, comparar una muestra gratuita de un proceso completo con su versión ampliada. Usar dos enlaces por origen y registrar por separado duplicaciones, ventas, reembolsos y conversión al plan de la herramienta. Una plantilla descargada puede generar comisión por recomendación sin haber generado una venta. [Ejemplo de ventas de recursos y descuentos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/itch-io.md).
+
+## 3. Freemius · un revendedor adicional para software
+
+**[Hecho-oficial] 14/12/2026.** El [contrato de Freemius, Inc., actualizado el 14/10/2026](https://freemius.com/terms/vendor/), describe compra de licencias con descuento mayorista para reventa. Su § 11.3 define el precio mayorista pagadero partiendo del precio sugerido y restando el descuento, procesamiento, otros costos de transacción pertinentes, reembolsos y cargos por disputas. Esa definición sirve para conciliar con el contador. La [lista de países](https://freemius.com/help/documentation/selling-with-freemius/supported-countries/) incluye Argentina cuando existe al menos un método. Se publican PayPal, Payoneer, transferencias y Wise. Para giros remite a [Mercury](https://support.mercury.com/hc/en-us/articles/28773219548180-Sending-international-payments), cuya lista de destinos bloqueados consultada no incluía Argentina. Es evidencia de cobertura potencial. Falta comprobar la opción habilitada para ese vendedor, la cuenta receptora y el documento bancario.
+
+**[Hecho-oficial] 14/12/2026.** [Productos admitidos y prohibidos](https://freemius.com/help/documentation/selling-with-freemius/allowed-prohibited-products/). Incluye APIs, servicios de IA, extensiones, apps y software descargable. Excluye servicios humanos, servicios de hosting, mercados de terceros y productos que dependan de entrega humana. Restringe suplantación, clonación de voz, contenido infractor y otras categorías sensibles. El [tarifario](https://freemius.com/help/documentation/getting-started/our-pricing/) contempla plantillas y kits. Para archivos sin componente de software conviene obtener el encuadre explícito antes de vender.
+
+| Componente al 14/12/2026 | [Hecho-oficial] Condición |
+|---|---|
+| Plan nuevo para software | [3,8% + USD 0,50 por operación](https://freemius.com/help/documentation/getting-started/our-pricing/) más procesamiento. Los productos WordPress y plantillas tienen un adicional de 2,3%. Las [cuentas anteriores pueden conservar tarifas distintas](https://freemius.com/help/faq/pricing/). |
+| Procesamiento | [Contrato, anexo A](https://freemius.com/terms/vendor/). Como máximos de referencia sujetos a cambios y negociación, 2,9% + USD 0,30 por tarjeta estadounidense vía Stripe, 1,5% adicional para tarjeta extranjera y 0,5% si aplica Stripe Billing. La ausencia de recargo de suscripción de Freemius no excluye costos del procesador. |
+| Retiro | [Anexo A](https://freemius.com/terms/vendor/). Para giros en USD el banco de origen no carga tarifa propia. Pueden existir gastos de intermediarios y del receptor según las reglas locales. El anexo distingue también PayPal Mass Pay fuera de EE. UU., Payoneer y giros en otras monedas. |
+| Caja y documentos | [Pagos](https://freemius.com/help/documentation/selling-with-freemius/your-earnings/). Ventas de enero se calculan el 1 de marzo y son pagaderas el 10 de marzo si se alcanzan USD 100. Hay proforma previa y factura inversa posterior. Para nuevos SaaS de IA se puede evaluar un pago mensual adelantado con parte del importe en reserva durante 30 días adicionales. Porcentaje sujeto al análisis individual. |
+| Reservas | [Contrato, apartados 11.5 a 11.7](https://freemius.com/terms/vendor/). Las devoluciones tempranas conservan el fijo no reembolsable y pueden subsistir cargos del procesador. La plataforma admite retener fondos por disputas, reembolsos o riesgo. |
+
+**[Cálculo propio] 14/12/2026.** Para una licencia de software de pago único a USD 29, sin impuestos ni devolución y con la tarifa de referencia de tarjeta estadounidense, quedan 29 − (29 × 0,038 + 0,50) − (29 × 0,029 + 0,30) = **USD 26,26** por venta. Una licencia WordPress con adicional de 2,3% dejaría **USD 25,59**. En ambos escenarios alcanzan cuatro ventas para superar USD 100. Los montos son aproximados por redondeos. [Contrato](https://freemius.com/terms/vendor/) · [precio](https://freemius.com/help/documentation/getting-started/our-pricing/).
+
+**[Hipótesis] Cuándo descartarlo.** Si el costo de servir al cliente vence antes del cobro y no hay capital para cubrirlo o si Comercio Exterior considera percibido el importe mucho antes del giro, los dos meses calendario del ciclo pueden resultar incompatibles con el proyecto. Presentar proforma, contrato y fechas al banco. [Reglas cambiarias](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md) · [plan de retiro](https://freemius.com/help/documentation/selling-with-freemius/your-earnings/).
+
+## 4. Apps y extensiones que se descubren dentro de otra plataforma
+
+### Chrome y WordPress.org
+
+- **[Hecho-oficial] 14/12/2026.** Chrome requiere [pago de alta por única vez](https://developer.chrome.com/docs/webstore/register/). En el [panel de la tienda](https://developer.chrome.com/docs/webstore/metrics) las instalaciones y desinstalaciones se pueden segmentar por país, idioma y sistema. La métrica de usuarios refleja instalaciones y no prueba actividad. [Consulta pública sobre cobros externos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/chromium-extensions.md).
+- **[Hecho-oficial] 14/12/2026.** [WordPress.org, puntos 5–7](https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/). El código que se aloja en el directorio debe ser utilizable. No admite bloquear funciones locales incluidas hasta pagar, desactivarlas al vencer una prueba ni simular un SaaS que solo valide una clave. Permite un complemento premium distribuido aparte o un servicio externo sustantivo explicado en el archivo de presentación. El seguimiento exige consentimiento. Los [foros de soporte](https://wordpress.org/support/guidelines/) prohíben publicidad y consultas comerciales. [Revisión de los conteos publicados en 2026](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/wordpress-plugins.md).
+- **[Hipótesis]** Buscar pedidos repetidos de una función que falte y probarlos con datos de muestra. Mantener la solución básica útil. Cobrar por capacidad adicional real, por ejemplo el procesamiento externo de lotes para agencias. Medir cuántas terminan una tarea con el producto, no los votos del anuncio. [Un plugin que obtuvo más de 300 visitantes sin conversiones](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/hacker-news.md).
+
+### Woo Marketplace
+
+**[Hecho-oficial] 14/12/2026.** El [acuerdo, apartados 2.2 y 20.10](https://woocommerce.com/woo-vendor-agreement/) define 70% de lo pagado tras restar afiliación, reembolsos, reversos, procesamiento e impuestos. Prevé pagar dentro de los 30 días posteriores al cierre de cada mes. La [guía operativa](https://developer.woocommerce.com/docs/woo-marketplace/payouts-and-revenue-share) indica alta y publicación gratuitas, pago el día 10 del mes siguiente, mínimo por moneda y acceso a Tipalti tras superar la revisión de experiencia de uso. Contempla cargar el nombre personal si coincide con el de la cuenta.
+
+**[Hecho-oficial] 14/12/2026.** [Tipalti, cobertura estándar con fondos en USD](https://help.tipalti.com/hc/en-us/articles/31314361313815-Payment-methods-coverage-US-ROW) menciona para Argentina giro bancario en USD y transferencia local en ARS. Los plazos de su tabla cuentan desde la remisión al banco para ejecución. Dependen de proveedor, importe y fondeo. [Woo limita las integraciones con cobro externo](https://developer.woocommerce.com/docs/woo-marketplace/monetization-expectations) a su Billing API o a un acuerdo de colaboración previamente aprobado.
+
+**[Cálculo propio] 14/12/2026.** Si un comprador paga USD 100 y los descuentos computables suman USD 12, la liquidación sería 0,70 × 88 = **USD 61,60** antes de giro y tributos propios. Los USD 12 son un supuesto. [Definición contractual](https://woocommerce.com/woo-vendor-agreement/).
+
+### Shopify App Store
+
+**[Hecho-oficial] 14/12/2026.** [Registro y reparto](https://shopify.dev/docs/apps/launch/distribution/revenue-share). La cuota de alta es USD 19 por cuenta de socio. El régimen estándar requiere menos de USD 20 millones en la tienda el año calendario anterior y menos de USD 100 millones de ingresos brutos de la empresa. Bajo esas condiciones se conserva el primer millón de dólares brutos acumulados desde enero de 2025 y 85% por encima, computando cuentas vinculadas. Sigue aplicando procesamiento de 2,9% e impuestos correspondientes. Una app personalizada exclusivamente para un comerciante tiene otra vía. Revisar los [cambios del 10/11/2026 y el riesgo de reseñas incentivadas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/shopify-dev.md).
+
+**[Hecho-oficial] 14/12/2026.** Los [pagos vía Hyperwallet](https://help.shopify.com/es/partners/partner-program/getting-paid) tienen dos ciclos mensuales, con referencia de USD 25. Las ventas de fin de mes pueden ir al siguiente corte. El [panel de métodos de cobro](https://help.shopify.com/en/partners/manage-account/manage-payouts-invoices/payout-method) muestra la combinación disponible después de elegir país y moneda. Si Hyperwallet convierte, publica una tarifa de 0,50%. El programa de socios y el de cobro de ventas de una tienda tienen reglas diferentes.
+
+**[Cálculo propio] 14/12/2026.** Una venta de USD 29 en el tramo inicial dejaría aproximadamente USD 28,16 antes de otros ajustes y superaría la referencia de USD 25. Tras restar el alta única quedarían USD 9,16 de contribución económica en esa primera operación. El costo de registro se paga aparte. [Tarifario](https://shopify.dev/docs/apps/launch/distribution/revenue-share).
+
+### Atlassian y JetBrains
+
+**[Hecho-oficial] 14/12/2026.** [Atlassian, reparto y umbral](https://developer.atlassian.com/platform/marketplace/pricing-payment-and-billing/). Para Jira, Jira Service Management y Confluence, a partir del 01/10/2026, corresponden al socio 83% en Forge y 75% en Connect y Data Center. El incentivo para Forge desde enero permite 100% sobre el primer millón de USD de facturación histórica elegible del socio, agregando todas sus apps y lo ganado antes de 2026. Exige ausencia de módulos Connect, OAuth y una interfaz Forge. Superar las [cuotas de uso de infraestructura](https://developer.atlassian.com/platform/forge/forge-platform-pricing/) genera cargos propios.
+
+**[Hecho-oficial] 14/12/2026.** En la modalidad Paid via Atlassian, el [acuerdo §§ 4.2 a 4.5](https://www.atlassian.com/licensing/marketplace/partneragreement) admite acumular hasta USD 500 adeudados después de retenciones, con transferencia electrónica en cuenta del socio, normalmente en USD unos 30 días después del cierre mensual. La obligación depende del cobro definitivo al cliente. [Los hilos públicos de países](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/atlassian-developer.md) no confirman Argentina.
+
+**[Hecho-oficial] 14/12/2026.** [JetBrains, acuerdo 3.2 del 24/08/2026, §§ 5 a 7](https://www.jetbrains.com/legal/docs/plugins_site/developer-agreement/). Para plugins pagos vendidos por la plataforma, el reparto estándar es 85% del precio de lista sin impuestos para el autor. Puede acumular hasta USD 200 o EUR 200 netos de retenciones. Si queda menos, hay cierre al 31 de diciembre. La plataforma emite comprobante en nombre del vendedor dentro de 15 días de su fecha de referencia y paga dentro de 30 días de emitirlo. La [ayuda de 2023](https://plugins.jetbrains.com/docs/marketplace/getting-paid.html) puede estar desactualizada al sugerir pago efectivo el 31/12.
+
+**[Hipótesis] Punto crítico.** El [§ 7.2 de JetBrains](https://www.jetbrains.com/legal/docs/plugins_site/developer-agreement/) obliga a revisar el modelo de comprobante y prohíbe emitir facturas de venta para las operaciones cubiertas. Pedir una aclaración escrita sobre la Factura E si corresponde localmente. Una factura inversa extranjera no da por resuelto el cumplimiento argentino. [Conciliación del revendedor](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/facturacion-mor.md).
+
+### APIs y costo por uso
+
+**[Hecho-oficial] 14/12/2026.** [Rapid API Hub](https://docs.rapidapi.com/docs/payouts-and-finance) cobra 25% desde el 15/11/2025 y paga solo por PayPal, que puede sumar cargos. Consolida el mes y procesa el pago al final del siguiente. Su propio artículo conserva un ejemplo de tres planes de USD 10 que arroja USD 24 antes de PayPal.
+
+**[Cálculo propio] Corrección al ejemplo del proveedor.** Con el [25% publicado](https://docs.rapidapi.com/docs/payouts-and-finance), USD 30 × 0,75 = **USD 22,50**. Si cada uno de los tres planes incluyera 1.000 solicitudes mensuales y todos agotaran el cupo, el techo de costo variable por solicitud sería USD 0,0075 para quedar en cero, incluso antes de PayPal, costos fijos o soporte. El volumen es ilustrativo. El límite tendría que bajar para tener margen.
+
+## 5. Comparación de liquidez con un mismo precio
+
+**[Cálculo propio] 14/12/2026.** Se fija un precio ilustrativo de USD 29 por transacción por separado para distintas clases de producto. Se parte de saldo cero, con las tarifas y regímenes especificados arriba, sin impuestos, retenciones, conversión, reservas, ajustes, giro ni otros gastos. Los umbrales limitan la posibilidad de retiro. No predicen ventas ni establecen un plazo cambiario.
+
+| Canal y supuesto | Saldo por unidad | Operaciones para el umbral ordinario | Momento a partir del cual investigar la acreditación |
+|---|---:|---:|---|
+| [Notion](https://www.notion.com/help/selling-on-marketplace) directo | USD 26,28 | 1 si el mínimo es USD 20 | Elegibilidad tras 14 días y siguiente ciclo quincenal. Conversión aparte. |
+| [Shopify](https://shopify.dev/docs/apps/launch/distribution/revenue-share) tramo inicial | USD 28,16 | 1 para superar USD 25 | Depende de la factura del comercio y del corte de Hyperwallet. |
+| [Freemius](https://freemius.com/terms/vendor/) tarjeta de EE. UU., licencia única | USD 26,26 | 4 para USD 100 | Segundo mes posterior al de la venta. |
+| [JetBrains](https://www.jetbrains.com/legal/docs/plugins_site/developer-agreement/) estándar | USD 24,65 | 9 para USD 200 | Cierre mensual o de fin de año, autofactura y pago. |
+| [Atlassian](https://developer.atlassian.com/platform/marketplace/pricing-payment-and-billing/) con incentivo Forge | USD 29,00 | 18 para USD 500 | Tras cobro definitivo, umbral y calendario del socio. |
+| [Atlassian](https://developer.atlassian.com/platform/marketplace/pricing-payment-and-billing/) al 83% | USD 24,07 | 21 para USD 500 | Mismo calendario. |
+| [Rapid](https://docs.rapidapi.com/docs/payouts-and-finance) | USD 21,75 | Sin mínimo verificado en la guía citada | Fin del mes siguiente y posterior retiro desde PayPal. |
+
+## 6. Cómo saber si las ventas son realmente de EE. UU.
+
+**[Hipótesis] 14/12/2026.** Distinguir al menos tres ubicaciones. La persona que descubre o utiliza el producto, el comprador que figura en el comprobante y la entidad revendedora que liquida pueden estar en tres países distintos. Medir por separado EE. UU., Reino Unido, Canadá, Australia, otros países identificados y país desconocido. El idioma y la moneda no alcanzan para atribuir una venta. [Reventa según territorio](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/facturacion-mor.md) · [impuestos en destino](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/impuestos-en-destino.md).
+
+1. **[Hecho-oficial]** [Search Console](https://support.google.com/webmasters/answer/17011259?hl=en) desglosa por país de origen de la búsqueda. No publica todas las consultas y puede omitir búsquedas anonimizadas al filtrar. [Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions) explica cómo enlazar variantes de inglés general, estadounidense y británico, cuando realmente existan, con enlaces de idioma recíprocos que incluyan a la propia página.
+2. **[Hipótesis]** Publicar una página en inglés para una tarea comprable, por ejemplo generar facturas en lote o exportar pedidos con un formato específico. Indicar precio, moneda, compatibilidad, límites, renovación y un resultado de muestra. Añadir una variante regional solo si cambian términos, formatos o soporte. Usar parámetros de campaña sin datos personales cuando la plataforma los admita. [Steam muestra los límites de atribución](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-argaming.md).
+3. **[Hipótesis]** Registrar por cohorte semanal visitas calificadas, instalaciones, primera tarea completa, compra, primera renovación, reembolso, comisión y acreditación. Para un canal que no informa país del cliente, conservar «desconocido». No distribuir esas ventas según el porcentaje de tráfico. [Plantilla de prueba](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md).
+4. **[Cálculo propio]** Ejemplo con 100 pedidos de igual importe, 40 de EE. UU., 20 de otros países y 40 sin país. La fracción de ventas estadounidenses comprobadas es 40%, el porcentaje sobre ventas con dato es 66,7% y el máximo teórico 80%. Para comparar ingresos de tickets distintos, ponderar por importe. No usar ese rango para atribuir regalías o retenciones. [Criterio de atribución real de Valve](https://partner.steamgames.com/doc/finance/taxfaq).
+
+**[Hipótesis] Qué haría cambiar de canal, 14/12/2026.** Si hay visitas y ninguna primera tarea completa, revisar la promesa y la activación. Si hay uso sin compras, revisar urgencia, comprador real y límites del plan. Con ventas y retiros inciertos, resolver el circuito antes de ampliar volumen. La mejor evidencia es un pedido rastreable desde la fuente de adquisición hasta el extracto y una segunda venta independiente. En materia fiscal y de cambios, confirmalo con un contador y Comercio Exterior. [Preguntas para llevar](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+---
+Archivo: lanzamiento/como-lanzar-al-mercado-yanqui.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/lanzamiento/como-lanzar-al-mercado-yanqui.md
+
+# Cómo lanzar al mercado de EE. UU. con poco presupuesto
+
+**Revisión 14/12/2026.** [Distribución por producto y marketplace](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/distribucion-en-ingles.md) · [Qué proporción alcanza cada hito](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/datos-de-mercado.md) · [Reglas antes de contactar y vender](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/lanzamiento/venta-responsable.md). Las recomendaciones de canal son hipótesis, sin garantía de conversión.
+
+**Pregunta que responde:** desde Argentina y con poca plata, ¿por qué canales conseguís los primeros usuarios pagos en EE. UU., y qué te frena en confianza, precios y soporte?
+
+*Corte 14/12/2026. La pauta paga se investiga por separado.*
+
+## Canales, ordenados por evidencia para un founder chico
+
+| Canal | Qué dice la evidencia | Tipo | Cuándo usarlo |
+|---|---|---|---|
+| **Outbound 1 a 1 y comunidades de nicho** | Es lo que más se repite en "cómo conseguí los primeros 10–100": ayudar en subreddits, Discords y foros donde está el cliente, y escribir directo a quien ya tiene el problema ([r/SaaS](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-saas.md)) | Autorreportado (varios autores) | Si existe una comunidad concreta y se cumplen las [reglas de comunicación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/lanzamiento/venta-responsable.md) |
+| **Preventa** | Un founder prevendió ~150 usuarios a £100 antes de lanzar ([hilo](https://www.reddit.com/r/SaaS/comments/1tn0q4f/how_long_did_your_first_10_paying_customers/)) | Autorreportado | Valida la demanda antes de construir |
+| **Reddit (posts propios)** | Funciona si aportás. La política de Reddit prohíbe bots promocionales y contenido repetido fuera de tema ([Spam](https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam)). El caso Gravl arrancó con un post en Reddit ([casos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/argentinos-y-latinos.md)) | Oficial + Autorreportado | Producto B2C o dev con una comunidad clara |
+| **Show HN** | Solo algo **que se pueda probar**, ideal sin registro. No landings. No pedir votos ([reglas](https://news.ycombinator.com/showhn.html)). Open source y herramientas técnicas de nicho rinden más (análisis de terceros, [HN](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/hacker-news.md)) | Oficial + Autorreportado | Herramientas de devs, open source |
+| **X build-in-public (en inglés)** | Señal mixta: muchos posts de "MRR" son repetitivos y la gente se queja del formato ([x-operadores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/x-operadores.md)) | Autorreportado | Para construir red con otros builders, no para vender a no-builders |
+| **Product Hunt / directorios** | Mayormente decepcionante salvo que vendas a builders. Su valor principal es el backlink ([r/SaaS](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-saas.md)) | Autorreportado | Una vez, como PR y backlink. No como canal |
+| **SEO / programático** | Mencionado como inversión de largo plazo (contenido "cómo hacer X", AEO para LLMs) en r/SaaS. No encontré casos medidos de 2026 | Autorreportado débil | Cuando hay producto y tiempo |
+| **TikTok** | El Creator Rewards Program exige estar en un país donde el programa esté disponible, 18+, 10.000 seguidores, 100.000 vistas en 30 días y videos de más de 1 minuto ([TikTok](https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program)) | Oficial | Como distribución de producto. **No verifiqué si Argentina está en la lista** del programa |
+| **Pauta paga** | Gravl creció con Meta y TikTok Ads; los anuncios eran ~1/3 de sus ingresos según el founder ([Starter Story](https://www.starterstory.com/julian)) | Autorreportado | Con la economía de unidad clara. Ver la documentación de pauta paga |
+
+## Precio en USD
+
+- **Cobrá en USD y con tickets que aguanten el fijo del MoR** (40–50¢ por transacción): ver el [cálculo en cobros](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/cobros/como-cobrar-desde-argentina.md#1-merchant-of-record-mor-la-ruta-sin-llc-para-software). [Cálculo propio]
+- Apps: Apple y Google cobran **15%** en programas y escenarios elegibles para desarrolladores chicos (Apple Small Business Program hasta US$1M; Google 15% sobre el primer US$1M y en suscripciones) ([Apple](https://developer.apple.com/app-store/small-business-program/), [Google](https://support.google.com/googleplay/android-developer/answer/112622?hl=en)). [Hecho-oficial]
+- Benchmarks de apps de suscripción: según RevenueCat, incluso las categorías top (Health & Fitness, Utilities) tardan más de 100 días en superar los US$10k, y Business tarda una mediana de 113 días hasta US$1k ([State of Subscription Apps](https://www.revenuecat.com/state-of-subscription-apps/)). [Secundario, datos de un proveedor]
+
+## Confianza: dirección, teléfono, empresa
+
+- **[Hipótesis]** Para B2B en EE. UU., una LLC, una dirección en EE. UU. y un dominio propio suman confianza. Para B2C con un MoR, el comprador ve el checkout de Paddle o Polar, que ya es conocido. **No encontré evidencia medida** de cuánto convierte más una dirección de EE. UU.
+- Los hilos de r/Entrepreneur sobre dirección y teléfono virtual son de **2015–2023 (posiblemente desactualizados)** ([r-digitalnomad](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-digitalnomad.md)).
+- Con un MoR, tus términos y tu política de reembolso tienen que reflejar que **el vendedor es el MoR** ([caso IH](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/indie-hackers.md)). [Autorreportado]
+
+## Acento y localización
+
+- Producto escrito: el inglés tiene que sonar nativo. **[Hipótesis]** Con IA es barato pulir el copy, pero hacé revisar por un nativo la landing y los emails clave.
+- Video: guion completo y hablar más lento; el acento no es la barrera principal ([r/PartneredYoutube](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-partneredyoutube.md)). [Autorreportado]
+
+## Soporte entre husos horarios
+
+- ART (UTC-3) está **1 a 2 horas adelante** de la costa este de EE. UU. y **4 a 5** de la oeste (según el horario de verano de EE. UU.). [Cálculo propio] Es una ventaja frente a founders de Asia o Europa: podés atender en horario de EE. UU. sin trasnochar.
+- [Hecho-oficial] 14/12/2026. Un [MoR](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/facturacion-mor.md) puede gestionar la disputa frente al comprador y trasladar cargos al proveedor. Guardá la prueba de entrega y presupuestá el contracargo. [Lemon Squeezy](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy) ya no admite tiendas nuevas.
+
+## Qué no hacer
+
+- Comentarios automáticos y spam de links (viola las políticas de Reddit y X; [caso IH](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/indie-hackers.md)).
+- Pagar "launch services" de PH o votos ([r/SaaS](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-saas.md)).
+- Abrir Stripe con datos de otro país o por VPN ([r-devsarg](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-devsarg.md)).
+
+---
+Archivo: lanzamiento/venta-responsable.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/lanzamiento/venta-responsable.md
+
+# Del primer contacto a la cancelación de una suscripción
+
+**Corte 14/12/2026.** Estas referencias son para quien opera desde Argentina. La ubicación del vendedor, la del destinatario y el uso de datos pueden activar varias reglas al mismo tiempo. Confirmar con asesoría legal la aplicación territorial, las modificaciones y las excepciones. Las fuentes originadas antes de 2025 son antecedentes posiblemente desactualizados si se consultan aisladamente.
+
+## Antes de enviar un mensaje comercial
+
+| Lugar | [Hecho-oficial] Alcance comprobado al corte | Control de la campaña [Hipótesis] |
+|---|---|---|
+| Argentina | [Ley 25.326, art. 27](https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/actualizacion) y [Disposición 4/2009, arts. 1 a 3](https://www.argentina.gob.ar/normativa/nacional/disposici%C3%B3n-4-2009-151221/texto). La disposición incluye aviso de retiro o bloqueo, mecanismo operativo y transcripción legal. Para publicidad directa por correo no solicitada o consentida previamente prevé la palabra «publicidad» en el encabezado, en las condiciones del art. 2. | Verificar origen lícito, finalidad y vigencia de las obligaciones para la base usada. Un mensaje en inglés no determina por sí solo la jurisdicción. |
+| EE. UU. | [FTC, CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). Incluye mensajes comerciales B2B. Exige remitente y asunto veraces, publicidad identificable, dirección postal física válida y baja clara. Mantener operativo el mecanismo al menos 30 días tras el envío y cumplir el pedido dentro de 10 días hábiles. | Separar recibos de promociones. No usar domicilio ficticio. Si se delega el envío, controlar igualmente a la agencia y las bajas. |
+| Canadá | [CRTC, guía de consentimiento](https://crtc.gc.ca/eng/com500/guide.htm) y [FAQ](https://crtc.gc.ca/eng/com500/faq500.htm). Revisar consentimiento expreso o implícito válido, identificación y baja. La excepción B2B citada requiere relación entre organizaciones y contenido relacionado con las actividades del destinatario. Plazo de baja de 10 días hábiles. | La publicación de una dirección en Internet por sí sola es insuficiente. Registrar quién la publicó, finalidad, advertencias y vínculo entre el mensaje y la función. |
+| Reino Unido | [ICO, B2B](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/). PECR distingue corporaciones de autónomos y ciertas sociedades de personas. Para un contacto identificable también se revisa protección de datos, base jurídica y oposición. | Si se desconoce la personalidad del comprador, no presumir que todo correo profesional es corporativo. Respetar bajas globalmente. |
+| Australia | [ACMA](https://www.acma.gov.au/avoid-sending-spam). Revisar consentimiento, identificación y baja efectiva dentro de cinco días hábiles. | Pedir autorización en el sitio o en una interacción originada por la persona. Conservar el texto que aceptó. |
+| Nueva Zelanda | [Department of Internal Affairs](https://www.dia.govt.nz/Spam-Three-Steps). Reglas sobre consentimiento, identificación y baja. El mecanismo debe funcionar y la baja atenderse en cinco días hábiles. | Guardar prueba de la autorización y excluir de futuras importaciones las direcciones dadas de baja. |
+
+**[Hipótesis] 14/12/2026.** Un proceso de bajo presupuesto puede empezar con una demostración pública, respuestas a preguntas abiertas, un directorio profesional que admita ofertas o una lista voluntaria con registro del permiso. Para cada alta guardar fecha, texto aceptado, fuente, finalidad, jurisdicción y baja. La norma más favorable de una columna no sustituye las demás. Pedir autorización para una comunicación comercial puede ser en sí una comunicación alcanzada. [Comunidades](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/comunidades.md).
+
+## Cobro recurrente a consumidores estadounidenses
+
+**[Hecho-oficial]** [ROSCA, 15 USC §8403](https://uscode.house.gov/us/usc/119-136/t15/s8403/). En ofertas de opción negativa por Internet comprendidas en la norma, antes de recolectar información de facturación hay que presentar claramente las condiciones materiales. Se requiere consentimiento informado expreso previo al cargo y una forma sencilla de detener cargos futuros.
+
+**[Hecho-oficial]** La [Fiscalía de California, aviso de 2025](https://oag.ca.gov/node/608083) explica su régimen de renovación automática. Incluye consentimiento afirmativo, recordatorio anual y cancelación en línea para altas por Internet sin trabas. En los supuestos descritos indica lo siguiente.
+
+| Evento | Anticipación indicada para el aviso |
+|---|---|
+| Término inicial de un año o más con renovación automática | Entre 15 y 45 días antes de renovar. |
+| Prueba gratis o descuento de más de 31 días dentro de la oferta alcanzada | Entre 3 y 21 días antes del fin. |
+| Cambio de precio aceptado por el consumidor para una oferta existente | Entre 7 y 30 días antes de la entrada en vigor. |
+
+**[Hipótesis]** Revisar cliente, fecha del contrato, modificaciones, renovaciones, exenciones y texto estatal vigente. Con un MoR, definir por escrito quién envía cada aviso, quién da de baja el cobro y quién quita el acceso. Un correo de confirmación no detiene una renovación que sigue activa en el sistema de pagos. [Circuitos de cobro](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/aprobacion-y-retiros.md).
+
+## Prueba de producto en un entorno de ensayo
+
+**[Hipótesis] 14/12/2026.** Controles derivados de [ROSCA](https://uscode.house.gov/us/usc/119-136/t15/s8403/) y de la [guía de California](https://oag.ca.gov/node/608083). Son ejemplos de implementación, no asesoramiento legal universal.
+
+- Antes de pedir la tarjeta, mostrar importe y moneda, frecuencia, fin de prueba, siguiente cargo, impuestos y forma de cancelar. Probar en teléfono con pantalla angosta y sin sesión iniciada.
+- Guardar versión de oferta y términos, fecha y consentimiento. Emitir un recibo que identifique al vendedor y el descriptor bancario. Probar el enlace de autogestión.
+- Probar cancelación en prueba gratuita, anualidad, renovación próxima y error del proveedor. Verificar próxima fecha de cobro en el procesador. Distinguir cancelación al cierre de período, reintegro inmediato y eliminación de datos.
+- Probar un evento duplicado y uno tardío del proveedor. El pago debe otorgar los permisos una sola vez. Una cancelación confirmada debe sobrevivir a reintentos y migraciones.
+- Conservar registro de devolución, nota fiscal si corresponde y conciliación del giro. Medir también solicitudes no resueltas, controversias por cada 100 operaciones y margen después de reintegros.
+
+**Decisión [Hipótesis].** Una suscripción solo está lista para cobrar cuando el flujo de baja y devolución funciona de extremo a extremo. Si el cliente compra un resultado puntual y no espera continuidad, comparar venta única con una renovación opcional explícita. [Mercados](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/impuestos-en-destino.md) · [Experimento](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md).
+
+---
+Archivo: decisiones/impuestos-en-destino.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/impuestos-en-destino.md
+
+# Vender en inglés desde Argentina · seis mercados y cuatro estados de EE. UU.
+
+**Corte y consulta de cada fuente del capítulo, 14/12/2026.** El supuesto es una persona o empresa con actividad y administración en Argentina, sin oficina, depósitos ni empleados en destino. Si cambia esa presencia, hay que rehacer el análisis. Los textos históricos anteriores a 2025 pueden haber cambiado. Se indican guías que los organismos siguen publicando, su alcance y los puntos en discusión. Confirmalo con un contador y, según el país, un especialista en impuestos indirectos de destino. [Preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md).
+
+## Cinco datos antes de abrir un país
+
+**[Hipótesis]** Para cada canal registrá la entidad que vende al cliente, el producto entregado, el país y estado de uso, la condición empresarial o de consumidor y quién presenta el impuesto. Un mismo pago en USD podría ser una consultoría a una empresa de Toronto, acceso automático desde Texas o una regalía por explotación en EE. UU. Cada caso activa controles distintos. [Contratos con revendedores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/facturacion-mor.md) · [Tiendas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/precedentes-fiscales-mor.md).
+
+## EE. UU. · impuesto sobre la renta del proveedor
+
+- **[Hecho-oficial]** [IRS, reglas de fuente para extranjeros](https://www.irs.gov/individuals/international-taxpayers/nonresident-aliens-sourcing-of-income). Para un no residente estadounidense, en general, los servicios personales se ubican donde se realizan y las regalías por derechos de autor o patentes donde se usa el derecho. El país del pagador y el de la cuenta bancaria no sustituyen esos criterios.
+- **[Hecho-oficial]** [IRS, IRB 2025-08 del 18/02/2025, §1.861-19(c) y (d)(10)](https://www.irs.gov/irb/2025-08_IRB). Una transacción de nube comprendida se clasifica como servicio a los fines indicados por la regulación. En el ejemplo 10 un proveedor presta el acceso, una filial lo revende, factura y cobra. La norma trata ambos tramos como servicios porque se vende acceso y no se transfieren los derechos de autor indicados. Ver también §1.861-18 para contenido digital.
+- **[Hipótesis]** El ejemplo sirve para pedir el contrato de ambas partes. No define la fuente estadounidense de todo SaaS, el IVA argentino o la cifra de la E. El servicio manual íntegramente realizado en Argentina, la reventa de acceso y una licencia para reproducir o distribuir requieren análisis separado. Documentá viajes, tareas efectivamente realizadas en EE. UU., infraestructura, personal y derechos conferidos. [Estructura y establecimiento](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/llc-argentina-eeuu.md).
+- **[Hecho-oficial]** [IRS, W-8BEN](https://www.irs.gov/instructions/iw8ben) y [tratados sobre renta](https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z). Una persona humana extranjera entrega la documentación adecuada al pagador cuando corresponde. Argentina no figura en la lista de convenios integrales de doble imposición sobre renta. El W-8BEN generalmente conserva vigencia hasta el último día del tercer año calendario posterior a la firma salvo cambio de circunstancias o excepción. Una entidad debe revisar su propio formulario y clasificación. [LLC unipersonal](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/llc-argentina-eeuu.md).
+- **[Cálculo propio]** Si se aplica la regla general a un formulario firmado el 10/03/2023, el vencimiento sería 31/12/2026. Un formulario firmado el 10/03/2026 llegaría al 31/12/2029. Evitá extrapolar la retención de [YouTube](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/youtube-adsense.md) o [Steam](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/mercados-digitales.md) a todos los pagos estadounidenses.
+
+## EE. UU. · impuesto a la venta y obligaciones estatales
+
+**[Hipótesis]** Para venta directa, evaluar en este orden presencia y nexo, jurisdicción a la que se atribuye la venta, producto alcanzado, exención del cliente y obligación de alta, cobro y declaración. Si la empresa opera mediante una plataforma, distinguir intermediario, facilitador y revendedor real. Las cuatro jurisdicciones ilustran diferencias. Las restantes requieren investigación propia antes de una conclusión.
+
+| Estado | [Hecho-oficial] Evidencia al corte | [Hipótesis] Control útil |
+|---|---|---|
+| California | [CDTFA, publicación 109](https://cdtfa.ca.gov/formspubs/pub109/nontaxable-sales.htm). La entrega exclusivamente electrónica de programas, aplicaciones, imágenes y libros digitales generalmente queda fuera del impuesto indicado. Un soporte físico puede cambiar el tratamiento. | Archivar cómo se entregó el archivo y si hay producto físico en el mismo paquete. Las renovaciones automáticas tienen [reglas de consumo propias](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/lanzamiento/venta-responsable.md). |
+| Nueva York | [Tax Department, software](https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/computer_software.htm). El acceso remoto a software preexistente puede estar gravado. La utilización por personas en diferentes jurisdicciones exige atribuir la porción respectiva. Guía antigua, revisar vigencia específica. | Un contrato corporativo firmado en otro estado no localiza todas las licencias. Pedir distribución de usuarios y distinguir desarrollos a medida. |
+| Washington | [Department of Revenue, vendedores remotos](https://dor.wa.gov/taxes-rates/retail-sales-tax/marketplace-fairness-leveling-playing-field/remote-sellers). Más de USD 100.000 de ingresos brutos combinados atribuibles al estado en el año actual o anterior puede generar registro. Incluye ventas exentas y efectuadas por facilitador. Revisar B&O y sales tax por separado. [Más servicios alcanzados desde octubre de 2025](https://dor.wa.gov/forms-publications/publications-subject/special-notices/information-technology-website-and-software-development-services-now-subject-sales-tax). | Consolidar ventas directas y por plataformas en las que la persona sigue siendo vendedora. Que un tercero cobre sales tax no resuelve B&O. |
+| Texas | [Comptroller, vendedores remotos](https://comptroller.texas.gov/taxes/sales/remote-sellers.php). El resguardo se expresa para menos de USD 500.000 en ingresos de Texas durante los doce meses calendario previos. Al superar el importe, revisar alta y comienzo, a más tardar el primer día del cuarto mes posterior al mes de cruce. | Separar el volumen para nexo del importe gravado. Verificar el supuesto exacto de igualdad y el régimen de cada canal. |
+
+### Texas tiene dos señales oficiales en conflicto
+
+**[Hecho-oficial]** La [guía del Comptroller sobre servicios gravados](https://comptroller.texas.gov/taxes/publications/96-259.php) incluye SaaS entre ejemplos de procesamiento de datos y describe una exención del 20% para esa clase. El [comunicado oficial del 18/11/2026](https://comptroller.texas.gov/about/media-center/news/20261118-comptroller-huffines-kills-tax-on-cloud-computing-internet-hosting-and-artificial-intelligence-1795032827663) distingue almacenamiento, alojamiento, nube e IA y habla expresamente de modificaciones propuestas. Distingue el procesamiento de información provista por el cliente que se le devuelve organizada.
+
+**[Hipótesis]** No se pudo establecer aquí la vigencia definitiva de cada modificación. Antes de parametrizar todo el catálogo, pedir clasificación por funcionalidad real, fecha, posibilidad de descargar el programa y forma de uso de los datos. Conservar el texto aplicable al período. Para un mismo precio de lista pueden cambiar el producto gravado y la porción atribuible.
+
+## Otras economías angloparlantes · ventas digitales a consumidores
+
+| Mercado | [Hecho-oficial] Regla documentada al 14/12/2026 | Pregunta que cambia la decisión |
+|---|---|---|
+| Reino Unido | Para un vendedor extranjero sin establecimiento, una prestación gravada de cualquier importe puede obligar al registro. [HMRC, Notice 700/1](https://www.gov.uk/government/publications/vat-notice-7001-should-i-be-registered-for-vat/vat-notice-7001-should-i-be-registered-for-vat). [Servicios digitales](https://www.gov.uk/guidance/the-vat-rules-if-you-supply-digital-services-to-private-consumers) distingue automatización, intervención humana y plataforma responsable. | ¿Es un curso grabado de acceso automático, una clase individual en vivo o una venta a una empresa que aplica [reverse charge](https://www.gov.uk/vat-on-services-from-abroad)? |
+| Canadá | [CRA, productos o servicios digitales](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/digital-economy-gsthst/find-out-need-register/cross-border-threshold-amounts.html). En el régimen indicado, más de CAD 30.000 de ventas computables en cualquier período de doce meses. Excluye los suministros especificados facilitados por un operador registrado conforme a la guía. | ¿Quién registra y recauda? ¿Es un destinatario comprendido? Revisar por separado impuestos provinciales, incluidos Québec y provincias con tributo propio. |
+| Australia | [ATO, servicios y productos digitales importados](https://www.ato.gov.au/businesses-and-organisations/international-tax-for-business/gst-for-non-resident-businesses/gst-on-imported-services-and-digital-products). Umbral general de AUD 75.000 o más en un período de doce meses para ventas alcanzadas, incluidas las demás ventas que correspondan. [Comprador empresarial](https://www.ato.gov.au/businesses-and-organisations/international-tax-for-business/gst-on-imported-goods-and-services/australian-business-importing-goods-and-services). | ¿Hay uso empresarial, ABN y constancia de registro GST? ¿La plataforma es responsable de recaudar? |
+| Nueva Zelanda | [Inland Revenue, servicios remotos](https://www.ird.govt.nz/gst-on-remote-services). La guía pide revisar si se superan NZD 60.000 durante los doce meses anteriores o se espera superarlos en los siguientes. Distingue operaciones exclusivamente con negocios registrados para uso empresarial. | ¿Qué datos prueban residencia y registro? Si se llega a la cifra exacta, consultar antes de tratarla como margen disponible. |
+| Irlanda y consumidores en la UE | [Revenue, servicios electrónicos](https://www.revenue.ie/en/vat/vat-on-services/electronic-services/vat-and-electronically-supplied-services/index.aspx). La excepción de EUR 10.000 requiere, entre otras condiciones, establecimiento en un único Estado miembro. Un proveedor establecido únicamente en Argentina no la cumple. [OSS no Unión](https://www.revenue.ie/en/vat/vat-ecommerce/non-union-scheme/index.aspx) puede simplificar la declaración de servicios B2C comprendidos. | ¿Se trata de un servicio electrónico gravado y quién es el proveedor frente al consumidor? Reino Unido queda fuera del OSS europeo. |
+
+### Dos pruebas para evitar errores de configuración
+
+1. **[Cálculo propio]** Un proveedor remoto con USD 82.000 directos y USD 25.000 por un facilitador, ambos atribuibles a Washington y comprendidos, suma USD 107.000. El análisis de registro cambia frente al de un panel que muestre únicamente las ventas propias. [Washington](https://dor.wa.gov/taxes-rates/retail-sales-tax/marketplace-fairness-leveling-playing-field/remote-sellers).
+2. **[Cálculo propio]** En el ejemplo canadiense un proveedor no residente alcanza CAD 26.000 directos y CAD 9.000 por un operador registrado que cumple las condiciones de exclusión. El total comercial es CAD 35.000, pero a este umbral se imputan CAD 26.000 si la plataforma realmente encuadra. [CRA](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/digital-economy-gsthst/find-out-need-register/cross-border-threshold-amounts.html).
+
+**[Hipótesis] Decisión.** Para abrir B2C directo en varios territorios hay que presupuestar clasificación y mantenimiento además de la comisión de tarjeta. Para un catálogo pequeño conviene comparar un revendedor que cubra cada territorio contra venta directa en un conjunto limitado de países. Revisar al pasar de B2B a B2C, sumar presencia física, dejar una plataforma o vender desde dos canales. [Matriz comercial](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/que-modelo-elegir.md) · [operación local](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md).

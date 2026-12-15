@@ -1,0 +1,343 @@
+Monetización desde Argentina | Corte documental del 14/12/2026
+Fuente y atribución: https://github.com/Nicolopez603/monetizacion-desde-argentina
+Texto original bajo CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Las fuentes de terceros conservan sus condiciones. Los enlaces no indican verificación en vivo.
+Los capítulos de decisiones y sus correcciones tienen prioridad sobre testimonios y antecedentes.
+Para normas y tarifas, comprobar fecha, jurisdicción y vigencia en las fuentes primarias.
+Si falta información, identificar la pregunta pendiente. Usar ejemplos sin datos personales.
+
+Tema: Apps, tiendas, canales y contenido
+
+---
+Archivo: pendientes.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/pendientes.md
+
+# Qué se pudo comprobar y qué necesita una operación real
+
+**Corte documental del 14/12/2026.** En esta auditoría no se tramitaron altas, no se enviaron mensajes y no se movió dinero. Una guía pública puede probar requisitos o una modalidad de retiro. Las decisiones de identidad, producto y conciliación de una cuenta son individuales.
+
+## Los cuatro interrogantes principales
+
+| Punto | Certeza alcanzada | Prueba que aún falta | Criterio para decidir |
+|---|---|---|---|
+| Aprobación de IA y contenido | [Hecho-oficial] [Matriz de 18 categorías](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/aprobacion-y-retiros.md), incluyendo criterios de restricción, supervisión y usos excluidos. | Alta y aprobación del producto publicado, con términos, demo y ejemplos que correspondan a la versión real. | [Hipótesis] Si la modalidad está excluida, descartar ese proveedor para esa oferta. Guardar decisión escrita ante ambigüedad. |
+| Paddle a caja de ahorro USD | [Hecho-oficial] [Países, modalidad internacional, cargo y corte](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/proveedores-y-costos.md) y [campos de conciliación y rastreo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md). | No se encontró un comprobante público que reúna alta argentina, producto, pagador, giro, banco, moneda, costo y cierre cambiario. | [Hipótesis] Es una vía para evaluar. Antes de asumir que liquida en USD, comprobar cuenta elegible, ordenante, banco intermediario y respaldo del ingreso. |
+| Comienzo de los 20 días hábiles | [Hecho-oficial] [BCRA 2.2 y boletos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md). El contrato, disponibilidad del saldo y carácter de la plataforma aportan evidencia. | Un criterio público que fije la misma fecha para todas las marcas, reservas y mínimos de retiro. | [Hipótesis] Contrastar las fechas plausibles. Si el circuito falla con la primera, resolverlo antes de vender. [Dos fechas y una remesa](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md). |
+| Importe y destinatario de la Factura E | [Hecho-oficial] [Contratos y conciliación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/facturacion-mor.md) y [análisis de precedentes e IVA de cargos extranjeros](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/precedentes-fiscales-mor.md). | Criterio expreso que resuelva en bloque las tres marcas, versiones, ventas mixtas y naturaleza de cada descuento. | [Hipótesis] Identificar jurídicamente cada pago. Separar reventa de intermediación, contraprestación de gasto y tratamiento fiscal de contabilidad de caja. |
+
+## Cuándo las alternativas ayudan
+
+- **[Hecho-oficial] 14/12/2026.** [Wallbit y Santander](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/billeteras-y-bancos.md) publican un circuito específico para servicios. [Hipótesis] Es una vía para el caso admitido. No prueba que cualquier remesa agregada de un MoR sea válida en ese circuito.
+- **[Hecho-oficial] 14/12/2026.** [Steam](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/mercados-digitales.md) documenta el pago internacional por SWIFT. [Hipótesis] Es pertinente para catálogo aceptado y requiere analizar regalías. No sirve para disfrazar servicios profesionales.
+- **[Hecho-oficial] 14/12/2026.** [Notion y otras tiendas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/distribucion-en-ingles.md) y [creadores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md) tienen opciones para distintos países. [Hipótesis] Distinguir moneda de venta, saldo, giro y acreditación local. Preguntar si corresponde certificación del punto 5.8.2 al recibir pesos.
+- **[Hipótesis]** También quedan límites de cobertura. [IIBB](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/jurisdicciones.md) desarrolla CABA y provincia de Buenos Aires, más Convenio Multilateral. [Destino](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/impuestos-en-destino.md) cubre cuatro estados de EE. UU. como casos de contraste y otros cinco países. Los grupos cerrados, anuncios sin comprobante y vínculos comerciales se registran como tales. [Comunidades](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/mapa-comunidades.md).
+
+## Qué documento permitiría cerrar cada punto
+
+**[Hipótesis]** Para una operación real, vincular con una clave interna el contrato de ese día, pedido, detalle por entidad, descuentos, disponibilidad, factura, retiro, comprobantes del banco y extracto. Guardar la documentación de clientes fuera del repositorio. La [ficha de comprobación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md) sirve para registrar los resultados, incluidas demoras y rechazos. Confirmalo con un contador y con el banco. [Cuestionario](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md).
+
+---
+Archivo: decisiones/youtube-adsense.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/youtube-adsense.md
+
+# YouTube en inglés y cobro en Argentina
+
+**Corte 14/12/2026 · Persona humana, titular y beneficiario extranjero ante EE. UU., residente fiscal argentino.** [Hipótesis] En un canal que vende productos, medir cuántas consultas y ventas consigue cada publicación. AdSense puede financiar parte de la producción cuando el canal ya tiene audiencia. [Casos y comentarios con fechas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/youtube-comentarios.md) · [tabla de decisión](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/que-modelo-elegir.md).
+
+## 1. Cuándo empieza a generar y cuándo se paga
+
+- **[Hecho-oficial] 14/12/2026.** [Argentina participa en el YPP ampliado](https://support.google.com/youtube/answer/13429240?hl=es). Primer nivel, 500 suscriptores, tres cargas públicas válidas en 90 días y 3.000 horas públicas válidas en 12 meses o 3 millones de vistas públicas válidas de Shorts en 90 días. Permite acceder a ciertas funciones de apoyo de fans y Shopping según sus condiciones. No habilita automáticamente anuncios.
+- **[Hecho-oficial] 14/12/2026.** Para participar del ingreso por anuncios, [1.000 suscriptores más 4.000 horas públicas válidas en 12 meses o 10 millones de vistas públicas válidas de Shorts en 90 días](https://support.google.com/youtube/answer/72851?hl=en). Horas del feed de Shorts no suman para la vía de 4.000. También hay revisión, políticas y aceptación de módulos. Alcanzar métricas no implica aprobación.
+- **[Hecho-oficial] 14/12/2026.** [Calendario](https://support.google.com/youtube/answer/14728151?hl=es-la) y [umbrales](https://support.google.com/youtube/answer/14727140?hl=es). Se determinan los ingresos finalizados del mes anterior entre el 7 y el 12. Cuenta de pagos en USD, umbral de pago USD 100 al día 20 sin bloqueos pendientes. El pago se emite del 21 al 26, con ajustes por días inhábiles. Si no se alcanza, queda saldo. Los saldos de dos cuentas de pagos separadas no se combinan.
+- **[Hecho-oficial] 14/12/2026.** [Tabla de YouTube para Argentina](https://support.google.com/youtube/answer/14728152?hl=es-419), cheque, transferencia bancaria internacional y Hyperwallet. EFT local no figura habilitada. [Preguntas frecuentes de wire](https://support.google.com/adsense/answer/6025222?hl=en), el país de la cuenta debe coincidir con el perfil y el SWIFT. Google contempla cuenta de otro titular si los datos del beneficiario coinciden exactamente. Eso no autoriza vender una cuenta ni demuestra cumplimiento cambiario argentino.
+- **[Hipótesis] 14/12/2026.** Para Argentina, priorizá wire a tu propia cuenta USD. Confirmá [encuadre de regalías o servicios, importe documentable y hecho de percepción](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md) con contador y banco. No uses una dirección estadounidense ficticia ni una cuenta ACH extranjera para el perfil argentino. Guardá contrato, informes de ingresos y retenciones, recibo del pago y documento del banco.
+
+## 2. Las dos retenciones y el formulario
+
+| Supuesto | Qué retiene Google · 14/12/2026 |
+|---|---|
+| Cuenta individual sin datos fiscales válidos | [Hecho-oficial] [Google](https://support.google.com/youtube/answer/10391362?hl=es) indica retención de respaldo del 24% de ingresos mundiales de la cuenta. Para empresa extranjera sin datos, la pauta predeterminada es distinta, 30% sobre ingresos procedentes de EE. UU. |
+| Persona humana argentina con datos válidos | [Hecho-oficial] [Google](https://support.google.com/youtube/answer/10391362?hl=es) aplica 0–30% a los ingresos alcanzados procedentes de usuarios de EE. UU., según tratado. Argentina no figura en la [lista de tratados de renta del IRS](https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z). La referencia para regalías YPP sin beneficio es 30%. Verificar la tasa aprobada por tipo de renta en AdSense. |
+| Qué presentar | [Hecho-oficial] [IRS W-8BEN](https://www.irs.gov/instructions/iw8ben) y [asistente fiscal de Google](https://support.google.com/youtube/answer/10390801?hl=es-419). Para la persona física extranjera beneficiaria suele corresponder W-8BEN. Revisar datos cada año y actualizar ante cambios. Google pide completar la revisión antes del 10 de diciembre. El vencimiento ordinario al cierre del tercer año calendario siguiente es otra fecha. No existe beneficio de tratado argentino que reclamar para este supuesto. |
+| Comprobante | [Hecho-oficial] [Google](https://support.google.com/youtube/answer/10391362?hl=es) prevé formulario fiscal, por ejemplo 1042-S, para pagos pertinentes a quienes presentaron los datos. Descargarlo, cotejarlo con AdSense y conservarlo. |
+
+**[Hipótesis] 14/12/2026.** Si abrís la cuenta después del 10 de diciembre, completá la información de inmediato y verificá el estado y la tasa. No trates la omisión como estrategia de ahorro. No des por recuperable una retención de otro período ni la descuentes automáticamente del monotributo. [Preguntas sobre Ganancias y fuente](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+**[Cálculo propio] 14/12/2026.** Por cada USD 1.000 de ganancias YPP del creador antes de retenciones, si USD 600 proceden de EE. UU., la retención esperada del ejemplo es USD 180 y quedan USD 820. Si son USD 900 quedarían USD 730. En el supuesto individual sin datos serían USD 760 con independencia del reparto. Al 80% de ingresos estadounidenses se igualan ambos cálculos. El porcentaje relevante es de **ingresos**, no de vistas o suscriptores. Antes de cargos bancarios y tributación local. [Regla de Google](https://support.google.com/youtube/answer/10391362?hl=es).
+
+## 3. Qué se pudo reproducir del RPM
+
+**[Hecho-oficial] 14/12/2026.** [Definición de YouTube](https://support.google.com/youtube/answer/9314357?hl=es-419). RPM es ingreso del creador por mil vistas, después del reparto de YouTube. Para Shorts se usan vistas interesadas. Puede incluir Premium y aportes dentro de YouTube. No multiplicar el CPM del anunciante por el total de vistas ni volver a descontar la parte de YouTube de un RPM.
+
+| Muestra y fecha | Argentina | EE. UU. | Qué respalda |
+|---|---:|---:|---|
+| [Autorreportado] [Cuentas Netas, 13/11/2026](https://cuentasnetas.com/cuentas/redes-plata-por-vista) reproduce Dynamoi del 08/11/2025 al 06/11/2026 | 0,17 | 5,04 | Reproduje la cita de v1. Es una nota secundaria de la misma muestra, sin conteo suficiente para extrapolarla a un canal. |
+| [Autorreportado] Dynamoi, 13/11/2025 al 11/11/2026, versión indexada de [Argentina](https://dynamoi.com/es/data/youtube-adsense-rpm/ar) y [EE. UU.](https://dynamoi.com/es/data/youtube-adsense-rpm/us) | 0,16 | 4,99 | Panel comercial de canales conectados, misma ventana. Los enlaces cambian y el de AR también redirigió al índice general durante esta revisión. |
+| [Autorreportado] [Dynamoi EE. UU., 12/12/2025 al 11/12/2026](https://dynamoi.com/data/youtube-adsense-rpm/us) | Sin par reproducible | 4,08 | No emparejar con la cifra argentina de otra ventana para pronosticar un múltiplo. |
+
+**[Cálculo propio] 14/12/2026.** Escenario ilustrativo de videos largos ya monetizados usando únicamente la segunda fila. Con 100.000 vistas, mitad de cada país, serían USD 8 de Argentina y USD 249,50 de EE. UU. Total USD 257,50. Si toda la fracción estadounidense está alcanzada al 30%, retención de USD 74,85 y saldo USD 182,65. El 50% de vistas de EE. UU. aportaría el 96,89% de los ingresos. No es una predicción. No incluye ajustes, costos ni impuestos locales.
+
+**[Hipótesis] 14/12/2026.** Medí por separado videos largos y Shorts. Exportá vistas, tiempo visto, país, ingresos estimados del mismo período y conversiones a prueba paga. Sustituí la muestra de terceros por tu RPM a partir del primer período completo monetizado. Un video en inglés puede tener audiencia de muchos países. [YouTube Analytics](https://support.google.com/youtube/answer/9314357?hl=es-419).
+
+## 4. Riesgo de automatizar el canal
+
+**[Hecho-oficial] 15/07/2025, revisado 14/12/2026.** [Política de monetización](https://support.google.com/youtube/answer/1311392?hl=en), el contenido repetitivo o producido masivamente sin aporte suficiente puede impedir la monetización del canal. [Contenido alterado](https://support.google.com/youtube/answer/14328491?hl=en), se debe informar la generación o alteración realista en los supuestos descritos. No hay base para afirmar que ocultar la cara o compartir IP determine por sí solo una sanción.
+
+**[Hipótesis] 14/12/2026.** Un tutorial original que enseñe a producir una pieza de diseño puede distribuir una plantilla propia antes de entrar en YPP. Usá ejemplos propios con permiso y sin información de clientes. [Plan editorial](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/youtube/canal-angloparlante.md) · [casos de pérdida de monetización](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-partneredyoutube.md).
+
+---
+Archivo: youtube/canal-angloparlante.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/youtube/canal-angloparlante.md
+
+# YouTube en inglés desde Argentina · cómo probar el mercado
+
+**Corte 14/12/2026.** El idioma del guion, la ubicación del canal, los compradores y el país de las reproducciones son variables distintas. [YPP, AdSense, W-8BEN y RPM](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/youtube-adsense.md) · [membresías, marcas y afiliados](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md).
+
+## Elegir la fuente de ingresos antes del formato
+
+| Objetivo | [Hipótesis] Contenido para probar | Qué medir | Riesgo |
+|---|---|---|---|
+| Publicidad | Serie de videos originales para una misma audiencia. | Ingresos por país, horas válidas, RPM y retención por formato. | Una pieza viral puede atraer espectadores que no vuelven. |
+| Afiliación | Comparativa con pruebas, ventajas, límites y alternativas. | Clics válidos, compras acreditadas, devoluciones y comisión aprobada. | El país del comprador puede cambiar oferta, comisión y disponibilidad. |
+| Producto digital propio | Tutorial reproducible con una muestra descargable. | Ventas, costo de soporte y margen por mil vistas. | Una venta atribuida a un enlace no prueba causalidad. |
+| Patrocinios | Serie editorial con audiencia identificable por tema y país. | Precio por entrega, derechos de reutilización, exclusividad y cobro real. | La marca puede exigir derechos mayores que la tarifa presupuestada. |
+| Comunidad paga | Contenido público de muestra y actividades periódicas. | Altas, segunda renovación, tiempo de atención, bajas y costos de plataforma. | El trabajo humano escala con la comunidad. |
+
+**[Hecho-oficial]** [YouTube, políticas de monetización](https://support.google.com/youtube/answer/1311392?hl=en) y [contenido alterado o sintético](https://support.google.com/youtube/answer/14328491?hl=en), consultadas el 14/12/2026. Revisar aporte original, reutilización y divulgación de alteraciones realistas. La producción repetitiva o masiva con poca variación puede afectar la monetización del canal. [Doblar automáticamente](https://support.google.com/youtube/answer/15569972?hl=en) requiere comprobar elegibilidad, calidad y pronunciación. Tener voz humana o aparecer en cámara por sí solo no acredita originalidad.
+
+## Cómo comparar videos sin mezclar mercados
+
+**[Hipótesis]** Registrar una fila por video, país y ventana de observación. Separar Shorts, videos largos y directos. Tomar una primera lectura al mismo número de días desde publicación y repetir después del cierre de ingresos. Comparar grupos por necesidad del comprador y origen del tráfico. Separar el efecto de enlaces localizados de [YouTube Shopping](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md).
+
+- **[Cálculo propio]** Con 40.000 vistas y USD 80 de ingreso del canal, el RPM calculado es 2. Con 10 ventas atribuibles que aportan USD 15 cada una una vez descontados sus costos, el margen comercial adicional por mil vistas es 3,75. No sumar ambos como RPM oficial de YouTube. [Definición de Google](https://support.google.com/youtube/answer/9314357?hl=es-419).
+- **[Cálculo propio]** En el mismo supuesto, si producir costó USD 120 entre efectivo y tiempo imputado, el resultado conjunto previo a otros impuestos y gastos sería 80 + 150 − 120 = USD 110. Si cinco de esas compras se hubieran producido de todas maneras, el aporte incremental estimado bajaría a USD 35. La atribución requiere contraste. [Plantilla](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/plantilla.md).
+
+**[Autorreportado]** [Comentarios argentinos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/youtube-comentarios.md), [ForoBeta](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/forobeta.md), [comunidad de AdSense](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/google-adsense.md) y [r/PartneredYouTube](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-partneredyoutube.md). Hay relatos de demora, diferencia de moneda y disponibilidad de métodos. No prueban qué verá otra cuenta en su panel.
+
+**[Hipótesis] Decisión.** Mantener la variante que aporta audiencia recurrente y margen documentado. Si las vistas crecen sin compras, revisar intención, país y facilidad de acceso al producto. Si hay ventas con saldo bloqueado, priorizar el [circuito bancario](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md). Para el canal, licencias, sponsors y afiliados confirmar cada encuadre con un contador. [Lista](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md).
+
+---
+Archivo: decisiones/ingresos-de-creadores.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md
+
+# Cómo cobrar por contenido en inglés desde Argentina
+
+**Revisión del 14/12/2026.** Se analiza a una persona que trabaja y reside fiscalmente en Argentina, sin estructura extranjera y sin ciudadanía ni residencia fiscal estadounidense. La fecha de cada sección corresponde a consulta, salvo indicación de publicación. Montos en USD salvo aclaración. Los foros se citan como testimonios. Los proveedores acreditan sus reglas públicas. No se abrió una cuenta ni se realizó un giro.
+
+**[Hipótesis] 14/12/2026.** Elegir primero la relación comercial. Un canal pequeño que resuelve una necesidad de compra puede validar comisiones o una guía de pago. Un medio especializado puede vender una mención acotada a una marca. Una publicación que los lectores consultan cada semana puede probar membresías. El canal de distribución, la plataforma de pago y el comprador contractual pueden ser distintos. [Comparación de casos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-newsletters.md) · [primer cobro](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md).
+
+## 1. Qué se puede usar y qué faltaría probar
+
+| Ingreso y punto de entrada | Evidencia al 14/12/2026 | Prueba que falta para el circuito argentino |
+|---|---|---|
+| Patrocinio directo de una marca | [Hecho-oficial] YouTube permite [integraciones editoriales que respeten sus reglas](https://support.google.com/youtube/answer/3364658?hl=en). | [Hipótesis] Acordar precio, licencia y pagador. Probar [transferencia a cuenta local](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md) si corresponde. Una contratación directa no pasa por AdSense. |
+| Membresías y aportes en YouTube | [Hecho-oficial] [Argentina incluida](https://support.google.com/youtube/answer/7636690?hl=en). [70% de los ingresos netos](https://support.google.com/youtube/answer/72902?hl=en) en las funciones elegibles del módulo de comercio. | [Hipótesis] Verificar funciones habilitadas, origen del ingreso, retención y [cuenta de pagos de YouTube](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/youtube-adsense.md). |
+| Afiliación de YouTube Shopping | [Hecho-oficial] [Programa abierto a canales argentinos elegibles](https://support.google.com/youtube/answer/13376398?hl=en). Comisiones pagadas por AdSense para YouTube, entre 60 y 120 días después de la compra, sujetas a devoluciones. | [Hipótesis] Confirmar vendedor, etiqueta visible, país de compra, moneda efectiva y comisión final. |
+| Membresía o archivo en Patreon | [Hecho-oficial] [Retiro a banco argentino en ARS](https://support.patreon.com/hc/en-us/articles/39694936541965-Payouts-guide-for-creators-outside-of-the-US). También lista PayPal y Payoneer Wallet. | [Hipótesis] Antes de usar pesos, identificar procesador, entidad, constancia cambiaria y titular. Si se usa billetera, verificar también el tramo al banco. |
+| Tienda o membresía en Ko-fi | [Hecho-oficial] [Pago directo al creador por PayPal o Stripe](https://help.ko-fi.com/hc/en-us/articles/10792069957661-How-tax-works-on-Ko-fi). El vendedor mantiene responsabilidades de impuestos al consumo. | [Hipótesis] Comprobar alta comercial, país del consumidor, impuestos, reembolsos, conciliación por comprador y retiro a Argentina. |
+| Boletín o revista en inglés | [Hecho-oficial] [Ghost admite crear miembros desde otros proveedores](https://ghost.org/help/alternative-payment-gateways/). [Substack](https://support.substack.com/hc/en-us/articles/360041314672-Are-there-any-countries-or-geographies-where-payments-aren-t-supported-on-Substack) remite a Stripe para cobrar suscripciones. | [Hipótesis] Validar una venta, renovación y baja completas. Una alternativa es un boletín gratuito con patrocinio directo. |
+| Curso en inglés | [Hecho-oficial] [Udemy permite giros USD a instructores elegibles](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/udemy-instructores.md). [Tipalti](https://help.tipalti.com/hc/en-us/articles/31314361313815-Payment-methods-coverage-US-ROW) publica cobertura de giro USD a Argentina. | [Hipótesis] Confirmar que el perfil ofrezca ese método y que el banco acepte documentación y ordenante. |
+| Afiliación externa a Amazon.com | [Hecho-oficial] [Alta con revisión](https://affiliate-program.amazon.com/help/node/topic/G8TW5AE9XL2VX9VM) y [reglas de pagos internacionales](https://affiliate-program.amazon.com/help/node/topic/G8VUMS6GTBCR9RGV). | [Hipótesis] No se encontró respaldo para presupuestar depósito directo en una CBU argentina. Acreditar método antes de invertir en reseñas. |
+
+## 2. YouTube Shopping entre Argentina y EE. UU.
+
+**[Hecho-oficial] 18/06 y 08/07/2026.** [YouTube anunció el programa con Mercado Libre](https://blog.youtube/intl/es-419/news-and-events/youtube-shopping-llega-a-mexico-y-argentina-de-la-mano-de-mercado-libre/) para Argentina y México, con acceso potencial desde 500 suscriptores. El [anuncio de la comunidad](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/comunidad-youtube.md) confirma videos, Shorts y directos. El canal debe cumplir [criterios adicionales](https://support.google.com/youtube/answer/13376398?hl=en), entre ellos pertenecer al YPP, alcanzar su umbral, estar en un país admitido y no estar comprendido en las restricciones musicales o infantiles. [Reglas del YPP ampliado](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/youtube-adsense.md). La invitación y la activación en Studio deben verificarse.
+
+**[Hecho-oficial] 14/12/2026.** El apartado de [etiquetado para espectadores internacionales](https://support.google.com/youtube/answer/10191533) contempla localizar una etiqueta con el mismo producto de un vendedor participante del país del espectador. Considera coincidencia, comercio, precio, existencia y envío. **Si el video se marca como emplazamiento pagado, YouTube no altera ni localiza esas etiquetas.** [La comisión depende de la tasa vigente del vendedor que concreta la compra](https://support.google.com/youtube/answer/17263096?hl=en). Puede diferir de la visible al subir el video. La ayuda habla de consolidación y pago en moneda local. No fija una moneda de acreditación específica para todo perfil argentino.
+
+**[Hipótesis] 14/12/2026.** Un producto etiquetado desde Argentina podría generar una compra en EE. UU. si se cumplen las condiciones. No se verificó una compra de ese recorrido con comprobante argentino. Las [experiencias de operadores asiáticos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-partneredyoutube.md) muestran que el selector del creador puede mostrar comercios de su país pese a tener audiencia angloparlante. El dato decisivo es una comisión validada por país y vendedor. Declarar siempre el patrocinio que corresponda aunque cambie la localización.
+
+**[Hecho-oficial] 14/12/2026.** [YouTube Analytics](https://support.google.com/youtube/answer/16322165?hl=en) distingue estimaciones y comisiones aprobadas. El vendedor suele validar durante 30–90 días. El programa indica un [plazo de pago de 60–120 días desde la compra](https://support.google.com/youtube/answer/13376398?hl=en). Los plazos tienen hitos distintos y no se suman automáticamente. Compartir enlaces de afiliación de Shopping fuera de YouTube puede suspender la función. No reutilizarlos en el boletín.
+
+**[Hipótesis] Prueba del 14/12/2026.** Seleccionar videos donde el producto sea identificable y relevante. Etiquetar los artículos mostrados, revisar las sugerencias automáticas y guardar vendedor y tasa inicial. Separar en [Analytics](https://support.google.com/youtube/answer/16322165?hl=en) país, vendedor, contenido y producto. Comparar cohortes de compras con el mismo plazo de devoluciones cumplido. Registrar por separado clics, pedidos, comisiones estimadas, anuladas, aprobadas, pago de AdSense y crédito bancario. Un pedido pendiente no demuestra disponibilidad del dinero.
+
+### Enlaces y patrocinio en Shorts
+
+- **[Hecho-oficial] 14/12/2026.** Una [URL común en la descripción o comentario de un Short no es clicable](https://support.google.com/youtube/answer/13748639?hl=en). Con funciones avanzadas, se puede vincular un [video relacionado del mismo canal](https://support.google.com/youtube/answer/14075157?hl=en) y en el video largo incluir el enlace externo admitido. Las etiquetas nativas de Shopping tienen su propio mecanismo.
+- **[Hecho-oficial] 14/12/2026.** Existe una [excepción para acuerdos de marca](https://support.google.com/youtube/answer/17081657?hl=en). La marca o agencia debe informar la colaboración y el enlace con las herramientas autorizadas. Pueden aceptarse solicitudes de socios de la API de Creator Partnerships incluso sin YPP. No aparece en impresiones pagas. No se comprobó su disponibilidad en un canal argentino concreto.
+- **[Hipótesis] 14/12/2026.** Si se vende un archivo propio, usar un Short de demostración, un video relacionado que resuelva la duda previa a la compra y un enlace externo identificado por pieza. Medir visitas a la página de venta y comprobantes, además de vistas. Para programas externos, revisar [el alcance de cada enlace](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-amazon-influencer.md).
+
+## 3. Patrocinio directo y licencias
+
+**[Hecho-oficial] 14/12/2026.** [YouTube permite descargar el Media Kit](https://support.google.com/youtube/answer/11322980?hl=en) desde Ingresos en escritorio a todos los integrantes del YPP. Argentina no figura en la [lista consultada de la pestaña Creator Partnerships](https://support.google.com/youtube/answer/9385307?hl=en). La presentación descargable y la recepción automática de propuestas son funcionalidades diferentes.
+
+**[Autorreportado] 11/08/2026.** Un [canal de 13.700 suscriptores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-partneredyoutube.md) acordó su primera mención de 60 segundos luego de presentar datos a marcas. La suma de $1.000 que aparece en ese hilo provenía de anuncios, no era el precio del patrocinio. Otro [boletín con 3.000 lectores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-newsletters.md) declaró problemas para renovar anunciantes. Ninguno prueba una tarifa estadounidense por mil vistas.
+
+**[Hipótesis] 14/12/2026.** Un acuerdo comercial medible debería identificar los siguientes puntos. El alcance depende de la negociación. Como referencia, ver [las prácticas publicitarias de YouTube](https://support.google.com/youtube/answer/154235?hl=en) y [el criterio del IRS sobre derechos y servicios](https://www.irs.gov/individuals/international-taxpayers/nonresident-aliens-sourcing-of-income).
+
+| Aspecto | Qué dejar escrito |
+|---|---|
+| Audiencia | Países separados, período, mediana de vistas de videos comparables a una antigüedad fija, tema y evidencia de intención de compra. Evitar proyectar el mejor video a todo el canal. |
+| Entregable | Pieza, formato, ubicación, duración, revisión de errores, fecha, permanencia mínima, autorización de afirmaciones y libertad para informar defectos. |
+| Derechos | Distinguir publicación orgánica, uso del material por la marca, edición, imagen y voz, licencia de publicidad paga, territorio, vencimiento y exclusividad. |
+| Cobro | Razón social contratante y pagadora, moneda, anticipo si se pacta, aceptación, plazo, comisiones, cancelación y remedio si la campaña se retira. |
+| Resultado | Enlace medible, código por pieza, evento atribuible, fuente de datos del anunciante, ventana de atribución, devoluciones e informe final. No prometer ventas ajenas. |
+
+**[Cálculo propio] 14/12/2026.** Ejemplo de sensibilidad, sin tarifa de mercado. Si una campaña costara USD 300 y la marca obtuviera USD 25 de contribución por venta válida, necesitaría 12 ventas incrementales para cubrir la campaña. Con 400 visitas atribuibles, eso exige 3% de conversión. Si solo entran 100, exige 12%. Si el patrocinio incluyera piezas reutilizables, también habría que valorar esa licencia. [Contraste con campañas sin renovación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-newsletters.md).
+
+**[Hecho-oficial] 14/12/2026.** Para una persona extranjera no residente en EE. UU., el IRS generalmente ubica la fuente de los [servicios personales donde se realizan](https://www.irs.gov/individuals/international-taxpayers/source-of-income-personal-service-income) y las [regalías por derechos de autor donde se usan](https://www.irs.gov/individuals/international-taxpayers/nonresident-aliens-sourcing-of-income). Una mención producida en Argentina y una licencia para reutilizar el video en EE. UU. pueden plantear análisis distintos. No aplicar automáticamente el tratamiento de [AdSense](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/youtube-adsense.md) a un contrato directo. Confirmalo con un contador y, si corresponde, con un especialista estadounidense. [Preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+## 4. Cómo comparar membresías, aportes y productos
+
+**[Hecho-oficial] 14/12/2026.** Al activar las funciones del módulo de comercio, [YouTube paga el 70% del ingreso neto](https://support.google.com/youtube/answer/72902?hl=en) por membresías, Super Chat, Super Stickers y Super Thanks. No equivale al 70% de cada precio de lista. [Las reglas de membresías](https://support.google.com/youtube/answer/7636690?hl=en) excluyen, entre otros beneficios, descargas del contenido disponible en YouTube, encuentros presenciales individuales y premios aleatorios entre miembros. Revisar disponibilidad y restricciones antes de promocionar un beneficio.
+
+### Patreon con banco argentino
+
+- **[Hecho-oficial] 24/11/2026.** [El plan estándar](https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview) aplica a páginas publicadas después del 04/08/2025. Descuenta 10%, además del procesamiento. Para cobros web en USD con tarjeta, la tarifa estándar publicada es 2,9% + USD 0,30. Puede aplicar conversión de 2,5% si difieren la moneda del pago y la del saldo del creador. Revisar impuestos, planes anteriores y compras dentro de iOS por separado.
+- **[Hecho-oficial] 12/12/2026.** [La guía de retiros](https://support.patreon.com/hc/en-us/articles/39694936541965-Payouts-guide-for-creators-outside-of-the-US) lista Argentina con ARS. USD a moneda local por transferencia bancaria cuesta 1,55% + USD 0,25, mínimo de retiro USD 10. El ACH de USD 0,50 supone banco situado en EE. UU. Para PayPal indica 1%, mínimo de comisión USD 0,25 y máximo USD 20, con retiro mínimo USD 10. Payoneer Wallet cobra USD 1 por retiro a la billetera, con mínimo USD 25. Pueden sumarse gastos del tramo siguiente.
+- **[Hecho-oficial] 01/12 y consulta 14/12/2026.** [Patreon requiere documentación fiscal](https://support.patreon.com/hc/en-us/articles/360057086011-Submitting-a-W-8BEN) antes del pago. La persona física extranjera del supuesto presenta W-8BEN. La [identificación adicional](https://support.patreon.com/hc/en-us/articles/34582075437069-Account-Identity-Verification-FAQ) puede bloquear retiros hasta completarse.
+- **[Hecho-oficial] 14/12/2026.** [Patreon](https://support.patreon.com/hc/en-us/articles/208656246-How-payouts-work) prevé cinco días de bloqueo al agregar o modificar datos de cobro y reglas específicas para cuentas nuevas. Una venta de producto en web o Android puede quedar pendiente hasta siete días. En compras dentro de iOS puede llegar a 75 días. Una vez emitido un retiro, indica en general 1 a 5 días. [Ejemplo de un pago que volvió al saldo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-patreon.md).
+
+**[Cálculo propio] 14/12/2026.** Diez miembros pagan USD 10 cada uno en web, en el mismo mes, saldo en USD, tarjeta, plan estándar, sin impuestos, reembolsos ni conversión al cobrar al miembro. El [tarifario](https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview) deja 100 − 10 − 10 × 0,59 = **USD 84,10 en Patreon**. Según el [medio de retiro](https://support.patreon.com/hc/en-us/articles/39694936541965-Payouts-guide-for-creators-outside-of-the-US), el paso siguiente varía.
+
+| Destino | Cuenta del retiro | Resultado estimado |
+|---|---|---|
+| Banco argentino, pagado en pesos | 84,10 − 0,25 − 84,10 × 1,55% | Equivalente de USD 82,55 a convertir al tipo efectivamente aplicado |
+| PayPal | 84,10 − 84,10 × 1% | USD 83,26 antes del paso al banco |
+| Payoneer Wallet | 84,10 − 1 | USD 83,10 antes del paso al banco |
+
+**[Hipótesis] 14/12/2026.** Pedir la liquidación completa antes de elegir por centavos. Los tres resultados representan etapas diferentes. Ver [costos de Payoneer](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/proveedores-y-costos.md) y [qué acredita un pago en pesos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md). No se verificó una certificación individual de la procesadora usada por Patreon.
+
+### Ko-fi y PayPal para un archivo descargable
+
+**[Hecho-oficial] 14/12/2026.** [Ko-fi Free](https://help.ko-fi.com/hc/en-us/articles/360002506494-Does-Ko-fi-take-a-fee) cobra 0% en propinas únicas y 5% en ventas de tienda, membresías y encargos. Los cargos del procesador se agregan. [Ko-fi declara que no es el revendedor](https://help.ko-fi.com/hc/en-us/articles/10792069957661-How-tax-works-on-Ko-fi) y deja al creador la determinación e ingreso de los tributos al consumo que correspondan. Una entrega digital a cambio de dinero requiere analizar la venta aunque se la denomine aporte.
+
+**[Hecho-oficial] 14/12/2026.** Para Argentina, el [tarifario comercial de PayPal](https://www.paypal.com/ar/business/paypal-business-fees?locale.x=es_AR) publica 5,40% + USD 0,30 para transacciones comerciales internacionales recibidas en USD, salvo acuerdos aplicables. En una cuenta Empresa muestra ARS 75 por retiro en pesos. Para la conversión de fondos al transferir al banco indica 3,5% incorporado al cambio sobre la tasa base. No sumar ese margen por segunda vez al cotizado. La [ayuda de PayPal Argentina](https://www.paypal.com/ar/cshelp/article/%C2%BFc%C3%B3mo-puedo-retirar-fondos-de-paypal-a-mi-cuenta-bancaria-help394) advierte que el retiro a cuenta local en USD se cancela y pide una cuenta en ARS a nombre coincidente. Puede exigir registro adicional.
+
+**[Cálculo propio] 14/12/2026.** Un archivo de USD 10 vendido a un comprador estadounidense por [Ko-fi Free](https://help.ko-fi.com/hc/en-us/articles/360002506494-Does-Ko-fi-take-a-fee), si [PayPal](https://www.paypal.com/ar/business/paypal-business-fees?locale.x=es_AR) aplica la tarifa comercial anterior sobre el total, deja 10 − 0,50 − 0,54 − 0,30 = **USD 8,66** antes del retiro, impuestos, descuentos y cambio. La tarifa corresponde al cobro de una venta propia y no debe sumarse por defecto al ejemplo de retiro de Patreon.
+
+## 5. Qué hacer con una lista de correo sin Stripe propio
+
+| Opción | Evidencia oficial consultada el 14/12/2026 | Consecuencia para domicilio comercial argentino |
+|---|---|---|
+| Substack | [Hecho-oficial] [Publicación gratuita desde cualquier lugar](https://support.substack.com/hc/en-us/articles/360041314672-Are-there-any-countries-or-geographies-where-payments-aren-t-supported-on-Substack). Las suscripciones pagas remiten al [listado de Stripe](https://stripe.com/global), que no incluye Argentina. | [Hipótesis] Presupuestar distribución gratuita. Una membresía externa necesita una forma de entrega separada que funcione y esté permitida. [Hilo local](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-substack.md). |
+| Kit | [Hecho-oficial] [La lista de países de venta](https://help.kit.com/en/articles/4199324-sell-digital-products-with-kit-overview-and-faqs) omite Argentina. Solo usa Stripe nativamente. Admite mantener integraciones de comercio externas. | [Hipótesis] Validar el proveedor externo y el acceso que recibe el comprador. |
+| beehiiv | [Hecho-oficial] [Una cuenta propia sirve para suscripciones y productos](https://www.beehiiv.com/support/article/30064926230679-using-stripe-with-beehiiv-account-types-explained). La cuenta Express de publicación cubre anuncios, recomendaciones pagas y patrocinios gestionados por la plataforma. [La FAQ](https://www.beehiiv.com/support/article/17507491038231-ad-network-faq) remite al listado global y descarta medios alternativos para anuncios y recomendaciones. | [Hipótesis] No contratar un plan por la expectativa de retirar ganancias sin confirmar antes la habilitación con domicilio argentino. Pagar el plan, verificar identidad y retirar ganancias son tres procesos distintos. |
+| Ghost | [Hecho-oficial] [Stripe como integración nativa y API o automatización para crear miembros desde otros proveedores](https://ghost.org/help/alternative-payment-gateways/). | [Hipótesis] Probar una suscripción externa solo con registro de derechos de acceso y bajas. [Pruebas de renovación y cancelación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/ghost.md). |
+
+**[Hipótesis] 14/12/2026.** Para validar una publicación sin construir integraciones, probar un boletín abierto en inglés y una oferta separada de archivo de pago único. Medir pedidos de ejemplo, ventas válidas y pedidos de actualización. Si hay recurrencia, pasar a contenido pago con un sistema de bajas probado. Si el interés está en la audiencia, evaluar [una serie de patrocinios con resultados medibles](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-newsletters.md).
+
+## 6. Cursos y afiliados externos
+
+**[Hecho-oficial] 14/12/2026.** [Udemy explica](https://teach.udemy.com/marketing/make-the-most-of-coupons-and-referral-links/) que, cuando el instructor aporta la venta mediante sus herramientas promocionales bajo las condiciones del programa, su participación puede ser del 97%. No aplicar ese porcentaje al precio publicado sin conocer la base ni a las suscripciones empresariales. [Umbral mensual de USD 25 y ciclo de pago](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/udemy-instructores.md).
+
+**[Hecho-oficial] 14/12/2026.** En [Tipalti con fondos en USD](https://help.tipalti.com/hc/en-us/articles/31314361313815-Payment-methods-coverage-US-ROW), la fila de Argentina separa giro en USD, normalmente entre el día de ejecución y uno o dos días después, y Global ACH en ARS, entre dos y tres días después. Es cobertura estándar, con excepciones por fondeo y proveedor. La [guía de Udemy sobre Tipalti](https://support.udemy.com/hc/en-us/articles/29780701031831-Instructor-Payment-Methods-How-to-Set-Up-Tipalti) indexada distingue giro y pago local. El enlace directo redirigió a un portal de acceso. Se contrastó con [el anuncio y la aclaración pública de Udemy](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/udemy-instructores.md). No son fechas de acreditación final garantizadas.
+
+**[Hecho-oficial] 14/12/2026.** En [Amazon Associates de EE. UU.](https://affiliate-program.amazon.com/help/node/topic/G8TW5AE9XL2VX9VM), la revisión requiere tres ventas calificadas en los primeros 180 días. Las compras propias no cuentan. [La sesión de atribución](https://affiliate-program.amazon.com/help/operating/policies) acaba ante el primero de ciertos eventos, entre ellos el transcurso de 24 horas, un pedido no digital u otro enlace especial ajeno. Un artículo agregado al carrito durante la sesión puede cumplir la regla si se completa a más tardar 89 días después del clic inicial, sujeto a los demás requisitos.
+
+**[Hecho-oficial] 14/12/2026.** [Amazon.com paga aproximadamente 60 días después del cierre mensual](https://affiliate-program.amazon.com/help/node/topic/GKDG94FQSRXSJCGK). [La tabla](https://affiliate-program.amazon.com/help/operating/policies) fija mínimos de USD 10 para depósito o tarjeta de regalo y USD 100 para cheque. La [guía de transferencias internacionales](https://affiliate-program.amazon.com/help/node/topic/G8VUMS6GTBCR9RGV) no acredita el depósito a un banco argentino. El crédito para compras en Amazon no equivale a una remesa local.
+
+**[Hecho-oficial] 14/12/2026.** [Amazon exige identificación visible](https://affiliate-program.amazon.com/help/operating/agreement), por ejemplo “As an Amazon Associate I earn from qualifying purchases.” Para enlaces especiales en correo, SMS o mensajes directos exige [comunicaciones solicitadas](https://affiliate-program.amazon.com/help/operating/policies) y [baja sencilla](https://affiliate-program.amazon.com/help/node/topic/GQ5CMSPVXBXSFDFV). Hay reglas adicionales sobre marcas, precios y aplicaciones. No extrapolar el permiso de correo a los enlaces propios de YouTube Shopping. [Atribución entre programas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-amazon-influencer.md).
+
+## 7. Controles para publicar en inglés
+
+**[Hecho-oficial] 14/12/2026.** La [FTC aborda expresamente a quienes publican desde el exterior](https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking) cuando es razonablemente previsible el efecto en consumidores estadounidenses. La [guía de la FTC de 2019](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers), potencialmente desactualizada si se usa sola, se contrastó con [16 CFR parte 255, texto al 11/12/2026](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255). Identificar de forma clara la relación material inesperada, incluyendo pago, productos gratis o comisión. Usar el idioma del mensaje. Si la recomendación se formula con voz e imagen, incluir la aclaración en ambos. La descripción sola resulta insuficiente.
+
+**[Hecho-oficial] 14/12/2026.** En YouTube hay que [declarar el contenido comercial cuando corresponda](https://support.google.com/youtube/answer/154235?hl=en). Una integración dentro del contenido y la inserción de un [anuncio externo equivalente a los formatos que comercializa YouTube](https://support.google.com/youtube/answer/3364658?hl=en) reciben tratamientos distintos. El segundo puede violar las condiciones de la plataforma.
+
+**[Hipótesis] 14/12/2026.** Ejemplos de redacción en inglés para adaptar a hechos reales. Deben acompañar la mención o enlace en el lugar adecuado. No son una garantía de cumplimiento. [Criterio de la FTC](https://www.ftc.gov/news-events/topics/truth-advertising/advertisement-endorsements).
+
+- “This video is sponsored by [brand].”
+- “[Brand] gave me this product for free to review.”
+- “I earn a commission if you buy through these links.”
+
+| Destino | Control específico, consulta 14/12/2026 |
+|---|---|
+| EE. UU. | [Hecho-oficial] [Orden final de la FTC sobre Publishing.com, 02/07/2026](https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-approves-final-order-against-publishingcom-settling-allegations-it-misled-consumers). El acuerdo exige USD 1,5 millones y respaldo a futuras afirmaciones de ganancias. La denuncia incluyó reseñas con vínculos no revelados e incentivos por testimonios positivos. Es un caso concreto. La [regla sobre reseñas](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) alcanza incentivos condicionados al sentido de una reseña, incluso si la condición se insinúa. |
+| Reino Unido | [Hecho-oficial] [CMA, actualización del 03/09/2025](https://www.gov.uk/government/publications/social-media-endorsements-guide-for-influencers/social-media-endorsements-being-transparent-with-your-followers). Hacer reconocible la publicidad desde el inicio. La guía contempla regalos, descuentos, comisiones y préstamos ventajosos. Etiquetar solo a la marca no alcanza. |
+| Canadá | [Hecho-oficial] [Competition Bureau, 19/01/2022](https://competition-bureau.canada.ca/en/deceptive-marketing-practices/types-deceptive-marketing-practices/influencer-marketing-and-competition-act). Identificar relaciones materiales en cada plataforma. Un código de descuento aislado puede no bastar. Guía antigua, posiblemente desactualizada. Verificar vigencia para cada campaña. |
+| Australia | [Hecho-oficial] [ACCC, 24/03/2026](https://www.accc.gov.au/media-release/photobookshop-pays-penalties-for-influencer-reviews). PhotobookShop pagó AUD 39.600 tras dos avisos por presuntas reseñas engañosas. Se cuestionaron regalos ocultos y una edición que cambió la impresión de la reseña. Conservar el original y controlar el uso posterior. |
+
+### El correo comercial exige otra revisión
+
+- **[Hecho-oficial] 14/12/2026.** En Argentina, la [Ley 25.326, art. 27](https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/actualizacion) y el [Decreto 1558/2001, art. 27](https://www.argentina.gob.ar/normativa/nacional/70368/actualizacion) contemplan retiro o bloqueo, total o parcial, y aviso destacado. La [Disposición 4/2009, arts. 1 y 2](https://www.argentina.gob.ar/normativa/nacional/disposici%C3%B3n-4-2009-151221/texto) detalla textos, mecanismo y uso de «publicidad» en el encabezado de correo no solicitado. Esta última es la versión original histórica, posiblemente desactualizada. Revisar vigencia, base de tratamiento, registro y transferencias de datos antes de enviar.
+- **[Hecho-oficial] 14/12/2026.** Para mensajes comerciales alcanzados en EE. UU., incluidos B2B, la [FTC resume CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). Identificar al remitente y la publicidad, usar asunto veraz, dirección postal válida, baja clara y mecanismo operativo al menos 30 días después del envío. Atender la baja en hasta diez días hábiles. Importa la finalidad principal del mensaje. Guía de 2023 con edición de 2024, posiblemente desactualizada en importes. No se presupone que todo boletín editorial sea publicidad.
+- **[Hecho-oficial] 14/12/2026.** [La ICO británica](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing) distingue personas jurídicas de empresarios individuales y ciertas sociedades. Para estos últimos, el correo promocional requiere consentimiento o una excepción aplicable. B2B no constituye autorización general.
+- **[Hipótesis] 14/12/2026.** Conservar origen, fecha y alcance del consentimiento y una lista de bajas. Para campañas transfronterizas revisar el mercado de destino y las reglas del proveedor. Consultar a un especialista en publicidad y privacidad. [Ejemplo de obligación contractual adicional](https://affiliate-program.amazon.com/help/node/topic/GQ5CMSPVXBXSFDFV).
+
+## 8. Criterio para escalar
+
+**[Hipótesis] 14/12/2026.** Elegir la ruta por evidencia de demanda y de cobro. Para una audiencia que compara productos, contrastar [comisiones confirmadas por geografía](https://support.google.com/youtube/answer/16322165?hl=en). Para una audiencia profesional pequeña, buscar una renovación de patrocinio. Para contenido recurrente, revisar altas, bajas y cobros del segundo período. En un curso o archivo, medir pedidos de devolución y costo de actualización. Comparar margen efectivamente disponible por hora de producción y por país, sin contar ventas pendientes dos veces.
+
+**[Hipótesis] 14/12/2026.** La evidencia que cambia el plan es una operación completa con contrato, comprador o revendedor identificado, informe de ventas y devoluciones, gastos, retenciones, comprobante fiscal y acreditación bancaria conciliados. Si una plataforma tarda en aprobar comisiones o acumula ventas hasta un mínimo, separar el nacimiento del derecho de cobro, la primera disponibilidad, el giro y la acreditación. Pedir criterio escrito sobre el [plazo cambiario](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md) y la [naturaleza de la operación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/facturacion-mor.md). Confirmalo con un contador. [Lista para la reunión](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+---
+Archivo: decisiones/mercados-digitales.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/mercados-digitales.md
+
+# Vender archivos, libros, videojuegos y herramientas de escritorio en inglés
+
+**Corte y fecha de consulta de cada enlace, 14/12/2026.** Los términos de cada plataforma acreditan su propio circuito. Depósito en el programa, retenciones, conversión y prueba de ingreso a Argentina se concilian por separado. Confirmalo con un contador. [Preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md).
+
+## Cómo elegir según lo que se entrega
+
+| Canal | Qué se puede probar [Hipótesis] | Límite que cambia la decisión |
+|---|---|---|
+| Etsy | Plantillas gráficas, recursos imprimibles o diseños propios en inglés. | [Hecho-oficial] [Estándares creativos](https://www.etsy.com/legal/creativity/). Permite determinadas creaciones de IA iniciadas por el vendedor con divulgación. Excluye paquetes de prompts y archivos ajenos que no se diseñaron o crearon. |
+| Notion Marketplace | Plantilla con instrucciones y datos ficticios que un comprador duplique. | [Hecho-oficial] [Notion](https://www.notion.com/help/selling-on-marketplace) lista Argentina en venta directa. Depende de revisión, plazo y conversión. [Detalle de esta y otras extensiones](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/distribucion-en-ingles.md). |
+| Amazon KDP | Libro digital original que resuelva una tarea o informe sobre un tema. | [Hecho-oficial] [Regalías](https://kdp.amazon.com/en_US/help/topic/G200644210). La opción al 70% tiene requisitos de precio, territorio y costo por tamaño. |
+| itch.io | Juego pequeño o recurso de desarrollo con demo descargable. | [Hecho-oficial] [Dos métodos de cobro](https://itch.io/docs/creators/payments). Según el modo cambia el vendedor frente al cliente, además de la espera. |
+| Steam | Juego o software compatible con el catálogo de la tienda. | [Hecho-oficial] [Steam Direct](https://partner.steamgames.com/steamdirect). Cargo por producto, preparación y giro por banco. Las retenciones se analizan como regalías según Valve. |
+
+## Etsy · un precio de USD 10 no deja USD 9,35
+
+**[Hecho-oficial]** [Alta y cargos generales](https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy) y [procesamiento por país](https://help.etsy.com/hc/en-us/articles/115015628847-What-are-Payment-Processing-Fees-for-Selling-on-Etsy). La publicación cuesta USD 0,20, con expiración a cuatro meses. Hay un 6,5% de transacción además del procesamiento argentino de 6,5% más USD 0,30. Puede haber alta inicial según ubicación, renovaciones, impuestos sobre cargos, conversión y publicidad externa atribuida.
+
+**[Cálculo propio]** Con una publicación y una venta de USD 10, sin extras, la transacción resta 0,65, el procesamiento 0,95 y la publicación 0,20. Quedan **USD 8,20**. Con diez publicaciones de USD 0,20 y una sola venta igual, el conjunto deja USD 6,40. En ambos ejemplos faltan costos de retiro e impuestos. Este ejercicio asigna todos los costos de publicación al lote observado.
+
+**[Hecho-oficial]** [Etsy Payments con Payoneer](https://help.etsy.com/hc/es/articles/16999319005207--C%C3%B3mo-utilizo-una-cuenta-Payoneer-con-Etsy-Payments) incluye Argentina y envía los fondos disponibles los lunes en USD al proveedor. No prueba recepción en caja argentina en dólares. [Límites del foro](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/etsy-community.md) · [costos de Payoneer](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/proveedores-y-costos.md).
+
+## KDP · precio, regalía, saldo y llegada del dinero
+
+**[Hecho-oficial]** La [banda de precio para Amazon.com](https://kdp.amazon.com/en_US/help/topic/G200634560) cambió el 07/07/2026. Para la opción de 70% pasó de USD 2,99–9,99 a **USD 2,99–12,99**. [Condiciones y costos de entrega](https://kdp.amazon.com/en_US/help/topic/G200644210). El precio por sí solo no asegura el porcentaje en todas las tiendas.
+
+**[Cálculo propio]** Ebook de USD 10 para un comprador elegible, sin IVA y sin descuentos. Con costo de entrega hipotético de USD 0,20, al 70% da 0,70 × (10 − 0,20) = USD 6,86. La opción al 35% en el mismo ejemplo da USD 3,50. Faltan retenciones, costos del proveedor y edición. En libros ilustrados, usar los bytes finales del archivo que efectivamente distribuye la tienda.
+
+**[Hecho-oficial]** [Calendario KDP](https://kdp.amazon.com/es_ES/help/topic/GK2MKZUL6U3SFBPZ) y [umbrales](https://kdp.amazon.com/es_ES/help/topic/G201207800). Los pagos normales son aproximadamente 60 días después del final del mes de venta, sujetos al mínimo del método y mercado. En Amazon.com la tabla distingue depósito directo sin mínimo y transferencia bancaria de USD 100. Confirmar qué métodos aparecen en el perfil. [Programa de proveedores](https://kdp.amazon.com/en_US/help/topic/GD9NN4LS8ZDU8XZ7). La [experiencia argentina de marzo de 2026](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/kdp-community.md) muestra por qué la lista de proveedores participantes no asegura la aceptación de una cuenta.
+
+## itch.io · cuánto demora un saldo pequeño
+
+**[Hecho-oficial]** [Documentación de pagos](https://itch.io/docs/creators/payments). En venta directa el creador es el vendedor y conecta su propia cuenta de cobro. En modalidad de recaudación por itch.io, la plataforma figura como vendedor y permite solicitar retiro a PayPal o Payoneer bajo las condiciones publicadas. Mínimo disponible de USD 5. Espera habitual desde la compra de siete días y revisión tras la solicitud de al menos siete más, normalmente de diez a catorce días. Puede extenderse. También se requiere información fiscal. [Foro](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/itch-io.md).
+
+**[Cálculo propio]** Con la participación ilustrativa del 10% y procesamiento del 2,9% + 0,30 del ejemplo de [itch.io](https://itch.io/docs/creators/payments), una venta de USD 10 deja USD 8,41 antes de otros cargos e impuestos. Si se pide retiro apenas se habilita, siete más diez a catorce da una ventana indicativa de **17 a 21 días** hasta la revisión habitual, antes de tránsito y pago local. Este intervalo comercial no fija el inicio del plazo cambiario.
+
+## Steam · presupuesto y retenciones
+
+**[Hecho-oficial]** [Steam Direct](https://partner.steamgames.com/steamdirect) cobra USD 100 o equivalente por producto. La recuperación ocurre en el pago posterior a alcanzar USD 1.000 de ingresos brutos ajustados. Para los primeros títulos indica 21 días entre el cargo y el lanzamiento, y al menos dos semanas de página pública previa. El alta de identidad, impuestos y banco puede tomar 15–30 días. Las fases pueden solaparse. Revisar el panel si otra traducción muestra un plazo distinto.
+
+**[Hecho-oficial]** [Valve, pagos](https://partner.steamgames.com/doc/finance/payments_salesreporting/faq). Fuera de EE. UU. gira USD por SWIFT. Puede diferir hasta acumular USD 100 a pagar. Emite pagos hasta el día 30 del mes siguiente. Distinguir USD 100 de alta, USD 100 de retiro y USD 1.000 de recupero. Los reportes diarios brutos no incluyen todos los ajustes de la liquidación mensual.
+
+**[Hecho-oficial]** [Valve, preguntas fiscales](https://partner.steamgames.com/doc/finance/taxfaq) clasifica el reparto como regalía, distingue la fracción de EE. UU. y determina la tasa mediante entrevista fiscal. [IRS y país de uso](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/impuestos-en-destino.md). El tratamiento que adopta Valve no define por separado IVA, Ganancias, comprobante ni concepto cambiario en Argentina.
+
+**[Cálculo propio]** Si la liquidación ya asignó USD 250 al vendedor y USD 100 de ese reparto corresponden a EE. UU., una tasa hipotética aplicable de 30% a la fracción estadounidense resta USD 30. El giro teórico queda en USD 220 antes de otros cargos. No se descontó otra vez la comisión comercial. [Caso argentino](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-argaming.md).
+
+**[Hipótesis] Decisión.** Para una demo con presupuesto casi nulo se puede validar en un catálogo que admita el tipo de obra. Para venta repetida, medir descubrimiento orgánico, tasa de devolución, costo de publicación por venta y efectivo conciliado por país. Evaluar el contrato y el derecho cedido antes de registrar una regalía como un servicio de programación. [Documentación bancaria](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md) · [Factura y contrato](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/facturacion-mor.md).
+
+---
+Archivo: decisiones/tiendas-moviles.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/tiendas-moviles.md
+
+# App móvil para EE. UU. desde Argentina
+
+**Actualización contractual [Hecho-oficial] 14/12/2026.** Ver [Apple, Google, país del comprador y cambio anunciado para marzo de 2027](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/precedentes-fiscales-mor.md). El contrato puede asignar la venta al desarrollador aunque la tienda administre pagos. [Proporción de apps que alcanzan cada hito](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/datos-de-mercado.md).
+
+**Corte 14/12/2026.** Separá país de registro del vendedor, país del usuario, moneda de tienda y cuenta bancaria. [Hipótesis] Para una utilidad que también funciona en web, probaría demanda antes de pagar una membresía. Si el valor requiere sensores, uso en movimiento o integración nativa, sí evaluaría una tienda. [Tabla de decisión](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/que-modelo-elegir.md).
+
+## Qué cambia el costo de entrada
+
+| Etapa | iOS | Android |
+|---|---|---|
+| Publicar | [Hecho-oficial] [Apple Developer Program](https://developer.apple.com/programs/whats-included) USD 99 por año o equivalente local. | [Hecho-oficial] [Play Console](https://support.google.com/googleplay/android-developer/answer/6112435?hl=en) USD 25 por única vez. |
+| Llegar a producción | [Hecho-oficial] Para cobrar, [contrato de apps pagas, banco e impuestos](https://developer.apple.com/help/app-store-connect/getting-paid/overview-of-receiving-payments). | [Hecho-oficial] Para cuentas personales creadas después del 13/11/2023, [prueba cerrada](https://support.google.com/googleplay/android-developer/answer/14151465) con al menos 12 testers inscritos durante 14 días corridos antes de solicitar acceso. No garantiza aprobación. |
+| Comisión para suscripción del ejemplo en EE. UU. | [Hecho-oficial] 15% con admisión al [Small Business Program](https://developer.apple.com/app-store/small-business-program/). Para empresas existentes cuenta el ingreso neto según definición de Apple de hasta USD 1 millón del año calendario anterior, agregando cuentas asociadas. Revisar al cruzarlo. | [Hecho-oficial] [Tabla de tarifas](https://support.google.com/googleplay/android-developer/answer/112622?hl=en) desde 30/06/2026 para EE. UU. Suscripción autorrenovable con Play Billing, 10% de servicio más 5% de facturación. No aplicar la misma cuenta universalmente a ventas únicas, enlaces web, todos los mercados o instalaciones previas. [Cambio regional](https://android-developers.googleblog.com/2026/06/play-expanded-billing.html). |
+| Retiro | [Hecho-oficial] [Umbral](https://developer.apple.com/help/app-store-connect/reference/reporting/minimum-payment-threshold/) superior a USD 40 en combinaciones de banco y moneda no listadas. Argentina no figura en la tabla revisada. [Pago](https://developer.apple.com/help/app-store-connect/getting-paid/overview-of-receiving-payments) dentro de los 45 días del cierre del mes fiscal de la transacción si se cumplen todas las condiciones. Confirmar moneda y banco habilitado al darlo de alta. | [Hecho-oficial] [Argentina figura para transferencia en USD](https://support.google.com/googleplay/android-developer/answer/2700656?hl=es). Saldo mínimo de USD 100. [Google inicia el pago el día 15 por el mes anterior](https://support.google.com/paymentscenter/answer/7159355?hl=en) sujeto a las condiciones del perfil. El banco puede pedir respaldo o convertir. La mención de la A 6037 en la ayuda no reemplaza el [texto local actual](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md). |
+
+**[Cálculo propio] 14/12/2026.** En una suscripción mensual de USD 10, bajo ambos ejemplos de 15%, quedan USD 8,50 por período pago. Sin devoluciones, retenciones, tasas, FX ni otros costos, se necesitan 5 períodos para superar USD 40 y 12 para superar USD 100. Recuperar solo la inscripción requiere 12 períodos en Apple y 3 en Google. Tres ventas en Google pueden cubrir el costo económico y dejar el dinero sin retirar. Un período es un pago mensual, incluso cuando corresponde a un cliente que renueva. [Apple](https://developer.apple.com/app-store/small-business-program/) · [Google](https://support.google.com/googleplay/android-developer/answer/112622?hl=en).
+
+## Qué dicen los datos de mercado
+
+**[Autorreportado] 2026, consultado 14/12/2026.** [RevenueCat, State of Subscription Apps 2026](https://www.revenuecat.com/state-of-subscription-apps), secciones sobre días e hitos de ingresos mensuales. Entre las apps de la muestra que alcanzan USD 1.000 mensuales, la mediana publicada es 58 días y en Business 113. En los dos primeros años llegan a esa marca el 17,3% del conjunto analizado y el 14,7% de Business. Llegan a USD 10.000 mensuales el 4,6% y el 1,6%, respectivamente. RevenueCat vende infraestructura de suscripciones. Es su cohorte, con filtros de inclusión, y el resultado no representa a todos los lanzamientos ni específicamente a Argentina.
+
+**[Hipótesis] 14/12/2026.** Usar 58 días para pronosticar la primera venta confunde un hito posterior con toda la población. Contrastar con [Radiogram](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-iosprogramming-androiddev.md), [el primer suscriptor de Andrade](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/indie-hackers.md) y [casos latinos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/latam-verificados.md). Registrar por separado alta, prueba, cobro, reembolso, saldo liberado y acreditación.
+
+**[Hipótesis] 14/12/2026.** Guardá el contrato de tienda vigente para cada territorio, la entidad que actúa como agente o revendedor, informes financieros por país, impuestos y transferencia. Confirmá con contador y Comex cuándo surge el crédito, a quién documentarlo, cómo tratar ventas locales y cómo conciliar el mínimo con [el plazo cambiario](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md). [Preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).

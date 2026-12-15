@@ -1,0 +1,9 @@
+# Make WordPress Plugins · cómo interpretar el volumen del directorio
+
+**[Hecho-oficial] 07/01/2026.** El [balance de 2025 del equipo del directorio](https://make.wordpress.org/plugins/2026/01/07/a-year-in-the-plugins-team-2025/) informa 12.713 plugins revisados, 7.882 que siguieron el proceso, 5.415 aprobados, más de 58.000 revisiones individuales y 38,7% sin respuesta del autor. La misma publicación consigna un 69,5% de aprobación.
+
+**[Cálculo propio] 14/12/2026.** Con los [conteos publicados](https://make.wordpress.org/plugins/2026/01/07/a-year-in-the-plugins-team-2025/), 5.415 ÷ 7.882 da **68,7%**. Sobre 12.713 da **42,6%**. El porcentaje informado no se reproduce con ninguno de esos dos denominadores. Las 58.000 revisiones incluyen más de una instancia por plugin. Los grupos pueden tener otra fecha de corte. No hay datos suficientes para atribuir la diferencia a una causa ni para convertir una aprobación en probabilidad de venta.
+
+**[Hecho-oficial] 14/12/2026.** Las [reglas del directorio](https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/) distinguen código local bloqueado, complementos premium separados y servicios remotos reales. Los [foros de soporte](https://wordpress.org/support/guidelines/) no son un espacio para promoción comercial ni para soporte de productos pagos.
+
+**[Hipótesis] Prueba al 14/12/2026.** Leer solicitudes públicas de ayuda, clasificar por tarea y distinguir una función faltante de una falla puntual. Validar una sola tarea con instalación reproducible, documentación de datos y un responsable de responder a revisores. Comparar las visitas al sitio propio y pagos con la base instalada sin tratarla como lista de contactos. Si los comercios ya buscan comprar dentro de Woo, revisar los costos y las condiciones de ese [canal alternativo](../sintesis/distribucion-en-ingles.md).

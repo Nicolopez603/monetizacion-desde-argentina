@@ -1,0 +1,11 @@
+# Atlassian Developer Community · verificación por país y fecha
+
+**[Hecho-oficial] 05/05/2025, cronograma superado.** [El anuncio de cambios](https://community.developer.atlassian.com/t/marketplace-revenue-share-updates-2026/91727) mencionaba enero y julio para los cambios de porcentajes. La [documentación de pagos consultada el 14/12/2026](https://developer.atlassian.com/platform/marketplace/pricing-payment-and-billing/) establece abril y octubre, mantiene el incentivo de Forge desde enero y contempla ventas históricas anteriores a 2026. Para cotizar, cotejar el acuerdo comercial aceptado.
+
+**[Autorreportado] 09/08/2026.** Un desarrollador [explica que ve una lista amplia en el formulario](https://community.developer.atlassian.com/t/supported-countries-for-marketplace-partner-registration-and-payouts-where-is-this-documented/102084) y pide separar la residencia del dueño, la incorporación del negocio y el país del banco. No encontró en esa instancia un listado público de países de retiro.
+
+**[Autorreportado] 07/10/2026.** En la [respuesta para Canadá](https://community.developer.atlassian.com/t/is-canada-a-supported-payout-country-for-marketplace-partners/103113), una representante del equipo de Marketplace confirma para el país consultado que un independiente puede usar su propio dominio y recibir en el banco con verificación. No ofrece una lista mundial de elegibilidad.
+
+**[Autorreportado] 13/12/2026.** El [hilo de un desarrollador chileno](https://community.developer.atlassian.com/t/payouts-to-chile-for-an-individual-developer-paid-via-atlassian-forge-app/104756) muestra interés real por cobrar como persona humana en Latinoamérica. Al 14/12 la respuesta pública revisada remite a experiencias de otros países. No acredita una transferencia a Chile ni a Argentina.
+
+**[Hipótesis] Decisión, 14/12/2026.** Antes de incurrir en gastos, pedir por escrito si se acepta a persona humana residente en Argentina con CUIT argentino, si se admite la cuenta personal propia en USD de una entidad local, quién ordena el giro y qué comprobante incluye. Comparar con la [estructura de pagos y costos](../sintesis/distribucion-en-ingles.md). El dato que cambiaría la clasificación es un alta confirmada para Argentina y el retiro documentado.

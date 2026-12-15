@@ -1,0 +1,8 @@
+# r/Substack · quién puede activar los cobros
+
+**Consulta del 14/12/2026.** La pregunta por el cobro nativo y la experiencia de otro país tienen distinto valor probatorio.
+
+- **[Autorreportado] 06/03/2026.** En [Monetizar Substack desde Argentina](https://www.reddit.com/r/Substack/comments/1rmds94/monetizar_substack_desde_argentina/) se pregunta cómo habilitar Stripe. No había respuestas visibles en el hilo consultado. Cuenta como búsqueda sin caso verificable.
+- **[Autorreportado] 23–30/10/2026.** En [esta consulta sobre Stripe y acceso al contenido](https://www.reddit.com/r/Substack/comments/1xdq9ui/using_stripe_on_substack_is_giving_me_a_huge/), la persona aclara en un comentario que tiene ciudadanía estadounidense pero reside afuera y que le piden domicilio físico y teléfono estadounidenses. No muestra una aprobación posterior ni acredita residencia argentina.
+- **[Hecho-oficial] 14/12/2026.** [Substack](https://support.substack.com/hc/en-us/articles/360041314672-Are-there-any-countries-or-geographies-where-payments-aren-t-supported-on-Substack) permite publicaciones gratuitas desde cualquier lugar y para suscripciones pagas remite al [listado de Stripe](https://stripe.com/global). En el listado consultado no figura Argentina. El alta como lector que paga está separada de la habilitación para vender.
+- **[Hipótesis] 14/12/2026.** Antes de migrar lectores, comprobar alta, baja y acceso después de un reembolso con la herramienta que gestiona el contenido. Un pago externo por sí solo no demuestra acceso al contenido reservado de Substack. Ver [Ghost](ghost.md) y [otras rutas](../decisiones/ingresos-de-creadores.md).

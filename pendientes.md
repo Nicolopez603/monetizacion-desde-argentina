@@ -1,0 +1,23 @@
+# Qué se pudo comprobar y qué necesita una operación real
+
+**Corte documental del 14/12/2026.** En esta auditoría no se tramitaron altas, no se enviaron mensajes y no se movió dinero. Una guía pública puede probar requisitos o una modalidad de retiro. Las decisiones de identidad, producto y conciliación de una cuenta son individuales.
+
+## Los cuatro interrogantes principales
+
+| Punto | Certeza alcanzada | Prueba que aún falta | Criterio para decidir |
+|---|---|---|---|
+| Aprobación de IA y contenido | [Hecho-oficial] [Matriz de 18 categorías](decisiones/aprobacion-y-retiros.md), incluyendo criterios de restricción, supervisión y usos excluidos. | Alta y aprobación del producto publicado, con términos, demo y ejemplos que correspondan a la versión real. | [Hipótesis] Si la modalidad está excluida, descartar ese proveedor para esa oferta. Guardar decisión escrita ante ambigüedad. |
+| Paddle a caja de ahorro USD | [Hecho-oficial] [Países, modalidad internacional, cargo y corte](decisiones/proveedores-y-costos.md) y [campos de conciliación y rastreo](decisiones/comex-plataformas.md). | No se encontró un comprobante público que reúna alta argentina, producto, pagador, giro, banco, moneda, costo y cierre cambiario. | [Hipótesis] Es una vía para evaluar. Antes de asumir que liquida en USD, comprobar cuenta elegible, ordenante, banco intermediario y respaldo del ingreso. |
+| Comienzo de los 20 días hábiles | [Hecho-oficial] [BCRA 2.2 y boletos](decisiones/cambios-bcra.md). El contrato, disponibilidad del saldo y carácter de la plataforma aportan evidencia. | Un criterio público que fije la misma fecha para todas las marcas, reservas y mínimos de retiro. | [Hipótesis] Contrastar las fechas plausibles. Si el circuito falla con la primera, resolverlo antes de vender. [Dos fechas y una remesa](decisiones/comex-plataformas.md). |
+| Importe y destinatario de la Factura E | [Hecho-oficial] [Contratos y conciliación](decisiones/facturacion-mor.md) y [análisis de precedentes e IVA de cargos extranjeros](decisiones/precedentes-fiscales-mor.md). | Criterio expreso que resuelva en bloque las tres marcas, versiones, ventas mixtas y naturaleza de cada descuento. | [Hipótesis] Identificar jurídicamente cada pago. Separar reventa de intermediación, contraprestación de gasto y tratamiento fiscal de contabilidad de caja. |
+
+## Cuándo las alternativas ayudan
+
+- **[Hecho-oficial] 14/12/2026.** [Wallbit y Santander](decisiones/billeteras-y-bancos.md) publican un circuito específico para servicios. [Hipótesis] Es una vía para el caso admitido. No prueba que cualquier remesa agregada de un MoR sea válida en ese circuito.
+- **[Hecho-oficial] 14/12/2026.** [Steam](decisiones/mercados-digitales.md) documenta el pago internacional por SWIFT. [Hipótesis] Es pertinente para catálogo aceptado y requiere analizar regalías. No sirve para disfrazar servicios profesionales.
+- **[Hecho-oficial] 14/12/2026.** [Notion y otras tiendas](sintesis/distribucion-en-ingles.md) y [creadores](decisiones/ingresos-de-creadores.md) tienen opciones para distintos países. [Hipótesis] Distinguir moneda de venta, saldo, giro y acreditación local. Preguntar si corresponde certificación del punto 5.8.2 al recibir pesos.
+- **[Hipótesis]** También quedan límites de cobertura. [IIBB](argentina/jurisdicciones.md) desarrolla CABA y provincia de Buenos Aires, más Convenio Multilateral. [Destino](decisiones/impuestos-en-destino.md) cubre cuatro estados de EE. UU. como casos de contraste y otros cinco países. Los grupos cerrados, anuncios sin comprobante y vínculos comerciales se registran como tales. [Comunidades](fuentes/mapa-comunidades.md).
+
+## Qué documento permitiría cerrar cada punto
+
+**[Hipótesis]** Para una operación real, vincular con una clave interna el contrato de ese día, pedido, detalle por entidad, descuentos, disponibilidad, factura, retiro, comprobantes del banco y extracto. Guardar la documentación de clientes fuera del repositorio. La [ficha de comprobación](experimentos/primer-cobro.md) sirve para registrar los resultados, incluidas demoras y rechazos. Confirmalo con un contador y con el banco. [Cuestionario](argentina/impuestos-y-normativa.md).

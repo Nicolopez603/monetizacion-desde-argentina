@@ -1,0 +1,1040 @@
+Monetización desde Argentina | Corte documental del 14/12/2026
+Fuente y atribución: https://github.com/Nicolopez603/monetizacion-desde-argentina
+Texto original bajo CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Las fuentes de terceros conservan sus condiciones. Los enlaces no indican verificación en vivo.
+Los capítulos de decisiones y sus correcciones tienen prioridad sobre testimonios y antecedentes.
+Para normas y tarifas, comprobar fecha, jurisdicción y vigencia en las fuentes primarias.
+Si falta información, identificar la pregunta pendiente. Usar ejemplos sin datos personales.
+
+Tema: Comunidades de la N a la Z
+
+---
+Archivo: pendientes.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/pendientes.md
+
+# Qué se pudo comprobar y qué necesita una operación real
+
+**Corte documental del 14/12/2026.** En esta auditoría no se tramitaron altas, no se enviaron mensajes y no se movió dinero. Una guía pública puede probar requisitos o una modalidad de retiro. Las decisiones de identidad, producto y conciliación de una cuenta son individuales.
+
+## Los cuatro interrogantes principales
+
+| Punto | Certeza alcanzada | Prueba que aún falta | Criterio para decidir |
+|---|---|---|---|
+| Aprobación de IA y contenido | [Hecho-oficial] [Matriz de 18 categorías](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/aprobacion-y-retiros.md), incluyendo criterios de restricción, supervisión y usos excluidos. | Alta y aprobación del producto publicado, con términos, demo y ejemplos que correspondan a la versión real. | [Hipótesis] Si la modalidad está excluida, descartar ese proveedor para esa oferta. Guardar decisión escrita ante ambigüedad. |
+| Paddle a caja de ahorro USD | [Hecho-oficial] [Países, modalidad internacional, cargo y corte](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/proveedores-y-costos.md) y [campos de conciliación y rastreo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md). | No se encontró un comprobante público que reúna alta argentina, producto, pagador, giro, banco, moneda, costo y cierre cambiario. | [Hipótesis] Es una vía para evaluar. Antes de asumir que liquida en USD, comprobar cuenta elegible, ordenante, banco intermediario y respaldo del ingreso. |
+| Comienzo de los 20 días hábiles | [Hecho-oficial] [BCRA 2.2 y boletos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md). El contrato, disponibilidad del saldo y carácter de la plataforma aportan evidencia. | Un criterio público que fije la misma fecha para todas las marcas, reservas y mínimos de retiro. | [Hipótesis] Contrastar las fechas plausibles. Si el circuito falla con la primera, resolverlo antes de vender. [Dos fechas y una remesa](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md). |
+| Importe y destinatario de la Factura E | [Hecho-oficial] [Contratos y conciliación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/facturacion-mor.md) y [análisis de precedentes e IVA de cargos extranjeros](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/precedentes-fiscales-mor.md). | Criterio expreso que resuelva en bloque las tres marcas, versiones, ventas mixtas y naturaleza de cada descuento. | [Hipótesis] Identificar jurídicamente cada pago. Separar reventa de intermediación, contraprestación de gasto y tratamiento fiscal de contabilidad de caja. |
+
+## Cuándo las alternativas ayudan
+
+- **[Hecho-oficial] 14/12/2026.** [Wallbit y Santander](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/billeteras-y-bancos.md) publican un circuito específico para servicios. [Hipótesis] Es una vía para el caso admitido. No prueba que cualquier remesa agregada de un MoR sea válida en ese circuito.
+- **[Hecho-oficial] 14/12/2026.** [Steam](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/mercados-digitales.md) documenta el pago internacional por SWIFT. [Hipótesis] Es pertinente para catálogo aceptado y requiere analizar regalías. No sirve para disfrazar servicios profesionales.
+- **[Hecho-oficial] 14/12/2026.** [Notion y otras tiendas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/distribucion-en-ingles.md) y [creadores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md) tienen opciones para distintos países. [Hipótesis] Distinguir moneda de venta, saldo, giro y acreditación local. Preguntar si corresponde certificación del punto 5.8.2 al recibir pesos.
+- **[Hipótesis]** También quedan límites de cobertura. [IIBB](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/jurisdicciones.md) desarrolla CABA y provincia de Buenos Aires, más Convenio Multilateral. [Destino](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/impuestos-en-destino.md) cubre cuatro estados de EE. UU. como casos de contraste y otros cinco países. Los grupos cerrados, anuncios sin comprobante y vínculos comerciales se registran como tales. [Comunidades](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/mapa-comunidades.md).
+
+## Qué documento permitiría cerrar cada punto
+
+**[Hipótesis]** Para una operación real, vincular con una clave interna el contrato de ese día, pedido, detalle por entidad, descuentos, disponibilidad, factura, retiro, comprobantes del banco y extracto. Guardar la documentación de clientes fuera del repositorio. La [ficha de comprobación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md) sirve para registrar los resultados, incluidas demoras y rechazos. Confirmalo con un contador y con el banco. [Cuestionario](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md).
+
+---
+Archivo: foros/no-accedidos.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/no-accedidos.md
+
+# Fuentes con acceso parcial · actualización 14/12/2026
+
+**Alcance al 14/12/2026.** [Nuevas conversaciones públicas y limitaciones de acceso](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/mapa-comunidades.md). El contenido privado no se considera evidencia revisada.
+
+[Hipótesis] 14/12/2026. Ver [detalle de acceso de ronda 3](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/comunidades.md). Las limitaciones de las rondas previas se conservan como antecedentes.
+
+## Taringa y su [estado actual](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/taringa.md)
+- La home de taringa.net responde 200 pero muestra "Aquí yace un grande de la historia del internet — RIP 2004–2024". [Hecho-oficial del sitio] https://www.taringa.net/ (14/12/2026). El buscador no devuelve hilos. No aporta.
+
+## DigitalPoint · acceso parcial recuperado
+
+**[Autorreportado] 14/12/2026.** Hubo errores al intentar leer la portada. Se pudo consultar el [hilo de noviembre sobre mínimos y espera](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/warriorforum-digitalpoint.md). Es publicidad de una red, sin prueba de retiro.
+
+## Comentarios de YouTube de creadores AR — PARCIAL
+- [Autorreportado] 14/12/2026. Se leyeron [comentarios y respuestas de tres canales](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/youtube-comentarios.md). Las transcripciones de la ronda anterior se conservan como antecedente.
+- Sí leí transcripciones:
+  - **Anto Pittau, "COBRÉ CON YOUTUBE EN ARGENTINA con Adsense"** (07/06/2024, posiblemente desactualizado) https://www.youtube.com/watch?v=XvMLtBtQOYM : cobró por **cheque** enviado por OCA/Ocasa; problemas de dirección, rastreo por número CPI, cheque devuelto y reemisión tras ~60 días; opciones: cobrarlo con intermediarios de un grupo de WhatsApp que cobran comisión, o endosarlo y depositarlo en una cuenta de EE.UU. vía un amigo; cobró USD 113. Western Union ya no está disponible. AdSense queda atado al país donde se creó. [Autorreportado]
+  - **Hot Toys y algo más, "YOUTUBE ADSENSE COBRAR POR PAYPAL" (05/11/2025)** https://www.youtube.com/watch?v=wPrzYCvbF_g : recibió mail de AdSense anunciando un nuevo método "wallet" para pasar ganancias a PayPal; dice que cobraba por cheque y le sacaban ~20% de comisión en Argentina. [Autorreportado] — coincide con la tabla oficial de AdSense: Argentina = cheque sí, EFT no, wire sí, **Hyperwallet sí** (ver _notas/hallazgos-1.md).
+- Guía secundaria: aprendidelavida.com "Cobrar YouTube en Argentina" (~10/2026, "hace 2 meses") https://aprendidelavida.com/cobrar-youtube-argentina/ : wire a cuenta USD de banco argentino; cheque cambiado en casa de cambio pierde 15–20%; intermediario ~13%; PIN por carta con plazo de 120 días; desde 09/2025 los bancos no cobran comisión por cobros del exterior por servicios. [Hecho-secundario] — los conceptos S23/S24 que menciona no los verifiqué.
+
+## Telegram y Discord
+- TGStat (buscador) carga pero no devuelve resultados sin interacción. telegramchannels.me responde pero la búsqueda es por JavaScript y no lista canales en el HTML.
+- Disboard: 403. discord.com/invite/indiehackers: "Invite invalid".
+- [Autorreportado] 14/12/2026. Ya se revisaron [mensajes públicos de Telegram](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/telegram.md) e [hilos públicos de Discord](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/discord.md). No se accedió a chats privados.
+- Los mensajes privados quedan fuera de la muestra. Un directorio solo confirma la existencia anunciada de una comunidad.
+
+## Reddit · revisión de los tres pendientes de la primera ronda
+
+**[Autorreportado] 14/12/2026.** Se leyeron los relatos de [r/Entrepreneur](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-entrepreneur.md) y [r/juststart](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-juststart.md) y la consulta de [r/llc](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-stripe-tax-llc.md). Se separó la experiencia del autor de las reglas del foro o del IRS. No hay comprobantes de acreditación en Argentina en estos tres casos.
+
+---
+Archivo: foros/product-hunt.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/product-hunt.md
+
+# Product Hunt (discusiones) — señal: MEDIA-BAJA
+- Hilo "Early traction, but blocked by payments and funding" (~12/2025): fundador de Azerbaiyán sin Stripe/PayPal; respuestas: **Paddle** como MoR (paga más fee pero abre mercados), chequear lista de países soportados. https://www.producthunt.com/p/general/early-traction-but-blocked-by-payments-and-funding-what-would-you-do
+- Reseñas/alternativas de Paddle y Polar existen pero no aportan datos de Argentina.
+
+---
+Archivo: foros/programa-con-nosotros.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/programa-con-nosotros.md
+
+# Programa con Nosotros · elegir pasarela según el comprador
+
+**Corte 14/12/2026.** [Secundario] El [archivo público de conversaciones](https://programaconnosotros.com/conversaciones?c=0005af0) presenta resúmenes del grupo, no los comprobantes ni las conversaciones completas. La URL puede abrir el listado general. Buscar el mes y el título indicados. La evidencia útil es qué alternativas se propusieron y qué se puede descartar al revisar las políticas.
+
+| Fecha y título para ubicar el resumen | Recomendación del grupo | Verificación |
+|---|---|---|
+| [14/10/2025 · Procesadores de pago en Argentina](https://programaconnosotros.com/conversaciones?c=0005af0) | [Secundario] Ante el problema de Stripe, un participante mencionó que le había funcionado dLocal Go. Otro recomendó Polar desde Venezuela. | [Hecho-oficial] [dLocal Go, 08/09/2026](https://helpcenter.dlocalgo.com/es/articles/7229161-puedo-recibir-pagos-de-estados-unidos-y-europa) excluye cobros desde EE. UU. y Europa. La [lista de mercados del 02/10/2026](https://helpcenter.dlocalgo.com/es/articles/7229140-en-que-paises-puedo-vender-con-dlocal-go) distingue jurisdicción de la empresa y países de venta. [Polar](https://polar.sh/docs/features/finance/accounts) exige cuenta bancaria y moneda locales para el perfil. |
+| [20/08/2026 · Plataformas para cobrar con cripto, Mercado Pago y tarjetas desde una app](https://programaconnosotros.com/conversaciones?c=0005af0) | [Secundario] Se sugirió Lemon Squeezy para el exterior. También se discutieron marketplaces con comisiones. | [Hecho-oficial] [Lemon Squeezy, 16/11/2026](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy) cerró altas de nuevas tiendas y anunció fin del procesamiento el 31/03/2027. La sugerencia quedó desactualizada en menos de tres meses. |
+| [16/10/2026 · Cobrar trabajos freelance del exterior y pasarelas de pago locales](https://programaconnosotros.com/conversaciones?c=0005af0) | [Secundario] Se sugirieron Deel, Meru y pagos de clientes a una billetera. Se discutieron aparte las comisiones de Mercado Pago. | [Hipótesis] 14/12/2026. La conversación no documenta comprador estadounidense de software, comisión efectiva, cuenta de destino ni boleto de cambio. No se sostiene un ranking de costos. [Comparativa por operación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/proveedores-y-costos.md). |
+
+## Filtro reutilizable
+
+**[Hipótesis] 14/12/2026.** Para una venta desde Argentina a EE. UU., hacer cuatro comprobaciones independientes antes de escribir la integración.
+
+1. ¿Se admite al vendedor argentino bajo su figura real, persona humana o sociedad?
+2. ¿Se acepta el medio de pago del **comprador de EE. UU.** para ese producto y modalidad de cobro?
+3. ¿Qué entidad contrata, quién emite el documento de venta y quién envía el dinero?
+4. ¿Qué banco, moneda, cargos, plazos y comprobantes tendrá el retiro?
+
+**[Hipótesis] 14/12/2026.** El caso más útil es [dLocal Go](https://helpcenter.dlocalgo.com/es/articles/7229161-puedo-recibir-pagos-de-estados-unidos-y-europa). Que una empresa de EE. UU. pueda vender en otros mercados no significa que una empresa argentina pueda cobrar a residentes de EE. UU. por esa plataforma. Reconsiderar la exclusión ante un cambio documentado de cobertura para el origen del pago. Si la contraparte es un intermediario, confirmar el encuadre con un contador y el banco. [Control del primer cobro](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md) · [preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+---
+Archivo: foros/r-amazon-influencer.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-amazon-influencer.md
+
+# r/Amazon_Influencer · a qué programa se atribuye una venta
+
+- **[Autorreportado] 06–10/09/2026.** En [New observations on YouTube Shopping Affiliate Program](https://www.reddit.com/r/Amazon_Influencer/comments/1w9c5bh/new_observations_on_youtube_shopping_affiliate/), un participante sostiene que combinar etiquetas de Shopping y enlaces de Amazon en la descripción puede perjudicar la atribución. Otro defiende ofrecer ambos. No muestran una comparación controlada, reportes conciliados ni el origen de los compradores. El autor también describe simulaciones de geolocalización. No acreditan elegibilidad ni ventas reales en esos países.
+- **[Hecho-oficial] 14/12/2026.** Las [políticas de Amazon.com](https://affiliate-program.amazon.com/help/operating/policies) delimitan la sesión ante otro enlace especial. [YouTube](https://support.google.com/youtube/answer/13376398?hl=en) especifica que el vendedor establece el plazo de atribución por producto. No encontré en esos documentos una regla conjunta que permita asignar por adelantado la comisión a uno de los dos programas.
+- **[Hipótesis] 14/12/2026.** En piezas comparables alternar un único mecanismo de compra por pieza, registrar país, clics y ventas confirmadas luego de devoluciones. Si una campaña usa ambos, no sumar pedidos como únicos sin poder conciliarlos. El contraste es orientativo porque cambian contenido, espectadores y fechas. [Enlaces externos, atribución y cobros](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md).
+
+---
+Archivo: foros/r-argaming.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-argaming.md
+
+# r/Argaming · Steam desde Argentina
+
+**[Autorreportado] 22/02/2026.** [PoroSalgado, publicación y respuestas](https://www.reddit.com/r/Argaming/comments/1rboov6/te_cuento_c%C3%B3mo_se_cobra_la_plata_de_un_juego/). El desarrollador describe la entrevista fiscal y el cobro por transferencia. En el comentario de las 16:38 UTC dice que tenía 4.500 incorporaciones a listas de deseos y que no gastó en promoción, excluyendo su tiempo. Menciona demos y festivales. En otro comentario sugiere una cuenta argentina en USD para un primer juego. El post no aporta extracto, boleto cambiario ni liquidación de esa cuenta. Las cifras de listas de deseos no acreditan ventas.
+
+## Por qué conviene leer los comentarios y el contrato juntos
+
+| Afirmación del hilo | Contraste al 14/12/2026 |
+|---|---|
+| Siempre hay giro mensual | [Hecho-oficial] [Valve, informes y pagos](https://partner.steamgames.com/doc/finance/payments_salesreporting/faq) prevé girar hasta el 30 del mes siguiente, puede acumular hasta USD 100 y admite configurar un umbral mayor. Para bancos fuera de EE. UU. gira USD por SWIFT directamente a nombre del titular. El acuerdo de distribución firmado es un respaldo que sugiere presentar al banco. |
+| Queda entre el 30 y el 45% en mano | [Hipótesis] Es una estimación del autor. Para reconstruir un pago, separar ventas por país, ajustes e impuestos al comprador, participación contractual, retención, bancos y situación argentina. [Valve, reporte por país](https://partner.steamgames.com/doc/finance/payments_salesreporting/faq) y [tratamiento como regalía y base US Share](https://partner.steamgames.com/doc/finance/taxfaq). |
+| El tope de monotributo se puede expresar en un monto fijo de dólares | [Hecho-oficial] El monto de [ARCA](https://www.arca.gob.ar/monotributo/categorias.asp) está en ARS. Si la actividad encuadra, computar el acumulado y verificar los demás parámetros. Confirmalo con un contador. [Preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar). |
+
+**[Cálculo propio] 14/12/2026.** Con el ejemplo del [hilo](https://www.reddit.com/r/Argaming/comments/1rboov6/te_cuento_c%C3%B3mo_se_cobra_la_plata_de_un_juego/), si el importe ajustado fuera USD 10, la participación del desarrollador 70% y la retención aplicable 30% solo sobre la porción estadounidense, quedarían USD 4,90 si esa porción fuera 100%, USD 5,95 si fuera 50% y USD 7 si fuera 0%. Faltan costos bancarios e impuestos argentinos. Son supuestos, no una confirmación del reparto contractual ni una estimación de ganancia final. Ver [IRS, regalías de fuente estadounidense](https://www.irs.gov/individuals/international-taxpayers/federal-income-tax-withholding-and-reporting-on-other-kinds-of-us-source-income-paid-to-nonresident-aliens) y [tratados de renta](https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z).
+
+**[Hipótesis] Prueba de distribución, 14/12/2026.** Usar enlaces distintos para una demo, cada creador y cada evento. Separar visitas identificables, listas de deseos y compras. [Steam UTM Analytics](https://partner.steamgames.com/doc/marketing/utm_analytics) atribuye acciones de usuarios identificados dentro de 72 horas, excluye determinadas visitas y agrupa datos por privacidad. Una compra meses después del festival puede quedar fuera de esa ventana. Comparar el informe de país con el de campaña antes de atribuir ingresos al mercado de EE. UU. [Más sobre tiendas digitales](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/mercados-digitales.md).
+
+---
+Archivo: foros/r-argentina.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-argentina.md
+
+# r/argentina: cobros y negocios hacia afuera
+
+**Pregunta que responde:** ¿sirve r/argentina para decidir cómo cobrar o vender afuera en 2026?
+
+*Consultado el 14/12/2026 con el buscador de Context.*
+
+## Veredicto: baja señal y desactualizado para esta decisión
+
+La búsqueda "vender software afuera / cobrar del exterior" en r/argentina devolvió casi solo hilos de **2018 a 2023**:
+
+- [Impuesto a la exportación de software (2019)](https://www.reddit.com/r/argentina/comments/bb0pxq/con_el_nuevo_impuesto_a_la_exportaci%C3%B3n_de/)
+- [Por dónde cobrarle a un cliente de afuera (2019)](https://www.reddit.com/r/argentina/comments/dcjr3x/serio_por_d%C3%B3nde_cobrarle_a_un_cliente_de_afuera_y/)
+- [Facturación para exportación de servicios (2024)](https://www.reddit.com/r/argentina/comments/1aby4fp/facturaci%C3%B3n_para_exportaci%C3%B3n_de_servicios_al/)
+
+**Todos son anteriores** a la salida del cepo para personas (Com. A 8226, abril 2025), a la Com. A 8417 (abril 2026) y a la A 8481 (septiembre 2026). Tomalos como posiblemente desactualizados: hablan de derechos de exportación, dólar blend y topes que ya cambiaron.
+
+## Dónde está hoy la conversación
+
+- **r/devsarg, r/devsfinanzas y r/merval** para cobros ([r-devsarg.md](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-devsarg.md)).
+- **X en español** (contadores y founders) para novedades normativas ([x-operadores.md](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/x-operadores.md)).
+
+## Qué aplicar
+
+No volver a invertir tiempo en r/argentina para esta decisión salvo búsquedas puntuales con fecha 2026.
+
+---
+Archivo: foros/r-devsarg.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-devsarg.md
+
+# r/devsarg, r/devsfinanzas y r/merval: cobros y estructura desde Argentina
+
+**Pregunta que responde:** ¿qué hacen en la práctica los devs argentinos para cobrar del exterior y vender software afuera, y qué errores repiten?
+
+*Consultado el 14/12/2026 con el conector Context (scraping de old.reddit.com). Hilos de 2026 salvo aclaración. Todo lo de esta página es **evidencia de campo autorreportada** salvo que diga [Hecho-oficial]. *
+
+## Señal vs. ruido
+
+- **Señal alta** para el circuito de cobro de servicios (factura E, SWIFT, bancos). Es donde está la conversación argentina actual; r/argentina quedó viejo para esto (ver [r-argentina.md](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-argentina.md)).
+- **Mucho comentario comercial.** En los hilos aparecen cuentas que venden el servicio que recomiendan: u/AskDeel, u/IncorpifyUs, u/ContadorCarbone, y comentarios que empujan Wallbit, ARQ o lannis.app. **No los cuentes como corroboración independiente.**
+- La frase "preguntan lo mismo 2 veces por semana" (u/LeaTex_ok, mayo 2026) resume el estado: no hay una guía consolidada, por eso existe esta base.
+
+## Hilos leídos
+
+| Hilo | Fecha | Qué aporta | Límites |
+|---|---|---|---|
+| [Cobrar SaaS en Argentina](https://www.reddit.com/r/devsarg/comments/1ttz355/cobrar_saas_en_argentina/) | 01/06/2026 | SaaS chico (~US$100/mes) a un cliente chileno. Respuestas: con ese monto, MoR (ej. Paddle) o ni darse de alta. | 6 comentarios. El consejo de "no darte de alta" es una opinión, no una regla. |
+| [GUÍA DEFINITIVA: cobrar USD por SWIFT (monotributo, factura E)](https://www.reddit.com/r/devsarg/comments/1t3o2rx/gu%C3%ADa_definitiva_cobrar_usd_por_swift_en_argentina/) | 04/05/2026 | Guía comunitaria de factura E. Un comentario dice que el contador "anda en 45-50K" por todo el circuito. | Es anterior a la Com. A 8481 (sept. 2026). El honorario es autorreportado y de mayo. |
+| [Cómo cobrar un SaaS en Argentina](https://www.reddit.com/r/devsarg/comments/1sfck3z/como_cobrar_un_saas_en_argentina/) | 07/04/2026 | SaaS para clínicas. "Stripe es inviable sin sociedad en USA". "Manejalo a manopla hasta que sea un problema" (el comentario con más votos, 8). | El SaaS es local. Hay un comentario de una cuenta comercial (IncorpifyUs). |
+| [Estoy por lanzar un SaaS internacional, quiero Stripe](https://www.reddit.com/r/devsarg/comments/1tbxkr3/estoy_por_lanzar_un_saas_con_clientes/) | 13/05/2026 | Opciones citadas: Polar, Lemon Squeezy, Rebill, PayPal, Stripe Atlas. **Alertas:** uno dice usar "Stripe Brazil con CPF" y otro probó una VPN y lo detectaron. | Las rutas de CPF y VPN implican declarar una residencia que no es la tuya. Ver alertas. |
+| [Duda: girar desde LLC hacia Argentina](https://www.reddit.com/r/devsfinanzas/comments/1w03wad/duda_girar_desde_llc_hacia_argentina/) | 27/08/2026 | Monotributista categoría H con factura E quiere una LLC para Stripe. Las respuestas dicen que la LLC no factura E y que los fondos salen como distribución de utilidades. | La respuesta más detallada es de una cuenta comercial (AskDeel). Hay un comentario que sugiere "sacar todo en negro". Validá todo con un contador. |
+| [Tengo una LLC en EEUU y vivo en Argentina… ¿todos pagan 40%?](https://www.reddit.com/r/devsfinanzas/comments/1rn9p3z/tengo_una_llc_en_eeuu_y_vivo_en_argentina/) | 07/03/2026 | 84 comentarios. Consenso: si sos residente fiscal, la LLC se declara. Muchos dicen que "los contadores no saben". | Abundan relatos de evasión. No es evidencia de lo que corresponde. |
+| [Cómo cobrar desde el exterior](https://www.reddit.com/r/merval/comments/1sezzn2/como_cobrar_desde_el_exterior/) | 07/04/2026 | Payoneer contra SWIFT directo al banco. Comisiones dispares. Un usuario afirma que "por decreto el banco te tiene que cobrar $0 para recibir la SWIFT por exportación". | Esa afirmación hoy tiene base en la Com. A 8481 del BCRA (ver abajo). Varios comentarios promocionan Wallbit. |
+| [Cobro por Deel hacia Argentina](https://old.reddit.com/r/merval/comments/1vskab9/cobro_por_deel_hacia_argentina/) | 19/08/2026 | Circuito Deel → Wise → SWIFT al banco (~US$15). BBVA: "comisión mínima ~US$145" según un mail del banco. Otro usuario dice que Santander cobró menos de US$10. La factura E suma a la categoría del monotributo. | Las comisiones son autorreportadas y anteriores a la A 8481. |
+
+## Patrones (autorreportados, se repiten en varios autores)
+
+1. **Stripe directo no está disponible para residentes argentinos.** Las salidas que se mencionan son una LLC en EE. UU., un merchant of record (Polar, Paddle, Lemon Squeezy) o PayPal. Coincide con la [lista oficial de Stripe](https://stripe.com/global), donde Argentina no figura.
+2. **Para servicios, el circuito "limpio" más citado** es factura E + transferencia SWIFT a una cuenta propia en dólares en un banco argentino. Santander aparece como el banco más barato y BBVA como caro, pero son relatos sueltos.
+3. **Primero facturar, después estructurar.** Varios recomiendan no armar una LLC antes de tener ingresos. Lo mismo aparece en [r/digitalnomad](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-digitalnomad.md).
+4. **Confusión LLC vs. monotributo.** La duda de cómo se declara una LLC (Bienes Personales sobre la participación y Ganancias sobre lo que se distribuye) aparece una y otra vez sin una respuesta firme.
+
+## Alertas
+
+- **"Stripe Brazil con CPF" o VPN:** abrir Stripe declarando una residencia o un país de operación que no es el tuyo te expone a que te cierren la cuenta con fondos retenidos y a problemas legales. No está en esta base como opción.
+- **Recomendar operar "en negro" (cueva, P2P sin factura)** aparece seguido. No es una estrategia sostenible si querés escalar o mostrar ingresos. Además, ARCA cruza movimientos ([Estudio Bertora Brown](https://estudiobertorabrown.com.ar/blog/cobrar-del-exterior-monotributista-2026/), fuente secundaria).
+- [Hecho-oficial] 18/09/2025, revisado 14/12/2026. La [A 8330](https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8330.pdf) ya prohibía la comisión de acreditación comprendida. Puede haber cargos externos documentados al costo. [Historia y vigencia](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md).
+
+## Qué aplicar
+
+- Base para [cobros](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/cobros/como-cobrar-desde-argentina.md) y [normativa](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md).
+- [Hipótesis] 14/12/2026. Revisar por separado comisiones del proveedor, corresponsales y acreditación local antes de comparar experiencias. [Casos bancarios](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/youtube-comentarios.md).
+
+---
+Archivo: foros/r-digitalnomad.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-digitalnomad.md
+
+# r/digitalnomad y r/Entrepreneur: LLC en EE. UU. desde afuera
+
+**Pregunta que responde:** ¿qué cuentan los no residentes que abrieron (o evitaron) una LLC en EE. UU.?
+
+*Consultado el 14/12/2026 con Context. Autorreportado. *
+
+## Hilos leídos
+
+| Hilo | Fecha | Dato observado | Límites |
+|---|---|---|---|
+| [Non-US people who want LLC/Stripe/etc](https://www.reddit.com/r/digitalnomad/comments/1yh6whx/nonus_people_who_want_llcstripeetc_what_questions/) | 10/12/2026 | Puntos ciegos mencionados: Form 5472 + 1120 pro forma, EIN sin SSN, banca para no residentes (algunos bancos piden presencia física), dirección física, tasas estatales anuales y que **tu país de residencia puede gravar la ganancia**. | Hay vendedores (AgentaOS). |
+| [Setting up a US LLC as a digital nomad](https://www.reddit.com/r/digitalnomad/comments/1qtg53l/setting_up_a_us_llc_as_a_digital_nomad/) | 02/02/2026 | Alemán viviendo en Sudamérica. Plan: Wyoming + Northwest Registered Agent + Stripe (web) + Google Play. Respuestas: "evitá incorporarte prematuramente, enfocate en el PMF". Un usuario habla de una multa de "20.000 USD" si te olvidás de un plazo. | La multa oficial del 5472 es de **US$25.000** ([IRS](https://www.irs.gov/instructions/i5472)). El comentario la cita mal. |
+| [r/Entrepreneur: dirección virtual y teléfono](https://www.reddit.com/r/Entrepreneur/comments/18m62uw/i_need_guidance_on_a_virtual_address_for_my/) y [operar desde afuera](https://www.reddit.com/r/Entrepreneur/comments/315oam/operating_an_online_business_from_abroad_outside/) | 2015–2023 | Dirección virtual + número virtual para confianza y devoluciones. Un extranjero tuvo que viajar para abrir la cuenta bancaria. | **Viejos (posiblemente desactualizados).** Solo leí los fragmentos que devolvió el buscador. |
+
+## Patrones
+
+1. **"No te incorpores antes de tener tracción"** se repite en autores distintos de r/digitalnomad, r/devsarg y HN.
+2. **El costo de la LLC no es la formación, es el mantenimiento:** declaraciones (5472), agente registrado, tasas estatales y contador.
+
+## Qué aplicar
+
+Ver la sección LLC en [cobros](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/cobros/como-cobrar-desde-argentina.md#3-ruta-llc-en-ee-uu).
+
+---
+Archivo: foros/r-entrepreneur.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-entrepreneur.md
+
+# r/Entrepreneur · qué se cuenta como tiempo hasta el primer pago
+
+**[Autorreportado] 29/08/2025, consultado 14/12/2026.** El autor de [esta experiencia sobre servicios de alojamiento y software](https://old.reddit.com/r/Entrepreneur/comments/1n3ezaq/) estima siete años entre su primer intento de vender algo por Internet y su primer cliente pago. Incluye varios proyectos, períodos de desarrollo sin compradores y un producto con usuarios gratuitos. Publicita de forma indirecta el tipo de servicio que hoy desarrolla. Sin liquidación, ubicación fiscal ni fecha del primer precio publicado.
+
+**[Hipótesis]** El período informa sobre el recorrido de una persona. No permite afirmar que un SaaS haya necesitado siete años para vender. En una entrevista conviene pedir por separado las fechas del primer proyecto, de la primera oferta concreta del proyecto actual y del pago de un tercero. Si sólo hay una de las tres, no estimar las restantes. [Series comparables y límites](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/datos-de-mercado.md).
+
+**[Hecho-oficial] 29/08/2025, alcance histórico de esa comunidad.** El mensaje público de moderación bajo [el mismo post](https://old.reddit.com/r/Entrepreneur/comments/1n3ezaq/) advertía de expulsión por promoción fuera de los espacios autorizados y uso de publicaciones o comentarios generados por IA. La advertencia rige en ese foro y en esa fecha. Antes de publicar, comprobar las [reglas de r/Entrepreneur](https://www.reddit.com/r/Entrepreneur/about/rules/).
+
+**[Hipótesis]** Para investigar demanda sin publicar, buscar preguntas previas a la contratación. Registrar el problema, la solución actual y qué gasto ya hizo el comprador. Evitar interpretar votos o mensajes de apoyo como pedidos. [Lanzamiento y contacto por país](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/lanzamiento/venta-responsable.md).
+
+---
+Archivo: foros/r-juststart.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-juststart.md
+
+# r/juststart · riesgo de depender de una sola página
+
+**[Autorreportado] 12/02/2026, consultado 14/12/2026.** Una persona que publica [comparativas de tarjetas y aplicaciones de presupuesto](https://www.reddit.com/r/juststart/comments/1r31alh/hit_2800_in_january_but_traffic_hasnt_grown_since/) declara USD 2.100 en diciembre y 2.800 en enero, con alrededor de 950 visitas diarias en ambos períodos. Sobre 61 publicaciones, estima que una comparación aporta USD 740 mensuales. Explica que otras cuatro comparaciones no repitieron el posicionamiento de la primera. No acompañó una liquidación en el texto consultado. Tampoco se pudo confirmar país de residencia, método de atribución o margen.
+
+| [Cálculo propio] 14/12/2026 · [datos declarados](https://www.reddit.com/r/juststart/comments/1r31alh/hit_2800_in_january_but_traffic_hasnt_grown_since/) | Resultado | Qué permitiría comprobarlo |
+|---|---|---|
+| Cambio de ingresos entre meses de 31 días | (2.800 − 2.100) / 2.100 = 33,33% | Conversiones aprobadas, fechas de devengamiento y ajustes de cada red. |
+| Peso de la página si los USD 740 corresponden a enero | 740 / 2.800 = 26,43% | Reporte por URL y por transacción con período coincidente. |
+| Si ese ingreso desaparece sin sustitución ni cambios en el resto | 2.800 − 740 = USD 2.060 | Es una prueba de sensibilidad. Se desconoce qué parte migraría a otras páginas. |
+
+**[Hipótesis]** Si hay anuncios y afiliación, separar impresiones, clics de salida, solicitudes, aprobaciones, reversas y efectivo retirado. La mejora de ingresos con visitas casi estables puede provenir del valor por acción, mezcla de tráfico, estacionalidad o una aprobación tardía. Nada en el relato permite elegir entre esas causas. El total combinado dividido por visitas no es RPM publicitario de YouTube. [Reglas de afiliación y patrocinio](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/lanzamiento/venta-responsable.md) · [Ingresos de creadores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md).
+
+**[Hipótesis]** Para comparar socios de afiliación usar el mismo mes de generación del clic y el mismo corte de validación. Si una red tarda más en confirmar, dejar esa cohorte abierta. Calcular ingresos aprobados menos reversas posteriores por cada mil clics de salida válidos. Registrar además cuánto se transfirió efectivamente y cuándo. [Primera conciliación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/primer-cobro.md).
+
+---
+Archivo: foros/r-mercor-ai.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-mercor-ai.md
+
+# r/mercor_ai · cobrar como prestador en Argentina por Stripe Express
+
+**Corte 14/12/2026.** [Hecho-oficial] [Mercor incluye Argentina en su lista de Stripe Connect](https://talent.docs.mercor.com/policies/supported-countries). En [sus instrucciones para prestadores](https://talent.docs.mercor.com/how-to/payments), los contratos están denominados en USD y el proveedor convierte al pagar en moneda local fuera de EE. UU. La plataforma inicia la apertura de la cuenta Express. Exige cuenta bancaria propia, local y en moneda local. Rechaza cuentas conjuntas, de familiares o empresas y excluye billeteras digitales.
+
+## Cómo contrastar los relatos
+
+| Fecha y enlace | Evidencia | Interpretación |
+|---|---|---|
+| [23/01/2026 · primer pago desde Argentina](https://www.reddit.com/r/mercor_ai/comments/1qkqdoj/) | [Autorreportado] Una persona argentina que había terminado su primera tarea vio opciones limitadas a cuenta local y dudó entre CBU en ARS y USD. Algunos comentarios sugirieron billeteras extranjeras. | El relato termina en la selección de la cuenta. La [política de Mercor](https://talent.docs.mercor.com/how-to/payments) no respalda esas sugerencias. |
+| [17/10/2026 UTC · retención](https://www.reddit.com/r/mercor_ai/comments/1x7wfey/) | [Autorreportado] Un contratista afirmó cobrar en ARS por Stripe Express desde agosto y tener un pago frenado en septiembre. Le pidieron justificar ese importe con capturas de transacciones y contrato. Indicó que luego se bloquearon otros y al mes se repitió el pedido. | Sin constancia de liberación ni datos suficientes para atribuir el problema a Argentina. El único comentario visible era automático. |
+| [06 y 07/11/2026 UTC · retiro](https://www.reddit.com/r/mercor_ai/comments/1xp9uc2/) | [Autorreportado] El autor aguardaba su primer pago. El comentarista LongExpensive3061 declaró acreditación en **pesos en Brubank**. Otros hablaron de cotización oficial o de una pérdida aproximada de 4% entre costos y cambio. | Sin importe, liquidación, fecha bancaria ni fuente común de cambio. El porcentaje no es tarifa. Se descartó una respuesta sobre Perú al comparar el caso argentino. |
+
+## Qué permite comprobar en la práctica
+
+- **[Hecho-oficial] 14/12/2026.** [Mercor, pagos por Stripe](https://talent.docs.mercor.com/how-to/payments). Hay retención inicial de siete días. La opción estándar sin cargo de envío se estima en hasta siete días hábiles desde la liberación. El pago instantáneo cuesta 1% solo si el país y banco lo admiten. No hay confirmación en estos casos de disponibilidad instantánea para Argentina. No confundir cargo de retiro con diferencial de conversión.
+- **[Hecho-oficial] 14/12/2026.** En [Stripe Express a través de Mercor](https://talent.docs.mercor.com/how-to/payments), revisar identificador de rastreo del pago, estado y fecha prevista. Si la cuenta está en revisión, resolver los pedidos dentro del panel y acudir a Stripe si persisten. Si el banco rechazó los datos, el proveedor estima 10–15 días hábiles para devolución y reintento con los datos corregidos.
+- **[Hipótesis] 14/12/2026.** Para medir el costo total, dividir los pesos acreditados por el bruto en USD del mismo pago. Comparar esa cotización efectiva con una referencia identificada del momento de conversión, separando ajuste contractual, retiro y tipo de cambio si se conocen. Guardar además la referencia de transferencia, identidad del pagador y comprobante de la entidad que cursó las divisas. Ver [documentación del ingreso en pesos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md).
+
+**[Hipótesis] 14/12/2026.** La combinación de [regla de Mercor](https://talent.docs.mercor.com/how-to/payments) y [relato bancario](https://www.reddit.com/r/mercor_ai/comments/1xp9uc2/) es evidencia útil para el trabajo por encargo en esta plataforma. No acredita disponibilidad de Stripe Payments propio ni retiro en USD de un revendedor. Para comparar con [Polar](https://polar.sh/docs/features/finance/accounts), se necesita su propio comprobante. Confirmalo con un contador y con el banco. [Lista para llevar](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+---
+Archivo: foros/r-newsletters.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-newsletters.md
+
+# r/Newsletters · cómo conseguir y renovar patrocinios
+
+**Lectura del 14/12/2026.** Dos publicaciones de autores distintos, con audiencias y mercados diferentes. La comunidad es pública. No hay verificación de bancos, países fiscales ni moneda del símbolo $.
+
+| Publicación | Evidencia | Qué limita la comparación |
+|---|---|---|
+| [Fundadores en Hong Kong, 01/02/2026](https://www.reddit.com/r/Newsletters/comments/1qsjxfc/tips_to_find_sponsorship/) | [Autorreportado] La publicación de tres años tenía 1.105 suscriptores y un grupo de WhatsApp de 320 miembros. El editor afirma que dos empresas lo contactaron y pagaron entre $300 y $500 cada una. Entregaba sección, banner y menciones en la comunidad. Había probado espacios gratis al llegar a 800 lectores. | Paquete combinado, comunidad local y encuentros presenciales. No especifica si eran HKD o USD. Las pruebas sin cargo deben identificarse como tales en el historial comercial. |
+| [Boletín urbano, 07/12/2026](https://www.reddit.com/r/Newsletters/comments/1yes65d/anyone_successfully_monetizing_a_local_newsletter/) | [Autorreportado] Unas 3.000 suscripciones, entre 40% y 45% de aperturas y casi 10.000 seguidores en Instagram. Casi todas las ventas de patrocinios fueron únicas. Algunas campañas tuvieron menos de diez clics. | No hay conteo auditado ni ventas atribuidas por la marca. Un comentarista del 08/12 propone una oferta por edición, un enlace medible y un informe al cierre. Es una propuesta del comentarista, sin resultado observado. |
+
+**[Hipótesis] 14/12/2026.** Al cotizar, distinguir menciones en el boletín, derechos de uso y difusión en otros canales. Acordar qué acción atribuir y pedirle al anunciante el resultado. Medir renovaciones sobre campañas que ya llegaron al momento de renovar. El [segundo caso](https://www.reddit.com/r/Newsletters/comments/1yes65d/anyone_successfully_monetizing_a_local_newsletter/) muestra el costo de interpretar aperturas como ventas. [Decisión sobre patrocinios y alternativas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md).
+
+---
+Archivo: foros/r-newtubers.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-newtubers.md
+
+# r/NewTubers: arrancar un canal (voz IA, idioma, alcance)
+
+**Pregunta que responde:** ¿se puede arrancar un canal en inglés desde un país no angloparlante, y qué pasa con la voz IA?
+
+*Consultado el 14/12/2026 con Context. Autorreportado. *
+
+## Hilos leídos
+
+| Hilo | Fecha | Dato observado | Límites |
+|---|---|---|---|
+| [Making content in English from a non-English country — does it reach the audience?](https://www.reddit.com/r/NewTubers/comments/1tswx3n/making_content_in_english_from_a_nonenglish/) | 31/05/2026 | Consenso: el algoritmo responde a quién mira y al idioma, no a dónde vivís. Un creador brasileño cuenta que YouTube manejó bien los idiomas pero TikTok promovía por región. | 9 comentarios, sin datos. |
+| [Is it possible that with an AI voice I might not get monetized?](https://www.reddit.com/r/NewTubers/comments/1sy49bx/is_it_possible_that_if_i_make_videos_with_an_ai/) | 28/04/2026 | Respuestas divididas: "sí, sin más contexto", "muchos canales con voz IA están monetizados" y el caso de un creador con problema del habla que fue desmonetizado por usar voz IA. | 46 comentarios. Anecdótico. |
+
+## Patrones
+
+1. **Vivir en Argentina no es la barrera.** La barrera es que el contenido conecte con la audiencia angloparlante: idioma, referencias, títulos y miniaturas.
+2. **La voz IA es una apuesta de riesgo** para monetizar en YPP. No está prohibida, pero en 2026 suma señales de "inauthentic" si el resto del canal es de plantilla.
+
+## Qué aplicar
+
+Ver [youtube/canal-angloparlante.md](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/youtube/canal-angloparlante.md).
+
+## Tiempo hasta la primera venta o el primer ingreso
+
+- [Autorreportado] [r/NewTubers, 29/03/2026](https://www.reddit.com/r/NewTubers/comments/1s76aa4/a_slightly_unconventional_monetisation_journey/). Canal iniciado en 2021, pausa en 2022, retoma en 2025 y reporta primer pago en marzo de 2026. Pasaron años de calendario con actividad intermitente. No es una medida de horas trabajadas ni del tiempo a devengar USD 1.
+
+Consulta 14/12/2026. [Comparación y límites de la muestra](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/que-modelo-elegir.md).
+
+---
+Archivo: foros/r-partneredyoutube.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-partneredyoutube.md
+
+# r/PartneredYoutube: monetización, "inauthentic content" y sponsors
+
+**Pregunta que responde:** ¿qué está pasando con la monetización de canales (sobre todo faceless y con IA) y cómo consiguen sponsors los canales chicos?
+
+*Consultado el 14/12/2026 con Context (old.reddit). Autorreportado salvo [Hecho-oficial]. *
+
+## Contexto oficial
+
+- El **15/07/2025** YouTube renombró la política "repetitious content" a **"inauthentic content"** y aclaró que incluye contenido "repetitivo o producido en masa". El contenido reutilizado (reused) se rige por otra política, que no cambió ([políticas de monetización](https://support.google.com/youtube/answer/1311392?hl=en)). [Hecho-oficial]
+- La política se aplica **al canal entero**: si una parte relevante del canal incumple, te pueden sacar la monetización de todo. [Oficial, misma página]
+
+## Hilos leídos
+
+| Hilo | Fecha | Dato observado | Límites |
+|---|---|---|---|
+| [Inauthentic content? What you need to know](https://www.reddit.com/r/PartneredYoutube/comments/1si1xbi/inauthentic_content_what_you_need_to_know/) | 10/04/2026 | El autor revisó canales sancionados. Cita un canal de fitness con buen long-form que **cayó por shorts de IA virales**. Animaciones con IP de videojuegos no cuentan como "animación propia". Dice que las apelaciones casi no prosperan. | Es una sola persona. 127 comentarios con discusión. |
+| [The Inauthentic Content purge is getting ridiculous](https://www.reddit.com/r/PartneredYoutube/comments/1sn0ihk/the_inauthentic_content_purge_is_getting/) | 16/04/2026 | Creadores dicen que hubo falsos positivos (edición manual, animación). Otros responden que en su nicho las sanciones "están bien apuntadas" contra canales que roban contenido. | Sin ejemplos verificables. |
+| [Guidelines for inauthentic content](https://www.reddit.com/r/PartneredYoutube/comments/1qe9v71/guidelines_for_inauthentic_content/) | 16/01/2026 | Un usuario observa que el mismo formato de slideshow con voz propia que antes se aceptaba, **con voz e imágenes IA hoy se marca como inauthentic**. Otros remiten a la política oficial. | Opiniones. Un canal de 300k suscriptores dice que nunca vio una apelación ganada. |
+| [Research on YouTube CPM 2026](https://www.reddit.com/r/PartneredYoutube/comments/1wpsckk/research_on_youtube_cpm_2026/) | 25/09/2026 | Recomienda finanzas, tech y salud como nichos. | **Descartado como fuente:** la comunidad lo trató de "AI slop" genérico. No tiene datos verificables. |
+| [Landed my first real paid sponsorship](https://www.reddit.com/r/PartneredYoutube/comments/1vlvhso/landed_my_first_real_paid_sponsorship/) | 11/08/2026 | Canal **faceless sin IA** (video-ensayos de cine y literatura), 13,7k suscriptores. Armó un media kit y escribió en frío a marcas afines. Consiguió un spot de 60 s y su primer mes de más de US$1k de AdSense, con videos atípicos. | No dice cuánto le pagaron. |
+| [Sponsorship rates – would this be appropriate?](https://www.reddit.com/r/PartneredYoutube/comments/1vch8bv/sponsorship_rates_would_this_be_appropriate/) | 01/08/2026 | 80k suscriptores, nicho educativo. Pedía un CPM de US$55. Respuestas: tech/maker ronda **~US$25 CPM** de sponsor, US$20 "es bueno" y US$40 "extra alto". Consejo: tarifa fija pagada por adelantado según las vistas promedio. | Rangos de 2 o 3 comentaristas. |
+| [Non-native English creators: how did you train?](https://www.reddit.com/r/PartneredYoutube/comments/1pw8pb9/nonnative_english_video_creators_how_did_you_to/) | 26/12/2025 | Guion completo, muchas tomas, hablar más lento y deliberado, leer en voz alta. "El acento se entiende si leés de un guion". | Consejos, no métricas. |
+
+## Patrones
+
+1. **El riesgo de monetización está en el formato, no en la herramienta.** La política no prohíbe la IA, pero los canales de alto volumen con plantilla (voz IA, imágenes IA, guiones genéricos) son los que caen. Lo cuentan varios autores y coincide con la política oficial.
+2. **Las apelaciones casi no funcionan** según varios relatos. Construí el canal para no necesitar apelar.
+3. **El sponsor directo lo consigue quien sale a buscarlo** (media kit + cold email), y puede pasar desde ~10k suscriptores si la audiencia es nicho.
+
+## Alertas
+
+- Ola de desmonetizaciones de canales faceless o con IA en **noviembre de 2026** (resumen de X, ver [x-operadores.md](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/x-operadores.md)). La aplicación de la política sigue cambiando.
+- Los hilos de "CPM por nicho" suelen ser contenido generado sin datos. Usá tus propios datos de YouTube Analytics.
+
+## Tiempo hasta la primera venta o el primer ingreso
+
+- [Autorreportado] [r/PartneredYoutube, 17/07/2025](https://www.reddit.com/r/PartneredYoutube/comments/1m1ygvi/). USD 2,13 el primer día completo ya monetizado con 1.100 vistas y un 27% de audiencia en EE. UU. Desconocemos el tiempo desde apertura hasta admisión. Ese porcentaje de vistas no determina el porcentaje de ingresos.
+
+Consulta 14/12/2026. [Comparación y límites de la muestra](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/que-modelo-elegir.md).
+
+## Patrocinios y comisiones por venta desde otro país
+
+**Lectura del 14/12/2026.** Muestra deliberada con resultados mixtos y sin extractos bancarios. No son comprobantes de retiro en Argentina.
+
+- **[Autorreportado] 11/06/2026.** En [Tagging items in video for YouTube shopping](https://www.reddit.com/r/PartneredYoutube/comments/1u336nm/tagging_items_in_video_for_youtube_shopping/), el autor relata etiquetas retiradas y restablecidas semanas después. Otro usuario dice que al probar etiquetas en Shorts vendió un artículo en la primera semana y después ninguno. No publica importe ni fecha del pago.
+- **[Autorreportado] 11–12/08/2026.** [Primer patrocinio acordado](https://www.reddit.com/r/PartneredYoutube/comments/1vlvhso/landed_my_first_real_paid_sponsorship/). Canal de cine y literatura con 13.700 suscriptores. Tras enviar una presentación a algunas marcas acordó una mención de 60 segundos. El monto superior a $1.000 correspondía a AdSense en julio, con videos atípicos. No revela el precio del acuerdo. El ejemplo de mensaje que compartió se dirigía a otra marca.
+- **[Autorreportado] 26/08 y 16/10/2026.** [Un canal asiático en inglés](https://www.reddit.com/r/PartneredYoutube/comments/1vyog11/is_there_a_way_to_change_youtube_shopping/) y [otro con audiencia declarada de 90% en EE. UU., Canadá, Reino Unido y Australia](https://www.reddit.com/r/PartneredYoutube/comments/1x7axne/product_tagging_only_shows_my_local_countrys/) dicen ver tiendas de su país en el selector. El segundo declara no haber generado ingresos con esas etiquetas. No se conoce qué oferta se mostró a cada espectador.
+- **[Hecho-oficial] 14/12/2026.** La [localización de etiquetas de YouTube](https://support.google.com/youtube/answer/10191533) puede sustituir la oferta para el espectador internacional. Revisar las condiciones del producto y la excepción por patrocinio. [Comparación de rutas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md).
+
+---
+Archivo: foros/r-patreon.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-patreon.md
+
+# r/Patreon · un retiro iniciado puede volver al saldo
+
+- **[Autorreportado] 17/11–05/12/2026.** En [First Patreon withdraw not coming](https://www.reddit.com/r/patreon/comments/1xyvyvt/first_patreon_withdraw_not_coming/), un creador reporta 18 días sin cobrar el primer retiro. El día siguiente escribe que el pago falló y volvió al saldo. En diciembre estima que recuperar el saldo le llevó dos a tres semanas. Atribuye el inconveniente a Payoneer. El comentario carece de peritaje, identificación suficiente de país, banco y causa. No prueba una demora típica argentina.
+- **[Hecho-oficial] 14/12/2026.** [Patreon](https://support.patreon.com/hc/en-us/articles/208656246-How-payouts-work) indica en general 1 a 5 días luego de iniciarse el pago. Si falla, suele retornar al saldo. La [guía internacional](https://support.patreon.com/hc/en-us/articles/39694936541965-Payouts-guide-for-creators-outside-of-the-US) distingue transferencia bancaria procesada por Payoneer de retiro a la billetera Payoneer.
+- **[Hipótesis] 14/12/2026.** Guardar ID, estado, beneficiario, moneda instruida, comprobante de rechazo, fecha de reversión y comprobante del segundo envío. Una reversión del retiro puede dejar intacta la venta al miembro. Para las consecuencias cambiarias, [consultar al banco](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md). Confirmalo con un contador con [esta lista](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar). [Costos y circuito de Patreon](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md).
+
+---
+Archivo: foros/r-saas.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-saas.md
+
+# r/SaaS (y r/startups): primeros clientes, lanzamientos y pagos sin Stripe
+
+> [Autorreportado] Archivo de antecedentes, con el alcance de cada fuente. Lo anterior a 2025 puede estar desactualizado. Revisión del 14/12/2026 en [nuevas comunidades](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/comunidades.md), [casos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/latam-verificados.md) y [correcciones](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/correcciones.md).
+
+
+**Pregunta que responde:** ¿cómo consiguen sus primeros clientes los founders de SaaS chicos, qué rinde un lanzamiento y cómo cobran los que no tienen Stripe?
+
+*Consultado el 14/12/2026 con Context (old.reddit). Hilos de 2026. Todo es **autorreportado**. *
+
+## Hilos leídos
+
+| Hilo | Fecha | Dato observado | Límites |
+|---|---|---|---|
+| [How long did your first 10 paying customers take?](https://www.reddit.com/r/SaaS/comments/1tn0q4f/how_long_did_your_first_10_paying_customers/) | 25/05/2026 | Plazos muy dispares. B2B mid-market: 2,5 años y US$500k de desarrollo hasta el primer cliente, después 15 clientes y US$50k ARR. Preventa: ~150 usuarios a £100 antes de lanzar. Referidos: "un año para 10 clientes" a US$100/mes. | Muestra autoseleccionada. No hay denominador de cuántos fracasaron. |
+| [How did you get your first 10–100 paying users?](https://www.reddit.com/r/SaaS/comments/1qsvtbc/saas_founder_how_did_you_get_your_first_10100/) | 01/02/2026 | Lo que se repite: ayudar en comunidades de nicho (Reddit, Discord, foros), outbound directo a quien ya tiene el problema y "hacer cosas que no escalan". Un usuario dice que Product Hunt y LinkedIn fueron "tiempo perdido" al principio. | Varias respuestas promocionan su producto. |
+| [Founders who launched on Product Hunt, MicroLaunch, Uneed… worth it?](https://www.reddit.com/r/SaaS/comments/1viwlmo/founders_who_launched_on_product_hunt_microlaunch/) | 08/08/2026 | PH: "mayormente una pérdida de tiempo" y semanas de spam de vendedores de promoción. 110 upvotes en PH contra 0 en Uneed después de pagar US$30. Valor principal: backlinks. | 71 comentarios. Mayoría negativa, sin métricas de ventas. |
+| [Has anyone had a positive experience with Product Hunt?](https://www.reddit.com/r/SaaS/comments/1r5li21/has_anyone_actually_had_a_positive_experience/) | 15/02/2026 | Un caso: ~200 registros y contactos de prensa y partners semanas después ("tratalo como PR"). Consenso: sirve solo si tu cliente es otro builder. | Hay un relato de un VC que "quemó US$10k+" en PH, contado por un tercero. |
+| [PAYMENT PLATFORMS??? WHICH ONE](https://www.reddit.com/r/SaaS/comments/1xx6d79/payment_platforms_which_oneee/) | 15/11/2026 | La decisión real es "MoR o no": Paddle, Polar o Creem se ocupan del impuesto; Stripe da más control, pero el impuesto queda a tu cargo. Quejas de soporte lento (Dodo) y de rechazos de Paddle. | Opiniones. |
+| [MoR for a company outside US/EU? I'm in Brazil](https://www.reddit.com/r/SaaS/comments/1wvuhlx/mor_for_a_company_outside_useu_im_in_brazil/) | 02/10/2026 | Paddle rechazó al autor "sin decir por qué". Polar y Lemon Squeezy no pagan a Brasil. Alternativas citadas: Creem, Whop, Dodo. Un especialista en VAT recuerda el nexo económico de ~US$100k por estado en EE. UU. | Hay vendedores (AgentaOS se identifica como tal). Brasil ≠ Argentina: Polar **sí** lista a Argentina para payouts. |
+| [r/startups: Polar as MoR from outside US/EU](https://www.reddit.com/r/startups/comments/1wmc5bg/using_polarsh_as_merchant_of_record_from_outside/) | 21/09/2026 | Founder de Kazajistán. Consejo: confirmá tu país en la lista de Stripe Connect y hacé un payout chico de prueba porque el tipo de cambio no se ve de antemano. | Una sola respuesta. |
+
+## Patrones
+
+1. **Los primeros clientes salen de conversaciones 1 a 1**, no de lanzamientos. Esto aparece en varios autores distintos.
+2. **Product Hunt rinde poco** salvo que vendas a builders. Muchos lo ven como un ecosistema de founders que se venden entre sí.
+3. **Si estás fuera de los países de Stripe, la decisión práctica es qué MoR te paga a tu país.** Los rechazos sin explicación (Paddle) y la calidad del soporte son riesgos reales.
+
+## Alertas
+
+- Muchos comentarios de r/SaaS son autopromoción, incluido un caso de herramientas de comentarios automáticos. La [política de spam de Reddit](https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam) prohíbe bots que promocionan productos y el contenido repetido fuera de tema. [Hecho-oficial]
+- **Lemon Squeezy cerró las altas de tiendas nuevas el 16/11/2026** y deja de procesar el 31/03/2027 ([blog oficial](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy)). Los hilos que lo recomiendan quedaron viejos. [Hecho-oficial]
+
+## Qué aplicar
+
+- [Lanzamiento](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/lanzamiento/como-lanzar-al-mercado-yanqui.md): priorizá outbound y comunidades sobre PH.
+- [Cobros](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/cobros/como-cobrar-desde-argentina.md): elegí el MoR por el payout a Argentina y probalo con un monto chico.
+
+## Ronda 4 · dos resultados opuestos en la revisión comercial
+
+- **[Autorreportado] 10/02/2025.** [Una empresa de India relata seis semanas hasta la aprobación de Paddle](https://www.reddit.com/r/SaaS/comments/1im5ezn/a_6week_journey_to_getting_approved_by_paddle/). La web mencionaba consultoría ya inactiva, el alta se hacía dentro de otras aplicaciones y usaban dos dominios. Dicen que actualizaron la oferta, explicaron ambos dominios y aportaron video y capturas. No demuestra causalidad ni recepción de USD en Argentina.
+- **[Autorreportado] 25/10/2026.** [Un desarrollador de complementos para crear juegos](https://www.reddit.com/r/SaaS/comments/1xex42z/do_not_use_dodo_payments_for_payments_of_your/) afirma que Dodo le bloqueó la cuenta antes del retiro y menciona una tasa de disputa de cero. Reproduce un mensaje referido al plazo desde la última transacción y sostiene que el saldo no se giró. No hay comprobantes suficientes para determinar la actividad autorizada ni el resultado contable final.
+- **[Hecho-oficial] 14/12/2026.** [Paddle admite evidencia de propiedad y licencias para modificaciones de juegos](https://www.paddle.com/help/start/account-verification/what-is-domain-verification). [Dodo revisa si el producto entregado coincide con lo declarado](https://docs.dodopayments.com/miscellaneous/review-monitoring-policy). Las políticas de uno no determinan las del otro.
+- **[Hipótesis] 14/12/2026.** Documentar dominios, titularidad del código, dependencia de terceros, derechos de distribución y recorrido real de compra. Si la empresa da consultoría y vende software, declarar ambas líneas y acordar por escrito qué puede cobrar por el proveedor. [Matriz y excepciones](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/aprobacion-y-retiros.md).
+
+---
+Archivo: foros/r-substack.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-substack.md
+
+# r/Substack · quién puede activar los cobros
+
+**Consulta del 14/12/2026.** La pregunta por el cobro nativo y la experiencia de otro país tienen distinto valor probatorio.
+
+- **[Autorreportado] 06/03/2026.** En [Monetizar Substack desde Argentina](https://www.reddit.com/r/Substack/comments/1rmds94/monetizar_substack_desde_argentina/) se pregunta cómo habilitar Stripe. No había respuestas visibles en el hilo consultado. Cuenta como búsqueda sin caso verificable.
+- **[Autorreportado] 23–30/10/2026.** En [esta consulta sobre Stripe y acceso al contenido](https://www.reddit.com/r/Substack/comments/1xdq9ui/using_stripe_on_substack_is_giving_me_a_huge/), la persona aclara en un comentario que tiene ciudadanía estadounidense pero reside afuera y que le piden domicilio físico y teléfono estadounidenses. No muestra una aprobación posterior ni acredita residencia argentina.
+- **[Hecho-oficial] 14/12/2026.** [Substack](https://support.substack.com/hc/en-us/articles/360041314672-Are-there-any-countries-or-geographies-where-payments-aren-t-supported-on-Substack) permite publicaciones gratuitas desde cualquier lugar y para suscripciones pagas remite al [listado de Stripe](https://stripe.com/global). En el listado consultado no figura Argentina. El alta como lector que paga está separada de la habilitación para vender.
+- **[Hipótesis] 14/12/2026.** Antes de migrar lectores, comprobar alta, baja y acceso después de un reembolso con la herramienta que gestiona el contenido. Un pago externo por sí solo no demuestra acceso al contenido reservado de Substack. Ver [Ghost](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/ghost.md) y [otras rutas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md).
+
+---
+Archivo: foros/reddit-askargentina.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-askargentina.md
+
+# r/AskArgentina · varios cobros de Google en el mismo hilo
+
+**Consulta del 14/12/2026.** [Hilo del 19/05/2026](https://www.reddit.com/r/AskArgentina/comments/1thwvxk/). El autor y tres comentaristas describen etapas distintas. No se comprobó identidad, residencia fiscal, factura autorizada ni moneda de acreditación cuando no la precisaron.
+
+| Participante y fecha | Evidencia | Qué falta |
+|---|---|---|
+| [Autor del hilo, 19/05/2026](https://www.reddit.com/r/AskArgentina/comments/1thwvxk/) | [Autorreportado] Creador de YouTube. Varios meses sin acreditar ingresos por membresías y anuncios en Banco Macro. Relata que le solicitaron documentación por pago y lo derivaron a Comercio Exterior. | Sin constancia del ingreso de la orden, código de concepto, rechazo bancario ni desenlace. El caso no acredita que Macro bloquee a creadores. |
+| [Powerful_Turnover989, 19/05/2026](https://www.reddit.com/r/AskArgentina/comments/1thwvxk/) | [Autorreportado] Recibió aviso de Santander, completó el formulario digital, cargó factura y accedió a los fondos poco después. | Habla de dólares en el aviso. Sin extracto, no se confirma la moneda final, tipo de factura, comisión o monto. |
+| [EscapeTight8404, respuesta al anterior, 19/05/2026](https://www.reddit.com/r/AskArgentina/comments/1thwvxk/) | [Autorreportado] Desarrollador de un juego afirma seguir ese proceso en Santander con pagos de Google Play. | Es otro contrato y otro producto. No se agrega como segundo cobro de YouTube. |
+| [SempaiSword, 19/05/2026](https://www.reddit.com/r/AskArgentina/comments/1thwvxk/) | [Autorreportado] Adjuntó formulario y capturas de canal y AdSense. Recibió pesos por debajo de su expectativa. | Dice que fue el banco de su provincia. No identificó entidad, importe, fecha ni motivo de la diferencia. No corresponde atribuírselo a Banco Provincia de Buenos Aires. |
+
+## Cómo ubicar una orden que todavía no se acreditó
+
+- **[Hecho-oficial] 14/12/2026.** [Santander, acreditación de fondos](https://ayuda.santander.com.ar/06AK356I2O-1/article/B8BTMXKQ8Q-como-acreditar-fondos-exterior-tu-cuenta/). Una vez emitida la orden, identificada por P y nueve dígitos, ir a Transacciones → Cobros del exterior. Elegir motivo, importe y cuenta, adjuntar la documentación indicada y confirmar. El aviso de la orden y la acreditación son eventos diferentes.
+- **[Hecho-oficial] 14/12/2026.** [Santander, solicitud rechazada](https://ayuda.santander.com.ar/06AK356I2O-1/article/FYFHDHAKKL-que-hago-si-rechazaron-solicitud-liquidacion-orden-pago-exterior/). Consultar el motivo en el menú de la orden. Para un documento faltante usar «Corregir». Si hay que cambiar el código de concepto, abrir otra solicitud desde «Liquidar». El rechazo de la solicitud no determina necesariamente devolución del giro.
+- **[Hecho-oficial] 14/12/2026.** Si la orden no aparece y Google pagó por transferencia bancaria internacional, [la ayuda de AdSense](https://support.google.com/adsense/answer/6025222?hl=en) indica consultar al banco y, pasados 15 días hábiles desde la emisión sin recibir la transferencia, pedir a soporte la copia SWIFT o referencia UTR para rastrearla. No usar este procedimiento para el tramo de [Hyperwallet](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/google-adsense.md).
+- **[Hipótesis] 14/12/2026.** Conservar fecha de emisión, primer saldo disponible, aviso de orden, motivo del rechazo y número de reclamo. El plazo comercial de soporte no suspende por sí mismo los [plazos cambiarios aplicables](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md). Ante demoras, involucrar a Comercio Exterior de inmediato y confirmar el tratamiento con un contador. [Lista para llevar](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+**[Hipótesis] 14/12/2026.** La evidencia más útil es que el circuito digital descrito por dos personas coincide con los pasos publicados por el banco. Permite pedir una prevalidación del caso propio, sin concluir que la misma cuenta recibirá un giro de Paddle o Polar. Haría falta el comprobante del ordenante y la liquidación de ese proveedor.
+
+---
+Archivo: foros/reddit-devsarg.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-devsarg.md
+
+# r/devsarg (Reddit) — señal: ALTA para "cómo cobro", MEDIA para impuestos
+Consultado 14/12/2026 con scraper (old.reddit, trae comentarios).
+
+## Qué se aprendió
+- **Pregunta recurrente (casi semanal)**: "¿Stripe desde Argentina?" Respuesta consensuada: **no se puede abrir directo**; opciones citadas: LLC+Atlas, MoR (Polar, Paddle, Lemon Squeezy), PayPal, Gumroad, Rebill/dLocal (entidad AR), Stripe Brasil con CPF (zona gris). [Autorreportado] https://www.reddit.com/r/devsarg/comments/1tbxkr3/estoy_por_lanzar_un_saas_con_clientes/ (13/05/2026, 29 comentarios); https://www.reddit.com/r/devsarg/comments/1plwfmm/que_est%C3%A1n_usando_hoy_para_cobrar_suscripciones/ (13/12/2025, 37 comentarios).
+- **Polar** es lo más recomendado en 2026: "uso Polar con suscripción y funca bien sin LLC" (14/05/2026); "Lemon Squeezy me rechazó (validación pesada), Polar integración casi inmediata, cobrando suscripciones hace ~2 meses, cero problemas" (12/06/2026). [Autorreportado] https://www.reddit.com/r/devsarg/comments/1rff9b0/alternativa_a_stripe_para_mi_saas_enfocado_para/
+- **Gumroad**: "para cobrar anduvo todo bien, configurado con mi PayPal; desventaja: comisión 10–20%". [Autorreportado] hilo 13/12/2025. Oficial: 10%+50¢ (ver cobrar-desde-argentina.md).
+- **Mercado Pago** para suscripciones: "no lo recomiendan porque la API falla" (OP, 13/12/2025). Calidad de API de dLocal "deja mucho que desear vs Stripe" (26/02/2026).
+- **Google Play**: "Google te paga a una cuenta bancaria a tu nombre; Santander anda muy bien; cualquier cosa menos Banco de Córdoba"; Belo/DolarApp/etc. como cuentas USD; no hace falta monotributo "si querés declarar o no" (el que dice eso no está dando consejo fiscal válido). [Autorreportado] https://www.reddit.com/r/devsarg/comments/1onlg5j/ (03/11/2025), https://www.reddit.com/r/devsarg/comments/1ozltqo/ (17/11/2025).
+- **Payoneer → pesos**: P2P Binance, Bitso, Nexo, Wallbit, Santander/Supervielle con Factura E; costos 2025: Payoneer 2% por retiro + ~USD 15 fee en un pago de USD 316 + Santander ~$1.500. [Autorreportado] https://www.reddit.com/r/devsarg/comments/1mp66cu/ (13/08/2025).
+
+## Tácticas/números
+- (Del hilo r/empleos_AR 12/01/2025) Santander cobraba USD 25+IVA fijo por la operatoria Factura E; en 2026 se reportan otros valores (ver devsfinanzas).
+- DolarApp vs Takenos: 1.308 vs 1.254 (13/08/2025) → spreads de ~4%; cambian a diario. [Autorreportado]
+- "Stripe procesa el pago en el exterior, le cobra al cliente impuestos como en dólares" (13/08/2025).
+
+## Señal y sesgos
+- Hay **autopromoción**: empleado de Lannis (24/11/2025, hilo Google Play), fundador de Commet (09/03/2026), vendedores de LLC con "eligibility check" (13/05/2026), usuario de IncorpifyUs (09/07/2026). Tomarlos como [Hipótesis comercial].
+- Moderación activa contra preguntas repetidas ("¿usaste el buscador?").
+
+## Contradicciones con fuentes oficiales
+- [Hecho-oficial] 14/12/2026. Para cobrar servicios sin liquidar hacen falta plazo, titularidad local en divisas y neutralidad fiscal, según [BCRA 2.2](https://www.bcra.gob.ar/archivos/Pdfs/Texord/t-excbio.pdf#page=8). [Hipótesis] Separá la inscripción fiscal de la modalidad de ingreso. [Régimen](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/normativa-argentina.md).
+- "Stripe Brasil con CPF desbloquea" — no hay doc oficial que lo avale; Stripe exige negocio radicado en el país (ver stripe.com/global).
+
+---
+Archivo: foros/reddit-devsfinanzas.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-devsfinanzas.md
+
+# r/devsfinanzas (Reddit) — señal: ALTA para plata real de devs AR 2026
+Scrapeado 14/12/2026. Hilos principales abajo.
+
+## Qué se aprendió
+- **Costos reales Payoneer vs Wise vs Wallbit/Santander (abril 2026)**: Payoneer 1% recibir + 2% retirar + ~USD 35 intermediario (~USD 140 sobre USD 3.500 con monotributo); alternativa Wise → Wallbit (1% por SWIFT a Santander) → Santander; otro dice Wise → Santander directo ~USD 24 por montos >2.000. [Autorreportado] https://www.reddit.com/r/devsfinanzas/comments/1se2yu7/wise_vs_payoneer_camino_legal/ (06/04/2026).
+- **Procedimiento Wallbit→Santander**: SWIFT desde Wallbit; en homebanking sección "Cobros del exterior" subís Factura E + capturas del ingreso y egreso; todo dentro de 20 días; "Santander no cobra por recibir SWIFT de exportación"; otro contradice: "Galicia me cobra ~USD 40 de SWIFT" → comisión del corresponsal ≠ del banco local. [Autorreportado] https://www.reddit.com/r/devsfinanzas/comments/1snnmh2/freelancers_arg_mejor_forma_de_cobrar_usd_montos/ (17/04/2026).
+- **Mitos de LLC**: pass-through = tus ganancias son tuyas; 5472 multa USD 25.000; CPA US USD 500–1.000/año; multimiembro cuesta 1.500–2.000; Mercury "purgó" cuentas no-residentes. [Autorreportado] https://www.reddit.com/r/devsfinanzas/comments/1sdxsoe/hay_muchos_mitos_con_las_llc_y_costos_ocultos/ (06/04/2026, 42 puntos, 45 comentarios). Otro: LLC cuesta ~USD 700/año y "no suma si tenés 1–2 clientes" (07/03/2026) https://www.reddit.com/r/devsfinanzas/comments/1rn9p3z/
+- **Plataformas** (02/10/2025): Wise (de Wise a Wise sin comisión; piden documentación estricta), Payoneer + Nexo/Binance P2P, Deel → offramp → Binance USDC en Polygon, DolarApp USD 3 por depósito (0 si USDC Polygon). https://www.reddit.com/r/devsfinanzas/comments/1nvq0pt/
+
+## Señal / sesgo
+- Mucho "tip" fiscalmente discutible (facturar a consumidor final para "cazar" depósitos, trucos de topes de factura). Tomar solo lo operativo; lo fiscal → contador.
+- Hay un meme interno: "contadores trolls / pro-LLC trolls" — hay gente defendiendo evasión y gente defendiendo RI; el consenso del hilo "LLC 40%" es: **si sos residente, declarás; la LLC no te lo evita**.
+
+## Contradicciones con lo oficial
+- "El decreto dice que SWIFT cuesta $0" → la regla (A 8330/A 8481) prohíbe comisión del **banco local** por acreditar, no los cargos de bancos del exterior documentados.
+- "Factura C a consumidor final hasta $10M sin identificar" (13/08/2025 en devsarg) → es una práctica para justificar depósitos de pesos, no es exportación; un contador en r/merval (25/02/2025) la califica de comprobante apócrifo si no refleja la operación real.
+
+## Corrección de los costos de LLC · 14/12/2026
+
+Las dos fuentes son comentarios públicos releídos el 14/12/2026. Sin documentación contable, residencia acreditada ni presupuesto a nombre del lector.
+
+| Fecha, intervención y fuente | Hallazgo y alerta |
+|---|---|
+| 07/03/2026 · comentario de u/NaGueR en [Tengo una LLC en EEUU y vivo en Argentina](https://old.reddit.com/r/devsfinanzas/comments/1rn9p3z/tengo_una_llc_en_eeuu_y_vivo_en_argentina/) | [Autorreportado] Estima alrededor de USD 700 anuales y duda de su conveniencia para un solo cliente de servicios. Se trata de una estimación sin desglose. No pude reproducir en este hilo la cifra de USD 300 como costo total de Nuevo México. |
+| 06/04/2026 · comentario de u/Mundane_Custard_6668 en [Hay muchos mitos con las LLC y costos ocultos](https://old.reddit.com/r/devsfinanzas/comments/1sdxsoe/hay_muchos_mitos_con_las_llc_y_costos_ocultos/) | [Autorreportado] Dice llevar tres años con una LLC de un miembro en Nuevo México. Informa USD 125 al renovar el agente y USD 300 por la presentación anual de formularios. Es un comentarista distinto del autor que plantea los mitos. No acredita que ese importe sea tarifa estatal ni que incluya toda la asesoría. |
+| 14/12/2026 · [mismo comentario sobre Nuevo México](https://old.reddit.com/r/devsfinanzas/comments/1sdxsoe/hay_muchos_mitos_con_las_llc_y_costos_ocultos/) | [Cálculo propio] USD 125 + 300 = **USD 425** para esos dos rubros. No sumé los cargos de una cuenta adicional que usó como respaldo. Quedan afuera el asesoramiento argentino y cualquier otra obligación aplicable. |
+
+[Hipótesis] 14/12/2026 · Pedí presupuestos con los mismos rubros y validá el calendario en la [guía de LLC](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/llc-argentina-eeuu.md). El relato de cierres de cuentas no permite estimar una tasa de rechazo. Confirmalo con un contador y llevá [estas preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+## Steam y las respuestas sobre cuentas de cobro
+
+- **[Autorreportado] [28/10/2026](https://www.reddit.com/r/devsfinanzas/comments/1xi001v/).** Un desarrollador argentino indica haber pagado la tarifa y completado la entrevista fiscal. Todavía está eligiendo el banco. En los comentarios aparecen cuentas para recibir por ACH y dudas sobre comisiones. Que una persona haya recibido dinero del exterior por ese medio no prueba que lo haya enviado Valve.
+- **[Hecho-oficial] 14/12/2026.** [Steamworks, preguntas de pagos](https://partner.steamgames.com/doc/finance/payments_salesreporting/faq). Valve paga mediante ACH dentro de EE. UU. y SWIFT en dólares fuera del país. La cuenta debe figurar directamente a nombre del titular. Se excluyen cuentas que requieren instrucciones adicionales para acreditar a un beneficiario final, marcadas FFB o FFC. Valve permite aportar al banco el Steam Distribution Agreement aceptado al registrarse.
+- **[Hipótesis] 14/12/2026.** Verificar el nombre legal del titular, la entidad y la necesidad de instrucciones adicionales antes de asociar una cuenta virtual. Si hay devolución, [Valve](https://partner.steamgames.com/doc/finance/payments_salesreporting/faq) espera al siguiente lote mensual tras la corrección. Tampoco un plazo de tienda resuelve la naturaleza fiscal de la renta. Ver [r/Argaming](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-argaming.md) y confirmar con un contador mediante [estas preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+## Cobros de X en pesos por Stripe
+
+**[Autorreportado] [11 al 17/09/2026 UTC](https://www.reddit.com/r/devsfinanzas/comments/1wdi0pd/).** Frente a la afirmación de que hacía falta una LLC para cobrar cualquier pago de Stripe, arielman87 indicó que Twitter le pagaba por contenido en Brubank en pesos. Estimó 1% de cargo y una cotización cercana al contado con liquidación. Sin fechas de los giros, extracto ni versión del programa. No atribuirle ese costo a las condiciones nuevas de X.
+
+**[Hecho-oficial] 14/12/2026.** [X incluye Argentina y requiere Stripe para pagar a usuarios fuera de EE. UU.](https://help.x.com/en/using-x/original-content-rewards). Este flujo se distingue de abrir una cuenta comercial propia en [Stripe Payments](https://stripe.com/global). Ver [nuevas condiciones de X](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/x-twitter.md) y [caso de pagos a prestadores por Mercor](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-mercor-ai.md).
+
+---
+Archivo: foros/reddit-digitalproductsellers.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-digitalproductsellers.md
+
+# r/DigitalProductSellers
+
+## Tiempo hasta la primera venta o el primer ingreso
+
+- [Autorreportado] [r/DigitalProductSellers, 29/05/2026](https://www.reddit.com/r/DigitalProductSellers/comments/1tr1efk/two_weeks_after_launching_my_first_digital/). A las dos semanas de lanzar seguía sin ventas y con poca interacción. Se desconoce el desenlace. El tiempo a la primera venta es mayor que lo observado hasta el post. Es un contrapeso a los anuncios de éxito y no permite estimar una tasa de fracaso.
+
+Consulta 14/12/2026. [Comparación y límites de la muestra](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/que-modelo-elegir.md).
+
+---
+Archivo: foros/reddit-iosprogramming-androiddev.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-iosprogramming-androiddev.md
+
+# r/iOSProgramming, r/androiddev — señal: MEDIA (devs no-US cobrando stores)
+- **Banco pide comprobante de pagos de App Store** (04/12/2025, Serbia): sugieren Revolut/Wise/Payoneer para recibir; y una **táctica gris**: abrir LLC US → cuenta Mercury mostrando captura de pagos de Apple → mandar el dinero "como servicios". Eso es **riesgo de ToS/impositivo (pago de Apple a persona A, cuenta en B)**; no recomendado. https://www.reddit.com/r/iOSProgramming/comments/1pdxamv/
+- **Fees bancarios** (29/05/2025): bancos de países chicos cobran 2% mín. USD 22; solución: Wise Business (no abre desde AR) o cuenta en EE.UU. https://www.reddit.com/r/iOSProgramming/comments/1kylahe/
+- **Google Play**: hilos 2026 sobre pagos retenidos y verificación de merchant rechazada 15+ veces (https://www.reddit.com/r/androiddev/comments/1wzw4b7/ — no leído) → riesgo de que el payout quede trabado; documentarlo antes de lanzar.
+**Contradicción con oficial**: ninguna directa; Apple/Google confirman transferencia bancaria; Google advierte sobre documentación argentina (Com. A 6037).
+
+## Tiempo hasta la primera venta o el primer ingreso
+
+- [Autorreportado] [Radiogram, r/AppBusiness, 12/08/2026](https://www.reddit.com/r/AppBusiness/comments/1vm29x9/19_days_after_launching_my_first_indie_app_i/). El desarrollador dice 19 días para la primera compra vitalicia de USD 24,99 y USD 18 en el panel. Las fechas 22/07 y «ayer» al 12/08 sugieren unos 20 días. Conservar «unas tres semanas». El panel no prueba el abono bancario ni permite inferir una comisión estándar.
+
+Consulta 14/12/2026. [Comparación y límites de la muestra](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/que-modelo-elegir.md).
+
+---
+Archivo: foros/reddit-merval.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-merval.md
+
+# r/merval (Reddit) — señal: MEDIA-ALTA (finanzas AR; mezcla expertos y ruido)
+## Qué se aprendió
+- **Caso 2024 de costo bancario de exportación** (Banco Provincia): Factura E USD 560,55 → cargo ARS 28.320 (mínimo, ~USD 22) = **3,9%** a MEP 1.280; con montos mayores baja (0,125% o ~USD 30 mínimo). Santander ≥USD 1.000: mínimo USD 80 o 0,25%. [Autorreportado] https://www.reddit.com/r/merval/comments/1ewwztc/ejemplo_de_cobro_de_exportaci%C3%B3n_de_servicios/ (20/08/2024). **Desactualizado**: desde 09/2025 los bancos no pueden cobrar comisión por este circuito (A 8330/A 8481).
+- **AdSense en AR** (19/09/2024): wire a banco local; cheque (10–15 días) y cambiarlo por intermediarios cuesta 7–16%; MCPay vía agencia 7–13%; Facebank para depositar cheque. [Autorreportado] https://www.reddit.com/r/merval/comments/1fkkw4x/cobrar_adsense_en_argentina/ — el tope "USD 24K/año" que menciona ya no existe.
+- **Ingreso legal de USD** (feb-2025 y sep-2025): 20 días hábiles → factura E; P2P = "gris/ilegal"; un contador (ContadorCarbone) explica por qué facturar para justificar P2P es riesgoso; otros recomiendan "hacelo legal, factura E y monotributo (<15% de carga)". [Autorreportado] https://www.reddit.com/r/merval/comments/1ixacto/ (24/02/2025), https://www.reddit.com/r/merval/comments/1nsrlm5/ (28/09/2025).
+- **Restricción 90 días / A 8417-8336 y MEP/CCL** (14/08/2026): usuarios confundidos; Santander bloqueó giro al exterior a alguien que vendió MEP. https://www.reddit.com/r/merval/comments/1vob7r6/
+
+## Señal/sesgo
+- Hay colaboradores contadores con consultoría propia (ContadorCarbone) → sesgo a vender servicio pero con buen contenido normativo.
+- Mucha información de 2024 ya obsoleta tras 2025–2026: **verificar fecha antes de usar**.
+
+## Contradicciones con oficial
+- "Tope USD 24K / 36K" → eliminado. "Cobrar por Payoneer en AdSense" → imposible según tabla de Google (wire/cheque).
+
+**[Hipótesis] 14/12/2026.** La experiencia bancaria del hilo de agosto no demuestra simetría de la restricción. Distinguir cobro A22, compra de divisas y giro saliente. [Puntos y textos oficiales](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md).
+
+## AdSense y el campo de banco intermediario
+
+- **[Autorreportado] [07/07 al 14/11/2025](https://www.reddit.com/r/merval/comments/1ltuw5p/).** Un usuario consultó si debía informar corresponsal para un primer giro de AdSense hacia Santander Argentina. Las respuestas se contradicen. El autor relató una sugerencia del banco, pero no encontré confirmación del pago ni de la tarifa. Otro planteó si debía esperar un microdepósito.
+- **[Hecho-oficial] 14/12/2026.** [Google, preguntas sobre wire](https://support.google.com/adsense/answer/6025222?hl=en). No hay depósito de prueba para este método. El intermediario se carga si lo requiere el banco. Para USD debe estar en EE. UU. Para EUR, en la zona euro. Datos incorrectos pueden demorar el giro hasta tres meses. [Santander Empresas](https://ayuda.santander.com.ar/LHILP0N2W8-2/content/ordenes-pago/) distingue instrucciones con y sin intermediario y reserva las primeras para cuando se solicitan.
+- **[Hipótesis] 14/12/2026.** Antes del primer pago, obtener instrucciones vigentes para persona humana o empresa, moneda y cuenta concretas. Evitar copiar datos de otro cliente o inferir el corresponsal más barato de un giro distinto. Si el pago ya salió, usar el [procedimiento de rastreo y subsanación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-askargentina.md).
+
+---
+Archivo: foros/reddit-notion.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-notion.md
+
+# r/Notion
+
+## Tiempo hasta la primera venta o el primer ingreso
+
+- [Autorreportado] [r/Notion, 04/06/2025](https://www.reddit.com/r/Notion/comments/1l3c9of/). Kit para SaaS con Notion en Gumroad. El autor afirma primera venta en menos de 24 horas y USD 59 en el primer día, tras difundirlo en comunidades. Promociona su método. No conocemos el tiempo de creación, la cantidad de compradores o el neto.
+
+Consulta 14/12/2026. [Comparación y límites de la muestra](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/que-modelo-elegir.md).
+
+---
+Archivo: foros/reddit-otros-argentinos.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-otros-argentinos.md
+
+# Otros subreddits AR: r/AskArgentina, r/empleos_AR, r/startupsArgentina, r/NegociosArgentina, r/ImpuestosArgentina, r/BuenosAires — señal: MEDIA/BAJA salvo hilos con contadores
+- **r/ImpuestosArgentina** 12/11/2026 (contador): "Exportar servicios en regla, cuatro pasos": IVA fuera de objeto; Ganancias fuente argentina; **la factura debe coincidir con lo que pagó el cliente**; cita consulta vinculante SDG TLI 28/2026 (sept 2026) que encuadró marketing/soporte editorial como exportación. [Autorreportado/profesional] https://www.reddit.com/r/ImpuestosArgentina/comments/1xuhhbd/
+- **r/AskArgentina** 24/08/2026: freelancer cobra por OnTop → cripto → Bitso → MP; "me dieron de baja Payoneer por no tener factura"; consejo de otros: monotributo mínimo, "no hacerse el vivo". https://www.reddit.com/r/AskArgentina/comments/1vwnyzw/
+- **r/empleos_AR**: youtuber cobra por Galicia con Factura E (23/10/2025), DolarApp para <USD 3k/mes con costo total 5–7% incl. monotributo (10/01/2025). https://www.reddit.com/r/empleos_AR/comments/1oeem18/ ; https://www.reddit.com/r/empleos_AR/comments/1hyaxwh/
+- **r/startupsArgentina** 30/01/2026: recomendación de contadora US (<USD 700 todo) y una advertencia legal larga sobre LLC sin sustancia (art. 124 Ley 19.550, art. 2 Ley 11.683). https://www.reddit.com/r/startupsArgentina/comments/1qrkdv2/llc/
+- **r/NegociosArgentina** (cómo cobrar un SaaS en AR, 2025): pocas respuestas útiles.
+- **r/BuenosAires** 09/04/2025: guía de "cómo cobrar USD con Deel": Deel→Takenos 1% (3% sin convenio), Nexo 3,5%, cueva 3,5% (para Wise), "Tumo USD 15/mes" para monotributo; muchos consejos informales/evasión. https://www.reddit.com/r/BuenosAires/comments/1juv43o/
+**Señal**: subir solo lo que viene de contadores identificados; el resto es folklore operativo.
+
+---
+Archivo: foros/reddit-saas-microsaas-indiehackers.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-saas-microsaas-indiehackers.md
+
+# r/SaaS, r/microsaas, r/indiehackers, r/SaasDevelopers — señal: MEDIA (internacional, útil para MoR; sesgo de autopromoción)
+- **Cierre de Lemon Squeezy** (16–17/11/2026): TL;DR — cierre de altas 16/11/2026, fin 31/03/2027, herramienta de migración a Stripe Managed Payments desde 02/12/2026, promo 1,5% hasta dic-2027, suscripciones PayPal no migrables, migración completa puede llevar hasta 8 semanas. Reacciones: "Paddle debe estar feliz", cambio a Polar + LicenseManagerDev, o Creem. [Autorreportado] https://www.reddit.com/r/microsaas/comments/1xxsgsj/lemon_squeezy_is_shutting_down_on_march_31_2027/
+- **Dev cambia a Creem.io** (07/12/2026) y un comentario ubica Stripe MP en "3,5% sobre el procesamiento" (no oficial). https://www.reddit.com/r/SaaS/comments/1yetjmo/
+- **Paddle bloqueó cuenta** (06/09/2024, con comentarios 2025): revisaron y revirtieron en algunos casos; "Paddle está cerrando SaaS de IA"; fondos liberados 30 días tras cierre si no hay refunds. [Autorreportado] https://www.reddit.com/r/SaaS/comments/1fankku/paddle_blocked_my_account/ → **riesgo concreto para un SaaS de IA**.
+- **Ask: What payment gateway** (05/12/2026): Polar no aceptó un servicio de IA (imagen/video); Paddle caro para chicos; consejo: "preguntá por escrito si tu categoría está permitida y mantené el gateway viejo corriendo hasta cobrar un pago real"; arquitectura de **dos proveedores** (MoR internacional + pasarela local). https://www.reddit.com/r/SaaS/comments/1ydlsaj/
+- **r/indiehackers**: preguntas "¿hace falta LLC?" con respuestas de India (Razorpay individual OK) → no aplican a AR. https://www.reddit.com/r/indiehackers/comments/1mwbpa2/
+**Contradicción**: foros dicen "MoR cobra 5–8%". Oficial: Paddle 5%+50¢; Polar 5%+50¢ (+1,5% tarjetas extranjeras) → en tickets bajos el fijo de 50¢ pesa (ver cálculo en cobrar-desde-argentina.md).
+
+## Tiempo hasta la primera venta o el primer ingreso
+
+- [Autorreportado] [InstantRank, r/micro_saas, 15/02/2026](https://www.reddit.com/r/micro_saas/comments/1r5hf4h/just_hit_my_first_9896_mrr_as_a_solo_founder/). El autor ubica el primer cliente a los tres días del lanzamiento de su software SEO. El título comunica USD 98,96 de MRR al publicar, sin demostrar que esa cifra corresponda al primer cobro. Ya publicaba contenido antes del lanzamiento. Promociona su herramienta.
+
+Consulta 14/12/2026. [Comparación y límites de la muestra](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/que-modelo-elegir.md).
+
+---
+Archivo: foros/reddit-stripe-tax-llc.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-stripe-tax-llc.md
+
+# r/stripe, r/tax y r/llc · contrastar consejos sobre LLC con el IRS
+
+> [Autorreportado] Archivo de antecedentes, con el alcance de cada fuente. Lo anterior a 2025 puede estar desactualizado. Revisión del 14/12/2026 en [nuevas comunidades](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/comunidades.md), [casos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/latam-verificados.md) y [correcciones](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/correcciones.md).
+
+- **r/stripe 07/07/2026** (OP argentino): Atlas solo forma la LLC; no presenta 5472 ni compliance anual; moderadora sugiere evaluar MoR si el producto lo permite y pregunta si necesitás los ARS o USD afuera. https://www.reddit.com/r/stripe/comments/1upu0m2/choosing_llc_for_my_saas_payments_stripe_atlas/
+- **r/stripe 05/09/2025**: "Open Letter: Why Not Argentina?" — comentarios: bloqueo = riesgo/FX/múltiples tipos de cambio. https://www.reddit.com/r/stripe/comments/1n9dsp2/
+- **r/stripe 27/10/2025**: registrarse con país US sin ser residente → exigen dirección física US, representante US y verificación (SSN/EIN/ITIN). Respuesta tipo staff: "no podemos recomendar proveedores"; cuentas no-US se abren en país soportado con banco local. https://www.reddit.com/r/stripe/comments/1ohjf32/ → **registrarse con país falso = violación de TOS**.
+- **[Autorreportado] 30/03/2026.** [r/tax](https://www.reddit.com/r/tax/comments/1s7jr7e/) mezcla honorarios para preparar formularios con consejos sobre retención. Los precios divulgados no fijan el costo mínimo de una LLC y la recomendación genérica de usar W-8BEN-E requiere corrección.
+
+## Quién presenta el W-8
+
+**[Hecho-oficial] 14/12/2026.** Para un titular único extranjero persona humana de una entidad ignorada fiscalmente en EE. UU., si corresponde acreditar su condición en el supuesto indicado por el IRS y no se reclaman beneficios de tratado como entidad híbrida, las [instrucciones del W-8BEN, líneas 1 y 7](https://www.irs.gov/instructions/iw8ben) indican usar sus datos personales. Se puede referenciar la cuenta de la entidad. No existe una exención automática por enviar un formulario. Cambian el análisis el beneficiario efectivo, la clase y fuente del ingreso, el encuadre de la entidad y la conexión con actividad estadounidense. [Consulta profesional y estructura](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/llc-argentina-eeuu.md).
+
+## Primer ejercicio sin ventas
+
+**[Autorreportado] 22/01/2026.** En [r/llc](https://www.reddit.com/r/llc/comments/1qjxb9x/foreignowned_singlemember_llc_form_5472_pro_forma/) el titular de una LLC unipersonal de Wyoming consulta cómo separar movimientos con el dueño de cobros comerciales y traspasos entre cuentas. Es una pregunta. No acredita presentación aceptada ni residencia argentina.
+
+**[Hecho-oficial] 14/12/2026.** El [IRS, instrucciones 5472, excepciones y parte V](https://www.irs.gov/instructions/i5472) considera las operaciones reportables. Una entidad estadounidense ignorada con dueño extranjero debe revisar las partes IV, V y VI. Aportes, distribuciones y cantidades ligadas a la constitución o disolución pueden importar incluso cuando no hubo ventas. La excepción por ausencia de operaciones reportables exige verificar todas las partes aplicables.
+
+**[Hipótesis]** Al abrir y cerrar, conservar factura, identidad de la persona que pagó, extracto, reembolso y asiento de cada gasto. Pedir que el profesional estadounidense documente por ejercicio qué se reporta, dónde y por qué. Llevar la misma conciliación al contador argentino para revisar atribución, información y patrimonio. [Preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md).
+
+---
+Archivo: foros/reddit-youtube.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-youtube.md
+
+# r/PartneredYoutube, r/NewTubers — señal: MEDIA (RPM autorreportado; poco AR)
+
+> [Autorreportado] Archivo de antecedentes, con el alcance de cada fuente. Lo anterior a 2025 puede estar desactualizado. Revisión del 14/12/2026 en [nuevas comunidades](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/comunidades.md), [casos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/latam-verificados.md) y [correcciones](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/correcciones.md).
+
+- **RPM idioma**: español LatAm ~1,5 vs inglés US/UK/CA ~11 (mismo creador) → 11k vs 1,5k por 1M de vistas. [Autorreportado] https://www.reddit.com/r/PartneredYoutube/comments/1hyvg01/ (11/01/2025). Coincide en orden de magnitud con Dynamoi/Cuentas Netas.
+- **Shorts RPM por idioma** (06/04/2026): español/portugués 0,05–0,06; neerlandés 0,08–0,12. https://www.reddit.com/r/PartneredYoutube/comments/1sedgop/
+- **Cobro**: AdSense verifica dirección con PIN por correo (reporte: 3 meses y 3 reenvíos) https://www.reddit.com/r/NewTubers/comments/1m9rbgu/ (26/07/2025).
+- **Tax**: hilos de "no treaty" y 30% (https://www.reddit.com/r/PartneredYoutube/comments/1k6sd4k/) — el hilo cargó solo el título; no extraje datos.
+- Detectados pero **no leídos**: "5–7 faceless channels desde la misma IP/PC suprimidos" (https://www.reddit.com/r/PartneredYoutube/comments/1yectyh/) → táctica de riesgo (multi-cuenta); no documentada acá.
+
+---
+Archivo: foros/shopify-dev.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/shopify-dev.md
+
+# Shopify Developer Community · primeras instalaciones y reglas de distribución
+
+| Fuente, fecha y tipo | Qué aporta | Riesgo de lectura |
+|---|---|---|
+| [Autorreportado] [Livy Apps, 27 y 28/08/2026](https://community.shopify.dev/t/got-approved-3-weeks-ago-what-actually-worked-for-your-first-50-installs/37237) | Equipo de tres. Declara 72 días desde el inicio del desarrollo hasta la aprobación, escasa respuesta en grupos y propuestas de reseñas pagas que rechazó. KyleG, del equipo de Shopify, sugiere validar con comercios previos e integrar el punto de venta por su experiencia en fidelización presencial. | Los 72 días incluyen programación. Las 50 instalaciones aparecen como objetivo en la consulta. No aportan fecha de primera venta. |
+| [Autorreportado] [Debate sobre tráfico, 17/09 al 17/11/2026](https://community.shopify.dev/t/a-drop-in-traffic-in-shopify-app-store/37750) | David_Arbias dice el 14/10 que pasó de más de 20 instalaciones diarias a seis días en cero. Otro autor señala solapamiento con una función nativa. | La hipótesis de que el asistente de Shopify desplazó resultados no se verificó. Hay varias causas posibles y selección de quejas. |
+| [Hecho-oficial] [Anuncio del equipo, 10/11/2026](https://community.shopify.dev/t/updates-to-app-store-submission-requirements-build-grow-then-expand/39596) y [registro de cambios](https://shopify.dev/changelog/posts/shopify-app-store-submission-requirements-build-grow-then-expand) | Cada app existente necesita al menos diez instalaciones en tiendas que paguen tarifa completa de Shopify para poder listar otra. Se contemplan baja tras seis meses sin instalaciones, esperas crecientes tras rechazos y validación de identidad. | Las tiendas deben pagar su plan de Shopify. No equivale a diez suscriptores pagos de la app. El anuncio del foro y el registro provienen del mismo sitio. |
+
+**[Hecho-oficial] 14/12/2026.** [Requisitos, puntos 1.2 y 1.3](https://shopify.dev/docs/apps/launch/shopify-app-store/app-store-requirements). El cobro de apps de la tienda debe usar el mecanismo de Shopify salvo excepción comunicada por la plataforma. Se prohíben las reseñas falsas o incentivadas y condicionar funciones a dejar una reseña. Pueden eliminar reseñas, reducir visibilidad, retirar la app o cerrar la cuenta.
+
+**[Hipótesis] Experimento al 14/12/2026.** Antes de desarrollar una segunda app, comparar por semana y país de tienda las visitas de búsqueda, instalaciones, comercios que completan una primera acción, cargos aprobados y renovaciones. En el caso de fidelización, una primera acción podría ser registrar y canjear puntos en una compra de prueba. Si el comercio usa caja física, comprobar que el flujo funciona en ese contexto. Ver el [caso de Livy](https://community.shopify.dev/t/got-approved-3-weeks-ago-what-actually-worked-for-your-first-50-installs/37237) y [costos y salida a banco](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/distribucion-en-ingles.md).
+
+---
+Archivo: foros/soporte-appsumo.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/soporte-appsumo.md
+
+# AppSumo · preguntas de compradores a los fundadores de Dodo
+
+**Consulta 14/12/2026.** Preguntas públicas de una promoción comercial en inglés. Las respuestas están identificadas por AppSumo con la insignia del equipo fundador. Se conserva la versión del vendedor y se coteja con el contrato posterior. Los dos hilos son del mismo proveedor.
+
+## Una respuesta de 2025 que dejó de ser segura
+
+- **[Autorreportado] 04/12/2025.** En [la pregunta sobre reservas y calendario](https://appsumo.com/products/dodo-payments/questions/default-payout-schedule-clarifying-que-1456710/), el equipo afirmó que no tenía una política de reservas ordinarias. Describió dos giros mensuales y posibles retenciones relacionadas con infracciones. Su ejemplo de cuatro días partía del cierre del mes, un caso especialmente favorable. Hay interés comercial en vender la oferta.
+- **[Hecho-oficial] 26/02/2026.** El [contrato posterior, §§ 9.2 y 9.3](https://dodopayments.com/legal/terms-of-use) contempla retener un porcentaje variable según el perfil de riesgo para reembolsos y contracargos. La [guía del 10/12/2026](https://docs.dodopayments.com/features/payouts/payout-structure) documenta el renglón de saldo reservado, su exclusión del saldo disponible y la liberación automática de la reserva ordinaria. El tratamiento de una cuenta dada de baja es otra cuestión.
+- **[Autorreportado] 05/12/2025.** En [la pregunta sobre saldos y retiros](https://appsumo.com/products/dodo-payments/questions/questions-about-how-balances-and-payouts-1457375/), el mismo equipo mencionó USD 50, un cargo de USD 5 y entre uno y tres días hábiles. La conversación no aporta evidencia de pago a un banco argentino.
+- **[Hecho-oficial] 14/12/2026.** La [guía operativa](https://docs.dodopayments.com/features/payouts/payout-structure) distingue el umbral configurable desde USD 50 del predeterminado de USD 100. El [tarifario](https://dodopayments.com/pricing) detalla USD 5 para giros inferiores a USD 1.000 y USD 25 por SWIFT en dólares para negocios de fuera de EE. UU. No encontré una aclaración inequívoca de acumulación para un giro chico por SWIFT a Argentina.
+
+## Uso de esta fuente
+
+**[Hipótesis] 14/12/2026.** Para una oferta de por vida, guardar la fecha, el plan y la respuesta original y cotejar comisión, reserva y elegibilidad con la versión aplicable antes de cobrar. Si una condición especial es decisiva, pedir que quede reflejada por escrito para el comercio. [Matriz de riesgos y controles](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/aprobacion-y-retiros.md).
+
+---
+Archivo: foros/soporte-reddit-paymentprocessing.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/soporte-reddit-paymentprocessing.md
+
+# r/PaymentProcessing · cobros retenidos y alcance de una reserva
+
+**Consulta 14/12/2026.** Foro internacional de pagos. Se distingue el relato del operador del comentario de un lector y de la regla publicada por el proveedor.
+
+- **[Autorreportado] 08/10/2026.** En [el hilo de una app de IA para entrenadores](https://www.reddit.com/r/PaymentProcessing/comments/1x0to6o/dodo_payments_held_my_money_for_120_days_then/), el creador atribuye a una revisión de Dodo el cierre de la cuenta el 16 de junio y describe un saldo menor de USD 500. Dice que al terminar la espera el 6 de octubre le comunicaron que no lo girarían. Sin prueba del país, actividad exacta, importe final o respuesta completa del proveedor.
+- **[Cálculo propio] 14/12/2026.** Entre el 16 de junio y el 6 de octubre de 2026 transcurren 112 días. El autor menciona 120. Una fecha distinta de la última venta podría explicarlo, pero no está documentada. El [post](https://www.reddit.com/r/PaymentProcessing/comments/1x0to6o/dodo_payments_held_my_money_for_120_days_then/) no demuestra un plazo general de 120 días desde el cierre.
+- **[Autorreportado] 09/10/2026 UTC.** Un comentarista del [mismo hilo](https://www.reddit.com/r/PaymentProcessing/comments/1x0to6o/dodo_payments_held_my_money_for_120_days_then/) propone separar el monto retenido temporalmente de lo descontado para cancelar deudas concretas. No es un abogado acreditado ni un segundo caso comprobado.
+- **[Hecho-oficial] 14/12/2026.** La [política de aceptación de Dodo, apartados 10 y 12](https://docs.dodopayments.com/miscellaneous/merchant-acceptance) excluye determinados servicios profesionales y productos de salud y bienestar. La [política de monitoreo](https://docs.dodopayments.com/miscellaneous/review-monitoring-policy) describe controles antes del primer retiro y durante la relación. No permiten inferir la causa efectiva de ese cierre.
+- **[Hecho-oficial] 26/02/2026, consultado 14/12/2026.** El [contrato, §§ 9.3, 9.7 y 19.1](https://dodopayments.com/legal/terms-of-use) prevé reservas por riesgo y cargos por devoluciones o disputas. El cierre mantiene las obligaciones sobre importes debidos. No se puede determinar el saldo exigible en este caso con el post.
+
+**[Hipótesis] 14/12/2026.** Ante una retención, solicitar el saldo por venta, fecha que inicia el período, cláusula, descripción de cada ajuste, comprobante de reembolso si lo hubo y fecha prevista de revisión o liberación. Pedir el documento que distingue deuda definitiva de reserva transitoria. Consultar al banco y al contador si el derecho de cobro ya nació. [Aprobación y retiros](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/aprobacion-y-retiros.md) · [Preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+---
+Archivo: foros/taringa.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/taringa.md
+
+# Taringa · sin muestra contemporánea utilizable
+
+[Hecho-oficial] 14/12/2026 · La [portada de Taringa](https://www.taringa.net/) conserva la despedida del sitio original (2004–2024). La portada accesible no ofrecía hilos actuales. Esto confirma lo registrado en [el relevamiento previo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/no-accedidos.md) y no implica haber agotado todas las copias históricas.
+
+[Secundario] 11/03/2024 · [TN, anuncio de cierre](https://tn.com.ar/tecno/redes-sociales/2024/03/11/tras-20-anos-anunciaron-el-cierre-de-una-comunidad-de-internet-pionera-en-la-argentina/). La fecha anunciada fue el 24/03/2024. Fuente anterior a 2025, *posiblemente desactualizada* para cualquier decisión operativa.
+
+**Decisión** [Hipótesis] 14/12/2026 · Excluiría Taringa de los ejemplos de costos y plazos de 2025–2026. Un hilo recuperado con enlace y fecha serviría para comparar cómo se cobraba antes. Para elegir hoy entre giro y cheque, usaría la [tabla de YouTube](https://support.google.com/youtube/answer/14728152?hl=en) y el [caso de Banco Provincia](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/youtube-comentarios.md).
+
+---
+Archivo: foros/telegram.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/telegram.md
+
+# Telegram · dos anuncios con consecuencias muy distintas
+
+**Corte 14/12/2026.** Se leyeron mensajes públicos de dos canales argentinos. Son difusores de noticias. No se observaron pagos de suscriptores ni se ingresó a grupos cerrados. Los dos enlaces del mensaje y su vista pública corresponden a una misma fuente.
+
+## Wallbit y Santander
+
+- [Autorreportado] 21/10/2025 · [Finanzas Argy, mensaje 26117](https://t.me/FinanzasArgy/26117) · [vista pública](https://t.me/s/finanzasargy?before=26133). El canal difundió una alianza para trabajadores remotos y creadores. No trae una liquidación de ejemplo ni acredita exclusividad.
+- [Hecho-oficial] 21/10/2025 · [Santander confirma la alianza](https://www.santander.com.ar/nosotros/comunicaciones/wallbit). Es una comunicación comercial del banco. No informa el costo completo de un giro desde un MoR.
+- [Hecho-oficial] 14/12/2026 · [Santander, guía para acreditar desde Wallbit, pasos 4 y 5](https://ayuda.santander.com.ar/06AK356I2O-1/article/KOSW4MWB0N-como-acreditar-orden-pago-recibida-desde-wallbit/). Para el exportador de servicios solicita factura y extracto de Wallbit que muestre la acreditación de la contraparte. Para esta vía informa que, vencidos los 20 días hábiles, solo acredita en pesos. El aviso de orden dentro de 24 horas no demuestra la acreditación.
+- [Hecho-oficial] 14/12/2026 · [Santander distingue moneda y comisión](https://ayuda.santander.com.ar/158BD6530B-1/article/M1K68S3XF7-que-comision-tiene-orden-pago-exterior/). Publica exención para acreditación en cuenta en USD y permite consultar el cargo antes de liquidar en pesos. [A 8481, 15/09/2026, 2.2.1 y 2.2.2.1](https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8481.pdf) contempla cargos de terceros debidamente documentados y exige ingreso dentro del plazo para usar la excepción.
+- [Hipótesis] 14/12/2026 · Que la transferencia salga de una billetera propia no convierte automáticamente una exportación en una simple transferencia entre ahorros. El instructivo bancario tampoco define la clase de comprobante fiscal ni elimina un posible incumplimiento previo. Documentá el origen, la fecha de percepción y el nexo entre pagador, factura, extracto y orden. [Análisis cambiario](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md).
+
+## YouTube y una noticia limitada a EE. UU.
+
+- [Autorreportado] 12/12/2025 · [Argentina Economía y Finanzas, mensaje 57477](https://t.me/AxtronOK/57477) · [vista pública](https://t.me/s/AxtronOK?before=57485). El canal habló de una opción con PYUSD a través de PayPal para EE. UU. y especuló sobre su llegada a América Latina. No aportó evidencia de habilitación argentina.
+- [Hecho-oficial] 14/12/2026 · [Tabla de Google para YouTube](https://support.google.com/youtube/answer/14728152?hl=en). En Argentina lista cheque, giro bancario internacional y Hyperwallet. Esa tabla no prueba un pago directo en PYUSD. [Comentarios y disponibilidad observada](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/youtube-comentarios.md).
+
+**Decisión** [Hipótesis] 14/12/2026 · Usaría los canales para descubrir novedades. Para un pago concreto, pesa más [la guía de Santander](https://ayuda.santander.com.ar/06AK356I2O-1/article/KOSW4MWB0N-como-acreditar-orden-pago-recibida-desde-wallbit/) que el anuncio de la alianza. Consideraría la vía solo si el pagador la admite, el banco acepta la documentación y el costo completo mejora la transferencia directa a tiempo. Confirmalo con un contador y COMEX. [Lista para llevar](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+---
+Archivo: foros/udemy-instructores.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/udemy-instructores.md
+
+# Comunidad de instructores de Udemy · cursos y transferencias
+
+**Revisión del 14/12/2026.** En el mismo foro hay mensajes de la plataforma y declaraciones de instructores. Una cifra de ingresos, una notificación de venta y una orden de transferencia describen eventos distintos.
+
+| Fecha y enlace | Tipo y hallazgo | Límite |
+|---|---|---|
+| [25/07/2025](https://community.udemy.com/en/discussion/160876/important-update-on-monthly-instructor-payouts) y [20/02/2026](https://community.udemy.com/en/discussion/comment/170864) | [Hecho-oficial] Desde septiembre de 2025, el mínimo mensual es USD 25 de saldo de pago del instructor. El equipo aclaró que se acumula y se programa el ciclo siguiente al alcanzar el mínimo. | El anuncio de intento de pago anual por debajo del mínimo se refiere a diciembre de 2025. No extrapolarlo sin una regla del período. |
+| [25/08/2025, actualizado el 07/11/2025](https://community.udemy.com/es/discussion/161161/noticias-emocionantes-ya-estan-disponibles-los-pagos-mediante-transferencia-bancaria-internacional) | [Hecho-oficial] El equipo explicó la incorporación del giro en USD de Tipalti para instructores habilitados. | Acceso condicionado al perfil. La [matriz de Tipalti](https://help.tipalti.com/hc/en-us/articles/31314361313815-Payment-methods-coverage-US-ROW) separa giro internacional y pago local. |
+| [09/09/2025](https://community.udemy.com/en/discussion/161327/how-i-got-my-first-sale-after-launching-my-course/p1) | [Autorreportado] Questionaire001 dice haber recibido la primera notificación de venta a los pocos días de promocionar un curso específico, modificar título, descripción y muestra y compartir un descuento con su red. | No indica importe, país de compra ni fecha de acreditación. La audiencia inicial era propia. No hay evidencia para prometer el mismo plazo en otro tema. |
+| [Discusión sobre giro internacional, consulta 14/12/2026](https://community.udemy.com/en/discussion/161157/exciting-news-global-wire-transfer-payouts-are-here/p1) | [Autorreportado] Un instructor residente en Alemania informa USD 14 de costo. Otra persona también declara USD 14. | Casos del mismo hilo. El equipo de Udemy advierte que los costos dependen del banco, moneda y lugar. No es una tarifa confirmada para Argentina. |
+
+**[Hipótesis] 14/12/2026.** Antes de grabar un curso completo, contrastar el interés por el tema con una muestra pública y examinar los datos de giro que ofrece el perfil. [Alternativas para creadores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md).
+
+---
+Archivo: foros/warriorforum-digitalpoint.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/warriorforum-digitalpoint.md
+
+# Warrior Forum y DigitalPoint · ofertas de redes y evidencia de cobro
+
+> [Autorreportado] Archivo de antecedentes, con el alcance de cada fuente. Lo anterior a 2025 puede estar desactualizado. Revisión del 14/12/2026 en [nuevas comunidades](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/comunidades.md), [casos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/latam-verificados.md) y [correcciones](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/correcciones.md).
+
+- Warrior (hilo de 2015): "creá una entidad con cuenta bancaria en país soportado" · [Hipótesis] Antecedente posiblemente desactualizado. Verificar [obligaciones locales y externas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/llc-argentina-eeuu.md) antes de constituir. https://www.warriorforum.com/main-internet-marketing-discussion-forum/1097313-anyone-have-ideas-how-use-stripe-com-outside-allowed-countries.html
+- Warrior (2025): hilo de "payment gateways non-US" lleno de **spam de procesadores de alto riesgo** (Fiatflo, Ramply, Verotel) → ignorar.
+
+## DigitalPoint · qué significa la promesa de un pago semanal
+
+**[Autorreportado] 20/11/2026, consultado 14/12/2026.** En el [anuncio de ChainAds](https://forums.digitalpoint.com/threads/chainads-direct-link-popunder-ad-network-weekly-usdt-payouts-official-thread.2885806/) una representante indica que la red remunera impresiones y ofrece pagos los viernes en USDT. Declara una maduración previa de 14 días y un mínimo de 50 USDT. El saldo inferior se traslada al viernes siguiente. Es una oferta de la propia red. No se verificaron pago, solvencia, equivalencia con dólares bancarios, elegibilidad desde Argentina ni cumplimiento cambiario.
+
+**[Cálculo propio] 14/12/2026.** Con las [condiciones anunciadas](https://forums.digitalpoint.com/threads/chainads-direct-link-popunder-ad-network-weekly-usdt-payouts-official-thread.2885806/), si el viernes hay 60 USDT en el panel pero 15 siguen en revisión por antigüedad, quedan 45 elegibles. No alcanzan el mínimo de 50. Aun sin rechazos, ese viernes no habría giro. Es una simulación.
+
+**[Autorreportado] Alerta de pérdida del saldo.** La publicación excluye bots, clics incentivados o forzados y anuncios que se confunden con controles de navegación. La red tiene interés en captar sitios. El anuncio no acredita la legalidad de ningún formato. Revisar además contratos de otras redes, experiencia del visitante, consentimiento y posibilidad de retirada. [Otras tácticas y riesgos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/foros.md).
+
+**[Hipótesis]** Exigir contrato, responsable de pago, lista de países, cálculo de tráfico inválido, plazo de apelación y un circuito de ingreso defendible en Argentina. Un pago en un activo digital no prueba el [ingreso cambiario](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md) de una exportación. Confirmalo con un contador y con el banco.
+
+---
+Archivo: foros/wordpress-plugins.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/wordpress-plugins.md
+
+# Make WordPress Plugins · cómo interpretar el volumen del directorio
+
+**[Hecho-oficial] 07/01/2026.** El [balance de 2025 del equipo del directorio](https://make.wordpress.org/plugins/2026/01/07/a-year-in-the-plugins-team-2025/) informa 12.713 plugins revisados, 7.882 que siguieron el proceso, 5.415 aprobados, más de 58.000 revisiones individuales y 38,7% sin respuesta del autor. La misma publicación consigna un 69,5% de aprobación.
+
+**[Cálculo propio] 14/12/2026.** Con los [conteos publicados](https://make.wordpress.org/plugins/2026/01/07/a-year-in-the-plugins-team-2025/), 5.415 ÷ 7.882 da **68,7%**. Sobre 12.713 da **42,6%**. El porcentaje informado no se reproduce con ninguno de esos dos denominadores. Las 58.000 revisiones incluyen más de una instancia por plugin. Los grupos pueden tener otra fecha de corte. No hay datos suficientes para atribuir la diferencia a una causa ni para convertir una aprobación en probabilidad de venta.
+
+**[Hecho-oficial] 14/12/2026.** Las [reglas del directorio](https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/) distinguen código local bloqueado, complementos premium separados y servicios remotos reales. Los [foros de soporte](https://wordpress.org/support/guidelines/) no son un espacio para promoción comercial ni para soporte de productos pagos.
+
+**[Hipótesis] Prueba al 14/12/2026.** Leer solicitudes públicas de ayuda, clasificar por tarea y distinguir una función faltante de una falla puntual. Validar una sola tarea con instalación reproducible, documentación de datos y un responsable de responder a revisores. Comparar las visitas al sitio propio y pagos con la base instalada sin tratarla como lista de contactos. Si los comercios ya buscan comprar dentro de Woo, revisar los costos y las condiciones de ese [canal alternativo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/sintesis/distribucion-en-ingles.md).
+
+---
+Archivo: foros/x-latam.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/x-latam.md
+
+# X · founders de LatAm, pagos retenidos y alternativas
+
+**Corte 14/12/2026.** Esta ampliación de [X/Twitter](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/x-twitter.md) y [operadores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/x-operadores.md) reconstruye hilos y los cruza con contratos. Para importes de Tutti, ProductPrepa, ballcoach, Sportsjobs, MapsLead y otros, ver [publicaciones de founders y datos de cobro](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/casos-x.md). Se cuenta una sola experiencia por operador, aunque haya varios posteos. El perfil en X no acredita residencia fiscal.
+
+## ProductPrepa y Polar · el producto que se vendía importa
+
+**[Hecho-oficial] 14/12/2026.** El [contrato](https://polar.sh/legal/master-services-terms) y la [migración voluntaria](https://polar.sh/docs/migrate-away) prevén reglas diferentes. [Distinguir suspensión, migración y terminación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/aprobacion-y-retiros.md). El plazo que menciona un usuario no acredita el que se aplicó finalmente.
+
+| Fecha y evidencia | Qué cambió al abrir la conversación | Límite |
+|---|---|---|
+| [Autorreportado] 15/10/2025 · [anuncio](https://x.com/nicoproducto/status/1978533975611130032) y [aclaración del autor](https://x.com/nicoproducto/status/1978580156039213168) | @nicoproducto dice que su oferta incluía consultoría junto con acceso a funciones premium. Reconoce no haber leído las restricciones antes de cobrar. | El caso es de una oferta mixta. No prueba un rechazo por ser argentino ni por usar IA. |
+| [Autorreportado] [16/10/2025](https://x.com/nicoproducto/status/1978857743222972724) y [16/11/2026](https://x.com/nicoproducto/status/2122407763649413536) | El founder reportó que Polar pretendía retener los fondos **120 días**. Al año siguiente vinculó el incidente con el inicio de ProductPrepa. | No hay extracto ni una fecha demostrada de liberación. No sabemos cuánto duró efectivamente. |
+| [Autorreportado] [16/10/2025 · respuesta al autor](https://x.com/Xyborg/status/1978870250062938399) | Un tercero sugirió presentar la consultoría como entrega digital. | Táctica de riesgo. No hay evidencia de que el founder la haya usado. |
+| [Hecho-oficial] [Polar, política de uso del 01/10/2026](https://polar.sh/legal/acceptable-use-policy) | Excluye servicios humanos y prácticas engañosas. Polar puede revisar o suspender cuentas. También hay restricciones para captación de leads y mensajes comerciales automatizados no solicitados. | Texto vigente consultado en 2026. No acredita el contrato particular vigente en 2025. |
+| [Hecho-oficial] [Polar, contrato del 25/03/2026, § 7.2](https://polar.sh/legal/master-services-terms) | Se pide el retiro sujeto al mínimo. El contrato advierte sobre demoras de 10 días hábiles o más desde el inicio del pago. Contempla hasta **120 días** para proveedores suspendidos y operaciones de alto riesgo. | Es un escenario de riesgo. El circuito habitual y los importes están en [proveedores y costos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/proveedores-y-costos.md). |
+
+[Hipótesis] 14/12/2026 · Antes de vender una automatización con IA, describí lo que el comprador recibe, quién ejecuta el trabajo y cuántas horas humanas exige cada venta. Si el valor real está en implementación, asesoría o gestión hecha por vos, pediría por escrito la aprobación del producto o cotizaría transferencia B2B. Agregar un archivo descargable no resuelve la incompatibilidad con la [política de Polar](https://polar.sh/legal/acceptable-use-policy). Esto es un riesgo contractual y de caja. Por sí solo no prueba un delito.
+
+## Rebill · tres verificaciones que faltaban en la base
+
+- [Autorreportado] 18/11/2026 · [Ariel Díaz Ailán](https://x.com/diazailan/status/2123165993723986380) ofreció a los afectados por Lemon Squeezy abrir una cuenta como persona natural, aclarando que entonces Rebill no ofrecía el rol de merchant of record. Tiene interés comercial. No extrapolar este post al tratamiento tributario de un contrato futuro.
+- [Hecho-oficial] 01/10/2026 · El [alta para monotributistas argentinos](https://support.rebill.com/es/articles/6656679884-how-to-activate-your-account-as-a-monotributista-argentina) existe. Piden inscripción en ARCA, constancia de monotributo, identificación, domicilio y prueba de titularidad bancaria. Piden además un sitio funcional, con términos, privacidad y contacto visibles que identifiquen al titular y su CUIT. La revisión anunciada es de hasta dos días hábiles. La aprobación es individual.
+- [Hecho-oficial] 14/12/2026 · La [comparativa comercial del proveedor](https://www.rebill.com/es/compare/dlocal) anuncia aceptación de tarjetas en USD en Estados Unidos, sin cuotas. Los [términos para pagadores con medios locales](https://www.rebill.com/es/terms-and-conditions-end-users), del 10/07/2026, enumeran cinco mercados latinoamericanos. Son documentos de alcance distinto. Ninguno confirma por sí solo el producto habilitado para una persona física argentina que vende a EE. UU.
+- [Hecho-oficial] 26/11/2026 · [Pagos procesados localmente en Argentina](https://support.rebill.com/es/articles/4818643374-settlement-times-for-domestic-payments-argentina) con tarjetas de crédito internacionales pueden tardar 19 días hábiles en estar disponibles en el saldo. [Operaciones transfronterizas](https://support.rebill.com/es/articles/4033759087-settlement-times-for-cross-border-payments), consulta 14/12/2026, tienen otra tabla general de 15 días salvo tarjetas de Brasil, 30 días. Son plazos hasta el saldo, no hasta el banco. No sumarlos entre sí.
+- [Hecho-oficial] 14/12/2026 · [Instrucciones de retiro de Rebill](https://support.rebill.com/articles/7417317365-How-to-change-the-bank-account-where-you-receive-your-withdrawals) distingue saldos. Para Argentina ARS pide CBU o CVU. Para EE. UU. USD muestra ACH. Exige correspondencia con el titular verificado. Esto no documenta un giro directo en USD a una caja de ahorro argentina.
+
+**Decisión** [Hipótesis] 14/12/2026 · Pondría a Rebill en una segunda ronda de cotización. Su [alta argentina](https://support.rebill.com/es/articles/6656679884-how-to-activate-your-account-as-a-monotributista-argentina) corrige el descarte general. Para elegirlo falta que confirme por escrito aceptación de una tarjeta estadounidense en USD para tu CUIT, costo final, moneda y destino bancario, plazos, entidad contratante y responsable de los impuestos a la venta. La diferencia entre pago del cliente y saldo liberado importa para [el reloj del BCRA](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md). Confirmalo con un contador y COMEX con [esta lista](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+---
+Archivo: foros/x-operadores.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/x-operadores.md
+
+# X (Twitter): operadores, founders y contadores
+
+> [Autorreportado] Archivo de antecedentes, con el alcance de cada fuente. Lo anterior a 2025 puede estar desactualizado. Revisión del 14/12/2026 en [nuevas comunidades](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/comunidades.md), [casos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/latam-verificados.md) y [correcciones](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/correcciones.md).
+
+
+**Pregunta que responde:** ¿qué dicen en X los founders argentinos e internacionales sobre cobrar, distribuir y monetizar YouTube en 2026?
+
+*Consultado el 14/12/2026 con Context (búsqueda en x.com y scraping de posts). Horarios convertidos a ART (UTC-3). *
+
+## Posts leídos
+
+| Post | Fecha (ART) | Qué dice | Cómo leerlo |
+|---|---|---|---|
+| [@stripe: Managed Payments GA](https://x.com/stripe/status/2049532106712453307) | 29/04/2026 | El MoR de Stripe pasa a disponibilidad general, "195 mercados". | [Hecho-oficial]. "195 mercados" son **países de compradores**. Los negocios tienen que estar en países soportados, y **Argentina no está** ([elegibilidad](https://docs.stripe.com/payments/managed-payments/eligibility)). |
+| [@uxbs_cris: "¿cómo carajo usan Stripe en Argentina?"](https://x.com/uxbs_cris/status/2111227705681400182) | 16/10/2026 | 37k vistas. Respuestas: Stripe Atlas/LLC, Lemon Squeezy, Payhip, Polar y dLocal para LATAM. | Muestra la demanda. Algunas respuestas quedaron viejas (Lemon Squeezy cerró las altas en nov. 2026). |
+| [@enzo_tsx: herramienta para usar Stripe en Argentina sin LLC](https://x.com/enzo_tsx/status/2096946493781410223) | 07/09/2026 | Promociona un producto propio. | **No verificado.** No sé qué estructura usa. Antes de usar intermediarios así, preguntá quién es el merchant y a nombre de quién está la cuenta. |
+| [@fravarez: "armate una LLC y olvidate de ARCA"](https://x.com/fravarez/status/2097147303484129625) | 07/09/2026 | Postura de que con una LLC "te olvidás de Argentina". | **Alerta:** si sos residente fiscal argentino, la LLC no te saca de ARCA (ver [normativa](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md)). Mensaje típico de quien vende LLCs. |
+| [@BlogDelContador: exportadores de servicios](https://x.com/BlogDelContador/status/2108170908158320663) | 08/10/2026 | "Más sencillo desde el punto de vista cambiario", pero siguen las obligaciones fiscales, bancarias y de ingreso de divisas. Incluye Ingresos Brutos y cripto. | Fuente profesional. El análisis completo es pago y no lo leí. |
+| [@mormonnegro: ATH MRR de su SaaS](https://x.com/mormonnegro/status/2057546030409723965) | 21/05/2026 | Argentino, récord de MRR en su SaaS principal mientras viajaba. | No dice producto ni monto. Sirve solo como señal de que hay operadores argentinos activos. |
+| [@ytajourney: canal faceless de 124k suscriptores](https://x.com/ytajourney/status/2038372759625945523) | 29/03/2026 | Dice que hizo 15k el primer mes, después perdió más de 40k en un mes y quedó desmonetizado por "inauthentic content". | Autorreportado y vende un curso de "YouTube automation". Ilustra el riesgo, no un camino a copiar. |
+| [Trending: "YouTube Creators Face Wave of AI Video Demonetizations"](https://x.com/i/trending/2126668460159570002) | act. 28/11/2026 | Ola de desmonetizaciones de canales con IA faceless o de plantilla en nov. 2026, con motivos como "generic or repetitive" o "unsatisfying". | Es un resumen automático de posts de X ("Grok can make mistakes"). Sirve como señal, no como dato. |
+
+## Patrones
+
+1. **En X argentino el tema "Stripe/LLC" está muy sesgado por vendedores** (LLCs, apps de cobro). La información neutral viene de contadores y del BCRA.
+2. **La ola de desmonetización de YouTube en 2026 es un tema real** que aparece en X y en Reddit ([r-partneredyoutube.md](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-partneredyoutube.md)).
+
+## Cuentas a seguir
+
+Ver [fuentes a monitorear](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/recursos/fuentes-a-monitorear.md).
+
+---
+Archivo: foros/x-twitter.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/x-twitter.md
+
+# X / Twitter — ronda 2 (14/12/2026)
+
+> [Autorreportado] Archivo de antecedentes, con el alcance de cada fuente. Lo anterior a 2025 puede estar desactualizado. Revisión del 14/12/2026 en [nuevas comunidades](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/comunidades.md), [casos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/latam-verificados.md) y [correcciones](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/correcciones.md).
+
+
+*Método: búsqueda en el archivo completo de X con el conector `x` (`searchPostsAll`), consultas en español e inglés.  Fechas de post en UTC (diferencia con ART ≤3 h). Todo lo de abajo es **[Autorreportado]** salvo que diga otra cosa. Ver también `foros/x-operadores.md` (pasada paralela con Context).*
+
+## Señal
+**BAJA-MEDIA.** Hay mucha autopromoción (vendedores de LLC, intermediarios "Stripe sin LLC", empleados de billeteras) y poco dato verificable. Sirve para detectar tendencias y productos nuevos, no para fijar costos ni reglas.
+
+## Hallazgos por tema
+
+### Polar
+- @nicoproducto (03/12/2026) agradece a otro procesador "porque es el que más fácil me la hizo cuando tuve problemas con Polar" (hace ~1 año) y dice que Mercado Pago no le sirve para cobrar en todo LATAM. https://x.com/nicoproducto/status/2128602796517634114
+- @nicoproducto (16/11/2026) eligió otro procesador "porque me dejaba cobrar servicios (cosa que Polar u otros procesadores no)". https://x.com/nicoproducto/status/2122396234988015842 → coincide con la política oficial de Polar, que excluye "human services" (ver verificación abajo).
+- La búsqueda "Polar.sh" + Argentina dio 0 resultados; "Polar" + Argentina está dominada por ruido (oso polar, círculo polar).
+
+### Paddle / Lemon Squeezy
+- @nicoproducto (16/11/2026, 66 likes): "Van a dar de baja Lemon Squeezy para priorizar Managed Payments... Como Stripe no está disponible en Argentina, no tienen otra alternativa para darme". https://x.com/nicoproducto/status/2122389874120569333
+- @kiwy_ai (18/11/2026): leyó los 89 posts top sobre el cierre de LS; el problema #1 es geografía (Turquía, EAU, India, **Argentina**, Colombia, Bangladesh, Túnez usaban LS porque Stripe no les funcionaba) y la salida sugerida, Stripe Managed Payments, tampoco les sirve. https://x.com/kiwy_ai/status/2123125762001690685
+- @diazailan (18/11/2026): **Rebill** dice aceptar personas naturales/monotributistas para quienes usaban LS desde Argentina; "por ahora no ofrecemos Merchant of Record". Cuenta de la empresa → interés comercial. https://x.com/diazailan/status/2123165993723986380
+- @eDigi777 (27/11/2026): "sin LLC suelen usar MoR (Lemon Squeezy / Paddle) o PayPal" — ya desactualizado respecto de LS. https://x.com/eDigi777/status/2126300617304097262
+
+### Stripe Atlas / LLC
+- @danielsebar (16/11/2026), experiencia propia con Atlas: ~USD 500 (LLC Delaware + EIN + agente + Stripe); desde el 2º año USD 100/año de agente registrado; "USD 300 anuales de fee en Delaware" y multas que él cita como "USD 20.000"; cobro de USD 700 le dejó USD 31 de fee y uno de USD 100 casi USD 5; recomienda single-member; dice que pidieron un número de EE.UU. (compró uno virtual ~USD 20/año). https://x.com/danielsebar/status/2122411115812663670 — **límites**: la multa que cita no coincide con la del Form 5472 (USD 25.000 según IRS, ver pendientes); no aclara qué fee de Delaware es.
+- @blockenfy (27/11/2026): Stripe visitó Buenos Aires con la "Stripe Buenos Aires Community" en un "Startups Breakfast" sobre Atlas e incorporación en EE.UU. https://x.com/blockenfy/status/2126277054320583150 — muestra que Stripe tiene comunidad local, pero no implica que abra cuentas en AR.
+- @fravarez (09/12/2026, 27 likes): "Stripe funciona en Brasil, México y en Argentina no existe". https://x.com/fravarez/status/2130704197221773481 — coincide con la lista oficial de Stripe. El mismo autor promueve LLC ("olvidate de ARCA", ya registrado en x-operadores) → sesgo.
+- @AMCBUSINESSCONS (07/12/2026): "con una LLC sí... te la montamos nosotros" → vendedor. https://x.com/AMCBUSINESSCONS/status/2129866708508881344
+- @wookiee_sith (13/12/2026) pregunta si conviene LLC siendo monotributista → la duda sigue abierta en la comunidad. https://x.com/wookiee_sith/status/2131919930568093917
+
+### Intermediarios "Stripe sin LLC" (⚠️ revisar antes de usar)
+- @enzo_tsx publicó ~12 respuestas casi idénticas el 08/12/2026 ofreciendo "checkout de Stripe desde Argentina sin LLC... te llega en pesos" (ej. https://x.com/enzo_tsx/status/2130362025536848247). Es promoción repetida en hilos ajenos. **No verificado**: no sé quién es el merchant of record ni a nombre de quién queda la cuenta. Antes de usarlo, pedir por escrito quién factura, quién retiene fondos y qué pasa si hay contracargos. No lo recomiendo sin eso.
+
+### Wallbit
+- @FacundoMarino1 (25/11/2026), que declara trabajar en Wallbit: recibir USD fee 0%, retirar "casi siempre 1%" final. https://x.com/FacundoMarino1/status/2125641749624136032 — empleado → no independiente.
+- @rickso97 (08/12/2026): pide que Wallbit certifique ingresos para crédito bancario local. https://x.com/rickso97/status/2130324259079627100
+- @MaiNoboshi (30/11/2026): lo usa "hasta para cobrar en Patreon" (con referido). https://x.com/MaiNoboshi/status/2127241627102261635
+
+### Payoneer
+- @federatier (08/12/2026): para trabajar desde Argentina al exterior "necesitás emitir factura de exportación"; recibir en Payoneer sin facturar no corresponde. https://x.com/federatier/status/2130410788565176811
+- @techdolarblog (14/12/2026): comparación Payoneer vs Wise (solo título del post visible). https://x.com/techdolarblog/status/2132469833698557995
+
+### Monotributo / exportación / A 8481
+- @infomonotributo (11/12/2026): lo cobrado afuera cuenta para el monotributo; la factura E en dólares se convierte a pesos y suma para la categoría. https://x.com/infomonotributo/status/2131426474750001587
+- @LatamFiscal (07/12/2026): el BCRA eliminó el límite de USD 36.000/año; ARCA convierte cada factura E a pesos y la suma al tope; si te pasás, pasás al régimen general. https://x.com/LatamFiscal/status/2130046732587196844
+- @juanu1524 (20/11/2026): "Intiman a una jubilada monotributista para pagar el derecho de exportación de servicios de facturas de 2020 y 2021". https://x.com/juanu1524/status/2123872960515817877 → coincide con las intimaciones ARCA-DGA por 2020–21 ya registradas.
+- Búsqueda "8481" + BCRA: 0 resultados.
+
+### AdSense / W-8BEN
+- Casi sin contenido argentino. @wayofzorro (09/12/2026): 30% de lo ganado con vistas de EE.UU. si cargaste info fiscal sin tratado; 24% del total mundial si no cargaste nada. https://x.com/wayofzorro/status/2130683136224690242 → coincide con la ayuda oficial de YouTube.
+- @TheJerzWay (09/12/2026): Argentina no tiene tratado con EE.UU. → 30% en dividendos. https://x.com/TheJerzWay/status/2130565612850057704
+- Varios posts avisan que los W-8BEN firmados en 2023 vencen el 31/12/2026 (p.ej. https://x.com/sarthakknl/status/2130503987724177533). [Hecho-oficial] Revisar la fecha de firma y excepciones según [IRS](https://www.irs.gov/instructions/iw8ben).
+
+## Contradicciones con fuentes oficiales
+- "LLC = olvidarte de ARCA" (fravarez) ✖ residente fiscal tributa renta mundial.
+- Multa "USD 20.000" citada por danielsebar ✖ IRS: USD 25.000 por Form 5472 no presentado.
+
+## Límites
+Búsquedas por palabra clave: pueden perder posts que no usan esos términos. No leí hilos de respuestas completos.
+
+## Cobrar por contenido en X desde Argentina después de septiembre de 2026
+
+**[Hecho-oficial] 14/12/2026.** [Creator Revenue Sharing](https://help.x.com/en/using-x/creator-revenue-sharing) terminó el 07/09/2026. X cerró la inscripción al esquema anterior el 07/08 y empezó a habilitar solicitudes de miembros anteriores para [Original Content Rewards](https://help.x.com/en/using-x/original-content-rewards) el 08/09. Los tutoriales que presentan cinco millones de impresiones orgánicas como regla vigente quedaron desactualizados. Argentina está en la lista publicada para el programa nuevo.
+
+| Etapa | Qué muestra la fuente al 14/12/2026 |
+|---|---|
+| Solicitud | [Hecho-oficial] [Requisitos](https://help.x.com/en/using-x/original-content-rewards). Edad mínima de 18 años, cuenta personal o de negocio admitida, historial en regla, suscripción elegible, publicaciones originales, 500 seguidores verificados y 500.000 impresiones en Inicio de usuarios verificados en los últimos 90 días. Se excluyen las respuestas del cómputo. Hay revisión adicional. |
+| Aceptación | [Hecho-oficial] [Ayuda de X](https://help.x.com/en/using-x/original-content-rewards). Se permite una apelación por solicitud rechazada. Si no prospera, se puede volver a solicitar después de 42 días, si se siguen cumpliendo los requisitos. |
+| Devengamiento | [Hecho-oficial] [Impresiones calificadas](https://help.x.com/en/using-x/original-content-rewards). Cuenta una impresión única por cuenta Premium y publicación en Inicio, con al menos el 50% visible. No se pagan duplicadas, promocionadas, fraudulentas o artificiales. |
+| Giro | [Hecho-oficial] [Calendario](https://help.x.com/en/using-x/original-content-rewards) cada dos semanas, mínimo publicado de USD 30. Para titulares fuera de EE. UU. requiere cuenta de cobro por Stripe y verificar identidad. El [contrato del 07/08/2026](https://legal.x.com/en/original-content-rewards-terms) permite cambios de calendario, descuenta costos de procesamiento y habla de superar el mínimo. No hay una tarifa fija publicada por mil impresiones en estas reglas. |
+
+**[Hecho-oficial] 14/12/2026.** [X](https://help.x.com/en/using-x/original-content-rewards) excluye publicaciones creadas o publicadas por medios automatizados, copias apenas modificadas, recopilaciones sin aporte sustancial y contenido exclusivamente dedicado a enseñar a maximizar cobros o hablar de monetización, entre otras causas. Alterar artificialmente las métricas puede provocar pérdida de pagos pendientes y expulsión del programa según los [términos](https://legal.x.com/en/original-content-rewards-terms).
+
+**[Hipótesis] 14/12/2026.** Para comparar X con YouTube, registrar por separado admisión, impresiones calificadas, pagos efectivos, costo del plan y ventas externas atribuibles. El [relato argentino de cobro en Brubank](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-devsfinanzas.md) corresponde a un período no precisado y no demuestra un retiro del programa actual. Reconsiderar la inversión en el plan si el perfil no admite la solicitud o si la estrategia depende enteramente de publicaciones automatizadas. Confirmá la documentación fiscal y bancaria con un contador. [Cuestionario](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
+
+---
+Archivo: foros/youtube-comentarios.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/youtube-comentarios.md
+
+# Comentarios de YouTube · cobrar en Argentina
+
+**Corte 14/12/2026.** Lectura de comentarios destacados, respuestas y transcripciones de cuatro videos de tres canales que explicaron cobros en Argentina. Se enlaza cada intervención por su identificador. Las fechas de los videos son exactas. Para comentarios, YouTube mostró antigüedades relativas. Se consigna la fecha de observación. Una pregunta prueba que alguien tiene una duda. Una respuesta del canal tampoco reemplaza el comprobante bancario.
+
+## Viajando con Ainhoa · tres fechas distintas
+
+| Evidencia y fecha | Hallazgo | Límite |
+|---|---|---|
+| [Autorreportado] 02/08/2026 · [inicio y calendario, 13:20](https://www.youtube.com/watch?v=r7s4jf7DA_Q&t=800s) | Abrieron el canal en junio de 2025, publicaron el primer video en agosto, llegaron a 4.000 horas en noviembre y a 1.000 suscriptores en enero de 2026. Para entonces llevaban unos 15 videos y empezaron a monetizar. | [El tercer video tuvo una tracción inusual, 6:19](https://www.youtube.com/watch?v=r7s4jf7DA_Q&t=379s). Canal de viajes en español. No representa la audiencia de un canal de software en inglés. |
+| [Autorreportado] 02/08/2026 · [umbral, 11:11](https://www.youtube.com/watch?v=r7s4jf7DA_Q&t=671s) y [residencia, 12:19](https://www.youtube.com/watch?v=r7s4jf7DA_Q&t=739s) | Dicen que tardaron cuatro meses en superar los USD 100. Declaran residencia en Argentina y Brasil y que eligieron cobrar en Argentina. | Doble residencia declarada sin verificar el domicilio fiscal. No surge la fecha del primer dólar devengado. |
+| [Cálculo propio] 14/12/2026 · [cronología](https://www.youtube.com/watch?v=r7s4jf7DA_Q&t=800s) y [tiempo hasta el umbral](https://www.youtube.com/watch?v=r7s4jf7DA_Q&t=671s) | Agosto → enero ≈ 5 meses entre primera publicación y monetización. Más ≈ 4 meses reportados hasta el umbral da ≈ 9 meses desde la publicación. | Diferencia de meses calendario, sin días exactos. Es una aproximación al umbral, no a la acreditación. |
+| [Autorreportado] 09/08/2026 · [primera cuenta, 7:47](https://www.youtube.com/watch?v=9GGTwgpF7c8&t=467s), [Banco Provincia, 8:52](https://www.youtube.com/watch?v=9GGTwgpF7c8&t=532s) y [liquidación, 11:24](https://www.youtube.com/watch?v=9GGTwgpF7c8&t=684s) | El canal atribuye al paso por el banco una diferencia de USD 30 entre USD 120 enviados y el equivalente a USD 90 recibidos en pesos. | No se verificaron el extracto ni el concepto. El relato es anterior al 15/09/2026. No usarlo como tarifa de Banco Provincia ni como criterio impositivo. |
+| [Cálculo propio] 14/12/2026 · [montos declarados, 11:59](https://www.youtube.com/watch?v=9GGTwgpF7c8&t=719s) | (120 − 90) / 120 = **25% del giro**. | Diferencia bruta del caso. No equivale a la retención de Google sobre regalías estadounidenses. |
+
+[Autorreportado] 02/08/2026 · [Descripción del primer video](https://www.youtube.com/watch?v=r7s4jf7DA_Q). Promocionan un seguro de viajes mediante código. No vi prueba de un patrocinio bancario. La [transcripción en 14:32](https://www.youtube.com/watch?v=r7s4jf7DA_Q&t=872s) da un total inconsistente con el promedio mensual que enuncian después. Excluí ese total y utilicé los montos del segundo video.
+
+## Qué se aprende de los comentarios
+
+| Hilo leído el 14/12/2026 | Testimonio o pregunta | Verificación y uso |
+|---|---|---|
+| [Autorreportado] [Comentario del canal](https://www.youtube.com/watch?v=9GGTwgpF7c8&lc=UgynozMlWfEkPQGpdhh4AaABAg) y [respuesta sobre Banco Nación](https://www.youtube.com/watch?v=9GGTwgpF7c8&lc=UgzMq8PcKkcWov-bUoV4AaABAg.AaMsjMP9YUIAaQhePEJ306) | Comparten un instructivo para Provincia. Ante otra pregunta dicen que habría que averiguar la comisión del Nación. | [Hipótesis] El primer cobro que documentan refiere a Provincia. No hay un segundo caso probado en Nación. Pedí el instructivo directamente a [COMEX de Provincia](https://www.bancoprovincia.com.ar/mvc/comercio_exterior/comex_transferencias). |
+| [Autorreportado] [Cheque e intermediario](https://www.youtube.com/watch?v=9GGTwgpF7c8&lc=Ugyj12eZoJLaM7asWCF4AaABAg) | Un comentarista declara pagos de USD 130–150 y 15% de comisión por recibir USDT de un tercero. | [Cálculo propio] Con 15% de esos importes, el costo sería USD 19,50–22,50 antes de cualquier otro cargo. Sin recibo ni prueba de cumplimiento. No lo usaría como circuito ni como rango de mercado. |
+| [Autorreportado] [Cuatro pedidos de PIN](https://www.youtube.com/watch?v=9GGTwgpF7c8&lc=UgwMxCsB85vmFEF_mX94AaABAg) | Una cuenta reporta que dejó de monetizar por no poder verificar la dirección. | [Hecho-oficial] [YouTube](https://support.google.com/youtube/answer/9914702) y [AdSense](https://support.google.com/adsense/answer/157667?hl=en) fijan cuatro meses desde la generación del PIN para verificar el domicilio cuando corresponde. Si pasan tres semanas desde el cuarto **reemplazo** sin recibirlo, Google indica usar el asistente. Cuatro solicitudes totales pueden ser menos de cuatro reemplazos. |
+| [Autorreportado] [Otra actividad y monotributo](https://www.youtube.com/watch?v=9GGTwgpF7c8&lc=UgynozMlWfEkPQGpdhh4AaABAg.A_Iyt0zWtjXA_JWsu6V6Ny) y [respuesta del canal](https://www.youtube.com/watch?v=9GGTwgpF7c8&lc=UgynozMlWfEkPQGpdhh4AaABAg.A_Iyt0zWtjXA_KOkyWDpDJ) | Quien ya tiene un comercio pregunta por el cambio de categoría. El canal sugiere evaluar la conveniencia. | [Hipótesis] No uses el importe que elegís retirar para medir el margen fiscal. Conciliá ingresos de las actividades y fechas de imputación con un contador. [Preguntas para llevar](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar). |
+| [Autorreportado] [Cuenta del cónyuge](https://www.youtube.com/watch?v=9GGTwgpF7c8&lc=UgyE1FW3ziTLmV8qe9Z4AaABAg) | Preguntan si se puede usar la cuenta bancaria del esposo. | [Hecho-oficial] [Google admite una cuenta de otra persona para wire](https://support.google.com/adsense/answer/6025222?hl=es-419) si los datos del beneficiario del perfil coinciden exactamente con los del titular bancario. [El banco debe estar en el país o región del perfil de pagos](https://support.google.com/youtube/answer/14728152?hl=en). Esto no autoriza a vender una cuenta de AdSense. |
+
+## Hot Toys y algo más · cheques y bancos en un mismo hilo
+
+[Autorreportado] [05/11/2025 · video, 0:31](https://www.youtube.com/watch?v=wPrzYCvbF_g&t=31s). El creador estima que cedía cerca de 20% para cobrar el cheque y dice que apareció la opción de billetera en su panel. Ver la opción no prueba que haya retirado por esa vía. En sus comentarios, leídos el 14/12/2026, aparecen tres experiencias distintas.
+
+| Participante y fuente | Qué afirma | Cómo interpretarlo |
+|---|---|---|
+| [Autorreportado] [Galicia](https://www.youtube.com/watch?v=wPrzYCvbF_g&lc=Ugz6VwrXjflTkgxE3hd4AaABAg) | Dice que recibió dos pagos en USD, que el trámite le tomó entre uno y casi dos días y que le pidieron el comprobante de AdSense. Menciona USD 10 hasta USD 500 y luego USD 15. | Sin detalle de la operación o del intermediario que debitó el cargo. No extrapolar como comisión vigente. |
+| [Autorreportado] [Macro](https://www.youtube.com/watch?v=wPrzYCvbF_g&lc=UgxbC7O9tP-yXRO8Bj54AaABAg.APF44xWb8DiAPJaHlr1Ywa) | Otro usuario dice que estaba esperando su primer giro desde un 24 de octubre. | El mensaje no demuestra ni rechazo ni recepción ni la duración total. |
+| [Autorreportado] [Santander](https://www.youtube.com/watch?v=wPrzYCvbF_g&lc=UgxbC7O9tP-yXRO8Bj54AaABAg.APF44xWb8DiAPJfKfU1JvM) y [otro lector que afirma costo cero](https://www.youtube.com/watch?v=wPrzYCvbF_g&lc=UgwmLmbqzGXX-lPTKlh4AaABAg) | Uno remite al contador y cita una comunicación anterior del BCRA. El otro generaliza que cobrar por banco no cuesta nada. | Son personas distintas. Un costo global de cero no surge de la [guía de Santander](https://ayuda.santander.com.ar/158BD6530B-1/article/M1K68S3XF7-que-comision-tiene-orden-pago-exterior/). Separá el cargo local del de corresponsales. |
+
+[Hecho-oficial] 14/12/2026 · [YouTube, procesamiento de pagos](https://support.google.com/youtube/answer/14728151?hl=es-la). Una transferencia bancaria internacional puede tardar hasta 15 días hábiles después de su inicio. Si no llega, consultá al banco conforme a la [guía de AdSense](https://support.google.com/adsense/answer/6025222?hl=es-419). Es el plazo operativo del emisor. [Hipótesis] Si puede vencer antes un plazo argentino, consultá a COMEX en cuanto aparezca el problema. [Cómputo cambiario](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md).
+
+## Anto Pittau · dos respuestas que conviene corregir
+
+[Autorreportado] [Video del 07/06/2024](https://www.youtube.com/watch?v=XvMLtBtQOYM) y comentarios leídos el 14/12/2026. Material histórico anterior a 2025, *posiblemente desactualizado*. La fecha exacta del video completa el [registro previo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/no-accedidos.md).
+
+- [Autorreportado] [Pregunta sobre vistas de EE. UU.](https://www.youtube.com/watch?v=XvMLtBtQOYM&lc=UgxI9JFxaDDcPfpcdY94AaABAg) y [respuesta de la creadora](https://www.youtube.com/watch?v=XvMLtBtQOYM&lc=UgxI9JFxaDDcPfpcdY94AaABAg.A5C9QYytQ2NA5CAUr4GZDP). Sugirió con dudas que le descontarían USD 3 sobre USD 100 provenientes de EE. UU. No mostró un formulario ni una liquidación que acreditara esa tasa.
+- [Cálculo propio] 14/12/2026 · En el ejemplo del lector, con USD 1.000 de ganancias totales, USD 100 de regalías YPP alcanzadas de fuente estadounidense, datos fiscales válidos y sin tratado, la [regla ilustrada por Google](https://support.google.com/youtube/answer/10391362?hl=es) da **USD 30** de retención, el 30% de 100 y el 3% del total. Argentina no figura en la [lista del IRS](https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z). Confirmá el encuadre individual con un contador.
+- [Autorreportado] [Otro lector](https://www.youtube.com/watch?v=XvMLtBtQOYM&lc=UgztaRdRGFUfgznFBeZ4AaABAg) veía 512 en Studio y cero en AdSense. La [respuesta](https://www.youtube.com/watch?v=XvMLtBtQOYM&lc=UgztaRdRGFUfgznFBeZ4AaABAg.ABqsb8bcYc9ABuzNEgpRhy) lo remite a después del día 20. No se pudo identificar moneda, período ni resultado del reclamo.
+- [Hecho-oficial] 14/12/2026 · El [calendario de YouTube](https://support.google.com/youtube/answer/14728151?hl=es-la) separa publicación del ingreso definitivo en AdSense entre el 7 y el 12, control de umbral el 20 y emisión del pago del 21 al 26 si corresponde. Para investigar una diferencia compará primero el mismo mes y la misma cuenta de pagos.
+
+## Correcciones con impacto en el cobro
+
+- [Autorreportado] 02 y 09/08/2026 · En el [primer video](https://www.youtube.com/watch?v=r7s4jf7DA_Q&t=699s) el canal dijo que el pago era automático e inmodificable. En el [siguiente](https://www.youtube.com/watch?v=9GGTwgpF7c8&t=57s) lo corrigió a partir de comentarios. [Hecho-oficial] 14/12/2026 · [Google permite subir el umbral predeterminado](https://support.google.com/adsense/answer/2490063?hl=es-419) y [configurar una retención temporal](https://support.google.com/adsense/answer/2489796?hl=es). Esto modifica el envío por Google. No define cuándo se percibe el ingreso en Argentina.
+- [Hecho-oficial] 14/12/2026 · La [tabla para YouTube](https://support.google.com/youtube/answer/14728152?hl=en) marca para Argentina cheque, giro internacional y Hyperwallet, sin EFT. [Autorreportado] 03/06/2026, actualización 27/07/2026 · En la [comunidad de AdSense](https://support.google.com/adsense/community-guide/438749115?hl=es&msgid=438892462) hubo reportes de que Hyperwallet dejó de figurar y luego reapareció para varios usuarios. No hay constancia de una baja general ni garantía de acceso individual.
+- [Hecho-oficial] 15/09/2026 · Si el cobro califica como exportación de servicios y se usa la excepción para personas humanas, el [BCRA, A 8481, punto 2.2.2.1](https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8481.pdf) exige cuenta local en moneda extranjera de titularidad del cliente y neutralidad fiscal. Prohíbe la comisión por esa operación y permite trasladar al costo cargos documentados de entidades del exterior. El relato de una liquidación en pesos y un cargo sobre un giro previo no contradice esta regla.
+
+**Decisión** [Hipótesis] 14/12/2026 · Probaría el giro a cuenta propia en USD una vez confirmado el encuadre. La evidencia más útil es el [comprobante que dicen haber presentado](https://www.youtube.com/watch?v=9GGTwgpF7c8&t=633s). El riesgo es confundir la aceptación del banco con un permiso para omitir facturas. Cambiaría el plan si COMEX rechaza el concepto o si el costo de los corresponsales documentado vuelve inviable el giro. Confirmalo con un contador y llevá [esta lista](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).

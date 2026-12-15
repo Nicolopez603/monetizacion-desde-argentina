@@ -1,0 +1,9 @@
+# KDP Community · cobrar regalías desde Argentina
+
+**[Autorreportado] 20/03/2026, leído el 14/12/2026.** En [una consulta de autores argentinos](https://www.kdpcommunity.com/s/question/0D5at00000gTPpUCAW/ayuda-argentinos-que-cuentas-usan-para-recibir-regalias-de-kdp-amazon?language=en_US), la persona explica que KDP rechazó sus datos bancarios aunque el proveedor de pagos le había enviado una constancia favorable. Probó varias alternativas y más tarde informó que los nuevos datos de Payoneer parecían funcionar. Otra persona describe un intermediario diferente y el peso del mantenimiento para ingresos bajos. Sin importe, fecha de giro, impuestos ni extracto de acreditación verificable.
+
+**[Autorreportado] 25–26/11/2024, posiblemente desactualizado.** [Otro hilo de Argentina](https://www.kdpcommunity.com/s/question/0D5at000008cpo8CAA/c%C3%B3mo-cobrar-regalias-desde-argentina?language=es) recomienda cargar los datos de recepción de Payoneer. Las versiones traducidas del mismo hilo conservan el mismo ID y cuentan como un solo testimonio.
+
+**[Hecho-oficial] 14/12/2026.** [Proveedores participantes de KDP](https://kdp.amazon.com/en_US/help/topic/G6GLVRHVQZY4V4FX) incluye Payoneer. Las [preguntas de elegibilidad](https://kdp.amazon.com/en_US/help/topic/GD9NN4LS8ZDU8XZ7) distinguen quién puede usar una cuenta emitida por una empresa de pagos y quién debe utilizar un banco de depósito. Identificar mal al emisor no prueba elegibilidad.
+
+**[Hipótesis] 14/12/2026.** Control reproducible para autores. Determinar qué método acepta la cuenta, moneda y tienda que debe las regalías. Antes de cambiar datos, exportar comprobantes de pagos pendientes y verificar titularidad y estado de validación con KDP. No declarar una dirección de residencia ajena ni usar una cuenta prestada. [Economía del canal](../decisiones/mercados-digitales.md) · [banco](../decisiones/comex-plataformas.md).

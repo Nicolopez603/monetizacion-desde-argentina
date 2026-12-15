@@ -1,0 +1,12 @@
+# Comunidad de instructores de Udemy · cursos y transferencias
+
+**Revisión del 14/12/2026.** En el mismo foro hay mensajes de la plataforma y declaraciones de instructores. Una cifra de ingresos, una notificación de venta y una orden de transferencia describen eventos distintos.
+
+| Fecha y enlace | Tipo y hallazgo | Límite |
+|---|---|---|
+| [25/07/2025](https://community.udemy.com/en/discussion/160876/important-update-on-monthly-instructor-payouts) y [20/02/2026](https://community.udemy.com/en/discussion/comment/170864) | [Hecho-oficial] Desde septiembre de 2025, el mínimo mensual es USD 25 de saldo de pago del instructor. El equipo aclaró que se acumula y se programa el ciclo siguiente al alcanzar el mínimo. | El anuncio de intento de pago anual por debajo del mínimo se refiere a diciembre de 2025. No extrapolarlo sin una regla del período. |
+| [25/08/2025, actualizado el 07/11/2025](https://community.udemy.com/es/discussion/161161/noticias-emocionantes-ya-estan-disponibles-los-pagos-mediante-transferencia-bancaria-internacional) | [Hecho-oficial] El equipo explicó la incorporación del giro en USD de Tipalti para instructores habilitados. | Acceso condicionado al perfil. La [matriz de Tipalti](https://help.tipalti.com/hc/en-us/articles/31314361313815-Payment-methods-coverage-US-ROW) separa giro internacional y pago local. |
+| [09/09/2025](https://community.udemy.com/en/discussion/161327/how-i-got-my-first-sale-after-launching-my-course/p1) | [Autorreportado] Questionaire001 dice haber recibido la primera notificación de venta a los pocos días de promocionar un curso específico, modificar título, descripción y muestra y compartir un descuento con su red. | No indica importe, país de compra ni fecha de acreditación. La audiencia inicial era propia. No hay evidencia para prometer el mismo plazo en otro tema. |
+| [Discusión sobre giro internacional, consulta 14/12/2026](https://community.udemy.com/en/discussion/161157/exciting-news-global-wire-transfer-payouts-are-here/p1) | [Autorreportado] Un instructor residente en Alemania informa USD 14 de costo. Otra persona también declara USD 14. | Casos del mismo hilo. El equipo de Udemy advierte que los costos dependen del banco, moneda y lugar. No es una tarifa confirmada para Argentina. |
+
+**[Hipótesis] 14/12/2026.** Antes de grabar un curso completo, contrastar el interés por el tema con una muestra pública y examinar los datos de giro que ofrece el perfil. [Alternativas para creadores](../decisiones/ingresos-de-creadores.md).

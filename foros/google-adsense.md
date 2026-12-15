@@ -1,0 +1,17 @@
+# Comunidad de Google AdSense · Argentina y los problemas con Hyperwallet
+
+**Consulta 14/12/2026.** [Hecho-oficial] La [tabla de Google](https://support.google.com/youtube/answer/1714397) lista Hyperwallet para Argentina en AdSense y YouTube. Las [instrucciones oficiales](https://support.google.com/adsense/answer/15292512) distinguen entre seleccionar el medio, activar el perfil y retirar a destino. La comunidad aporta observaciones sobre la diferencia entre disponibilidad en el país y disponibilidad en una cuenta.
+
+| Cuándo | Evidencia | Qué se puede concluir |
+|---|---|---|
+| 03/06 y 01/07/2026 | [Autorreportado] [Guía de la comunidad](https://support.google.com/adsense/community-guide/438749115?hl=es&msgid=454312097). Un Experto de Producto voluntario reunió reportes de ausencia del selector en Argentina y, posteriormente, China. | No constituye aviso oficial de una baja general. El voluntario aclara que no es empleado de Google. |
+| 11/07/2026 | [Autorreportado] [Creador de YouTube en Argentina](https://support.google.com/adsense/thread/449952373/no-puedo-seleccionar-hyperwallet-como-metodo-de-pago?hl=es-419). Declaró haber alcanzado el mínimo y solo ver transferencia y cheque. | Un saldo suficiente no demuestra que el medio esté habilitado. El hilo derivó a la guía anterior, por lo que se evita sumar audiencias. |
+| 24, 26 y 27/07/2026 | [Autorreportado] En [dos respuestas y la actualización de la guía](https://support.google.com/adsense/community-guide/438749115?hl=es&msgid=454312097) reapareció la opción para algunos perfiles. | No indica tasa de recuperación ni prueba transferencia alguna. |
+| 17/09/2026 | [Autorreportado] En la [misma conversación](https://support.google.com/adsense/community-guide/438749115?hl=es&msgid=454312097), un usuario argentino de YouTube ya pudo agregar el método, pero no acceder al retiro. | El experto indicó revisar el portal del producto. No consta resultado posterior. |
+
+## Qué comprobar antes del próximo giro
+
+1. **[Hecho-oficial] 14/12/2026.** En [Pagos de Google](https://support.google.com/adsense/answer/15292512), configurar una **cuenta Hyperwallet nueva** para el medio. Guardar el identificador del beneficiario y completar la activación. Tener PayPal o una cuenta Hyperwallet anterior no reemplaza esa alta.
+2. **[Hecho-oficial] 14/12/2026.** Entrar desde la [guía de Google](https://support.google.com/adsense/answer/15292512) al portal de [AdSense web](https://adsense.payouts.hyperwallet.com/) o al de [AdSense para YouTube](https://youtube.payouts.hyperwallet.com/) según el producto y usar el correo configurado. Verificar alertas y el mínimo por cuenta. Si falta el correo de activación se puede pedir otro desde el portal correspondiente.
+3. **[Hecho-oficial] 14/12/2026.** [Google](https://support.google.com/adsense/answer/15292512) señala que el saldo puede demorar uno o dos días hábiles en estar disponible dentro de Hyperwallet. Después se agrega un medio de retiro. Google no permite una devolución voluntaria desde Hyperwallet a AdSense.
+4. **[Hipótesis] 14/12/2026.** Verificar antes del corte la moneda de destino, los cargos y el comprobante que informa el retiro. Si la vía no aparece, evaluar con el banco el [giro directo](reddit-askargentina.md). Para quienes quieren USD en Argentina, una [experiencia de ingreso en ARS](forobeta.md) no prueba que esa misma ruta admita dólares. Confirmalo con un contador y con el banco. [Cuestionario](../argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
