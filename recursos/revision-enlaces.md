@@ -1,8 +1,24 @@
 # Registro de enlaces de la auditoría
 
-**14/12/2026.** Índice de 835 destinos externos distintos citados por el contenido principal. Se conserva el enlace exacto, incluso cuando solo cambia el idioma, ancla o página. Las cifras no equivalen a fuentes independientes ni a comprobaciones HTTP individuales. La clasificación agrupa por procedencia. Las etiquetas del pasaje enlazado establecen qué afirmación respalda cada fuente, su antigüedad, si fue accesible y si es un testimonio.
+**14/12/2026.** Índice de 846 destinos externos distintos citados por el contenido principal. Se conserva el enlace exacto, incluso cuando solo cambia el idioma, ancla o página. Las cifras no equivalen a fuentes independientes ni a comprobaciones HTTP individuales. La clasificación agrupa por procedencia. Las etiquetas del pasaje enlazado establecen qué afirmación respalda cada fuente, su antigüedad, si fue accesible y si es un testimonio.
 
 En las fichas transcritas desde un directorio se verificó la vista agregada, salvo indicación expresa de visita individual. Una página comercial acredita las condiciones que publica el proveedor. No prueba por sí sola el ingreso de fondos. Ver [método](../AGENTS.md), [mapa de comunidades](../fuentes/mapa-comunidades.md) y [límites de comprobación](../pendientes.md).
+
+## Herramientas y revisión inicial · 11
+
+| Referencia | Alcance · 14/12/2026 | Ver en la guía |
+|---|---|---|
+| [code.claude.com/docs/en/mcp](https://code.claude.com/docs/en/mcp) | Documentación del proveedor o del protocolo | [Capítulo](../ia/README.md) |
+| [developers.openai.com/codex/mcp/](https://developers.openai.com/codex/mcp/) | Documentación del proveedor o del protocolo | [Capítulo](../ia/README.md) |
+| [help.openai.com/en/articles/8554397-creating-a-gpt](https://help.openai.com/en/articles/8554397-creating-a-gpt) | Documentación del proveedor o del protocolo | [Capítulo](../ia/README.md) |
+| [modelcontextprotocol.io/specification/latest/basic/transports](https://modelcontextprotocol.io/specification/latest/basic/transports) | Documentación del proveedor o del protocolo | [Capítulo](../ia/README.md) |
+| [nicolopez603.github.io/monetizacion-desde-argentina/](https://nicolopez603.github.io/monetizacion-desde-argentina/) | Herramienta del proyecto | [Capítulo](../README.md) |
+| [nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html) | Herramienta del proyecto | [Capítulo](../README.md) |
+| [nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#cobros](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#cobros) | Herramienta del proyecto | [Capítulo](../README.md) |
+| [nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#meta](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#meta) | Herramienta del proyecto | [Capítulo](../README.md) |
+| [nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#youtube](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#youtube) | Herramienta del proyecto | [Capítulo](../README.md) |
+| [support.google.com/youtube/answer/1311392?hl=es-419](https://support.google.com/youtube/answer/1311392?hl=es-419) | Reglas de monetización | [Capítulo](../recursos/revisiones/2026-12-14.md) |
+| [support.google.com/youtube/thread/481199394/november-earnings-of-1-600-not-transferred-to-adsense-after-ypp-suspension?hl=en-BD](https://support.google.com/youtube/thread/481199394/november-earnings-of-1-600-not-transferred-to-adsense-after-ypp-suspension?hl=en-BD) | Testimonio sin verificar | [Capítulo](../recursos/revisiones/2026-12-14.md) |
 
 ## Asistentes y licencias · 9
 

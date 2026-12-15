@@ -2,6 +2,17 @@
 
 **Revisión del 14/12/2026.** La guía es de acceso abierto. Cada servicio puede tener sus propios límites. Los archivos funcionan como material de consulta. Una copia descargada no se actualiza automáticamente.
 
+## Elegí el método según el asistente
+
+- **Chat o proyecto.** En el [selector de consultas](https://nicolopez603.github.io/monetizacion-desde-argentina/) elegí asistente, tema y ejemplo. El TXT se genera localmente. Pegá la pregunta y adjuntá el archivo cuando el cliente no pueda leer el enlace. La página no inicia sesiones ni manda consultas.
+- **GPT propio.** En el editor, separá las instrucciones de comportamiento de los documentos de conocimiento. Pegá [las instrucciones](instrucciones.txt) y cargá el TXT temático en Conocimiento. Probar primero en vista previa. [Crear un GPT, sección Knowledge](https://help.openai.com/en/articles/8554397-creating-a-gpt).
+- **Claude Code, Codex y otros clientes locales.** El [servidor de consulta](mcp/uso.txt) ofrece `buscar_guia` y `leer_capitulo`. Requiere un cliente con transporte MCP local por stdio y una copia del repo. [Documentación de Claude Code](https://code.claude.com/docs/en/mcp) · [Codex](https://developers.openai.com/codex/mcp/) · [Transporte MCP](https://modelcontextprotocol.io/specification/latest/basic/transports). El cliente puede enviar fragmentos al proveedor del modelo. Si sólo acepta una dirección HTTPS, usá los TXT en ese cliente.
+- **Comparar un escenario.** Las [calculadoras](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html) preparan un resumen que se puede revisar antes de copiar. Usá cifras ficticias.
+
+### Ejemplo para un agente con las herramientas conectadas
+
+> Buscá con buscar_guia «¿Cómo facturo lo que cobro por Paddle?». Abrí la primera coincidencia de decisiones con leer_capitulo. Identificá versión, contraparte y tipo de operación. Explicá qué falta probar, enlazá las fuentes y distinguí lo leído en disco de una verificación en vivo.
+
 ## Primera consulta en cualquier chat
 
 1. [Abrí el TXT breve](inicio.txt) y usá el botón de descarga del archivo en GitHub. Si el navegador muestra el texto, podés copiarlo.

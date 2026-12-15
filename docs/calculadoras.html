@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="es-AR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Calculadoras de ingresos · Monetización desde Argentina</title>
+<style>
+:root{--p:#fcfbf5;--ink:#163f37;--dk:#083e38;--sub:#4b665e;--line:#d8e0d7;--accent:#c8efa7;--m:#eaf1e8;--orange:#f5c279}
+*{box-sizing:border-box} body{background:var(--p);color:var(--ink);margin:0;font:16px/1.52 system-ui,sans-serif;font-variant-numeric:tabular-nums} header,main,footer{max-width:1180px;margin:auto;padding:0 30px}
+header,.brand,nav,.row,.head,.buttons{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.row,.head{justify-content:space-between}header{padding-top:22px;padding-bottom:22px;border-bottom:1px solid var(--line)}.brand{font-size:15px;font-weight:680;line-height:1.25;gap:10px}.brand span{display:block;font-size:12px;color:var(--sub);font-weight:500}.brand svg{width:38px}
+a,button{color:#155b4d;text-underline-offset:3px}button,input,select,textarea{font:inherit}button,nav a{padding:9px 15px;background:#fff;cursor:pointer;text-decoration:none;border:1px solid #bccfc6;border-radius:9px;line-height:1.4;font-size:14px;font-weight:600}button:hover,nav a:hover{background:#e6efe4}nav a[aria-current],button.primary{background:var(--dk);color:white;border-color:var(--dk)}button.primary:hover{background:#196356}button:disabled{opacity:.55;cursor:default}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #bf7928;outline-offset:3px}
+.tag,small{font-size:12px;color:var(--sub)}.tag{font:600 11px/1.4 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}
+h1,h2,h3,p{margin:0}h1,h2,.big{font-family:Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.03em}h1{font-size:clamp(35px,4.4vw,58px);margin:30px 0 9px}h2{font-size:28px}h3{font-size:16px}.lead{color:var(--sub);max-width:850px}nav{gap:8px;margin:23px 0 16px}
+.grid{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);gap:18px;align-items:start}.card{border:1px solid var(--line);background:white;border-radius:16px;min-width:0;padding:24px}.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;margin-top:18px}.wide{grid-column:1/-1}label{display:block;font-size:13px;font-weight:610;color:#36574f}input,select,textarea{display:block;width:100%;padding:10px 11px;border:1px solid #b7cbbf;background:#fcfdf9;font-weight:520;line-height:1.3;color:var(--ink);margin-top:5px;font-size:16px;border-radius:7px;min-height:44px}input:invalid{border-color:#b73324;background:#fff2ea}input[type=checkbox]{display:inline-block;min-height:auto;width:18px;height:18px;vertical-align:middle;margin:0 6px 1px 0;accent-color:var(--dk)}
+details{margin-top:16px;border-top:1px solid var(--line);padding-top:15px}summary{cursor:pointer;font-size:14px;font-weight:650}.caption,.fine{font-size:13px;color:var(--sub);line-height:1.55;margin-top:12px}.fine{padding:11px 13px;border-radius:8px;background:var(--m)}.warn{background:#fff0d8;color:#693b0f}.mini{padding:5px 9px;font-size:13px;background:transparent}
+.result{background:var(--dk);padding:28px;color:#fff;border:0}.result .tag,.result small{color:#c6e5d7}.big{font-size:clamp(36px,4.6vw,59px);margin:10px 0;color:var(--accent);overflow-wrap:anywhere}.result .row{padding:10px 0;gap:5px 10px;border-bottom:1px solid #38635c;font-size:14px}.row strong{font-weight:610}.status{color:var(--orange);margin-top:15px;font-size:14px}.rail{display:flex;overflow:hidden;background:#436962;height:12px;border-radius:8px;margin:18px 0 8px}.rail i{display:block}.rail i:first-child{background:var(--accent)}.rail i:nth-child(2){background:var(--orange)}.rail i:last-child{background:#9ebdb7}.legend{font-size:12px;color:#dcece6;margin-bottom:14px}.buttons{margin-top:14px;gap:10px}.buttons small{flex:1 1 190px}.section{margin-top:22px}.scroll{overflow:auto;margin-top:16px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px}th,td{text-align:right;padding:12px 10px;border-bottom:1px solid var(--line)}th{color:var(--sub);font-weight:630;font-size:13px;background:#f7f8f4}th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:white}tr.active td{background:#e1efdf}.route{border:0;background:none;padding:3px 2px;text-decoration:underline;text-underline-offset:3px}.section p{margin-top:9px;color:var(--sub);font-size:14px}.section li{margin-top:9px}.section ul{padding-left:20px}#share{font-size:14px;width:100%;min-height:220px}footer{padding-top:22px;padding-bottom:30px;color:var(--sub);font-size:13px}footer a{margin-right:12px} [hidden]{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:1fr}header,main,footer{padding-left:17px;padding-right:17px}.card{padding:19px}.big{font-size:clamp(32px,8vw,54px)}header{padding-top:14px;padding-bottom:14px}.lead{font-size:15px}.columns{gap:12px}nav{gap:6px}nav a{padding:9px;font-size:13px}#output{scroll-margin-top:12px}th,td{padding:10px 7px;font-size:13px}.route{font-size:13px}td:first-child{white-space:normal;min-width:133px;max-width:140px}.section{margin-top:14px}}
+@media(max-width:425px){.card{padding:15px}h2{font-size:25px}header .tag{font-size:10px}nav a{padding:8px 7px}label{font-size:12px}}
+@media print{header,nav,button:not(.route),.buttons,#share,footer{display:none!important}body{background:white}.result{background:white;color:#14382e;border:1px solid var(--line)}.big,.result .tag,.result small,.status,.legend{color:#14382e}.grid{display:block}.card{break-inside:avoid;margin-top:14px}.scroll{overflow:visible}table,th,td,.route{font-size:10px;padding:6px 3px;white-space:normal}th:first-child,td:first-child{position:static}main{padding:0}}
+</style></head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#083e38"/><path d="M9 29V19h5v10m4 0V13h5v16m4 0V8h5v21" fill="#c8efa7"/><circle cx="11.5" cy="11.5" r="3" fill="#f5c279"/></svg><div>Monetización<span>Desde Argentina</span></div></div><div class="buttons" style="margin-top:0"><span class="tag">USD · 14 dic 2026</span><a href="index.html">Consultar con IA ↗</a></div></header>
+<main>
+<h1 id="title"></h1><p class="lead" id="lead"></p>
+<nav aria-label="Calculadoras"><a href="#cobros">Cobros</a><a href="#meta">Meta mensual</a><a href="#youtube">YouTube</a></nav>
+<div class="grid">
+<section class="card">
+<div class="head"><h2 id="subtitle">Tu escenario</h2><button id="reset" class="mini" type="button">Restablecer</button></div>
+<div id="sale">
+<div class="columns">
+<label class="wide">Canal de venta<select id="provider"></select></label>
+<label>Precio por venta · USD<input type="number" id="price" min="0.01" max="50000" step=".01" required value="29"></label>
+<label id="volumeLabel">Ventas del mes<input type="number" id="volume" min="0" max="100000" step="1" required value="4"></label>
+<label id="targetLabel" hidden>Objetivo neto · USD<input type="number" id="target" min="0" max="100000000" step=".01" required value="1000"></label>
+<label>Costo por venta · USD<input type="number" id="unit" min="0" max="50000" step=".01" required value="0"></label>
+<label>Gastos del mes · USD<input type="number" id="monthly" min="0" max="10000000" step=".01" required value="0"></label>
+</div>
+<p class="caption">Usá los costos de entrega y operación. Cargá las comisiones por separado. Un solo retiro sobre el saldo disponible del mes.</p>
+<details id="fees"><summary id="feeTitle">Ajustar las comisiones</summary>
+<div class="columns">
+<label>Venta · %<input type="number" id="pct" required min="0" max="100" step=".01"></label>
+<label>Fijo por venta · USD<input type="number" id="fixed" required min="0" max="50000" step=".01"></label>
+<label>Retiro · %<input type="number" id="wirePct" required min="0" max="100" step=".01"></label>
+<label>Fijo por retiro · USD<input type="number" id="wire" required min="0" max="50000" step=".01"></label>
+<label class="wide">Mínimo de saldo · USD<input type="number" id="threshold" required min="0" max="500000" step=".01"></label>
+<label class="wide"><input type="checkbox" id="strict">Exigir saldo mayor al mínimo</label>
+<label class="wide" id="dodoLine"><input type="checkbox" id="extra">Sumar USD 5 si el saldo es menor a USD 1.000</label>
+<label class="wide" id="freeLine"><input type="checkbox" id="free">Incluir esta ruta incluso con todas las tarifas en cero</label>
+<label class="wide" id="gumLine"><input type="checkbox" id="tier">Restar 5 puntos porcentuales a las ventas posteriores a USD 20.000 en el mes</label>
+</div>
+<button type="button" id="restore" class="mini" style="margin-top:12px">Volver a la tarifa inicial del canal</button>
+</details>
+<p id="hint" class="fine"></p>
+</div>
+<div id="video" hidden>
+<div class="columns">
+<label>Vistas de EE. UU.<input id="us" type="number" required min="0" max="1000000000" step="1" value="50000"></label>
+<label>RPM de EE. UU. · USD<input id="rpmUs" type="number" required min="0" max="10000" step=".01" value="4.50"></label>
+<label>Vistas del resto<input id="other" type="number" required min="0" max="1000000000" step="1" value="50000"></label>
+<label>RPM del resto · USD<input id="rpmOther" type="number" required min="0" max="10000" step=".01" value="1"></label>
+<label class="wide">Retención a simular<select id="tax"><option value="local">Sobre los ingresos gravables de EE. UU.</option><option value="world">Sobre el total mundial</option><option value="none">Sin descuento adicional o ya aplicado</option></select></label>
+<label id="rateLine">Tasa aplicada · %<input id="rate" type="number" required min="0" max="100" step=".01" value="30"></label>
+<label>Producción · USD<input id="production" type="number" required min="0" max="10000000" step=".01" value="0"></label>
+</div>
+<p class="fine" id="ytNote"></p>
+<p class="caption">Usá ingresos por mil vistas del mismo período y formato, ya descontada la parte de YouTube. Para Shorts, usá vistas interesadas. Verificá los ingresos finalizados. Ajustes, retenciones de pago y umbrales pueden modificar el importe o demorar la acreditación. Si el RPM ya descuenta la retención, elegí la tercera opción.</p>
+</div>
+</section>
+<div><section class="card result" aria-live="polite" aria-atomic="true" id="output"></section>
+<div class="buttons"><button type="button" id="copy" class="primary">Preparar consulta para IA</button><small>Revisá los importes antes de compartir. Todo se calcula en este dispositivo.</small></div>
+<div id="shareBox" hidden><label for="share">Consulta editable</label><textarea id="share"></textarea><div class="buttons"><button type="button" id="send">Copiar texto</button><small role="status" id="message"></small></div></div>
+</div></div>
+<section id="comparison" class="card section"><h2 id="compareTitle">Compará las alternativas</h2><p>Elegí un canal en la tabla para ver su desglose y ajustar sus tarifas. Los cambios de cada canal se conservan mientras la página siga abierta.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Resultados de los canales de cobro"><table><thead id="thead"></thead><tbody id="routes"></tbody></table></div>
+<p>Importes en USD equivalentes antes de conversión. «En espera» conserva el saldo y no cobra el giro. El resultado del mes descuenta costos de lo girado, aunque el saldo siga pendiente. En Gumroad se compara el equivalente previo a conversión y a los cargos de retiro que no se hayan ingresado. ¹ Gumroad aplica un segundo tramo de comisión. «ajustado» identifica cambios manuales.</p>
+<p>Comparación con ventas independientes del mismo importe, sin saldo anterior, reservas, devoluciones, impuestos indirectos, costos cambiarios ni corresponsales. Se supone que el saldo está liberado al corte. El acceso y los plazos reales dependen del país, producto, contrato y aprobación.</p>
+</section>
+<section class="card section">
+<h2>Alcance y fuentes</h2><p><b>[Cálculo propio] · 14/12/2026.</b> Ejemplos para comparar escenarios. No determinan la Factura E, el plazo cambiario, el tratamiento tributario ni la fecha de acreditación. Consultá al contador y a Comercio Exterior del banco.</p>
+<details id="saleSources"><summary>Cómo se calcula el cobro y la meta</summary>
+<p>Venta bruta = precio × cantidad. Comisión = venta bruta × tasa + fijo por operación × cantidad. Saldo = venta bruta − comisión. Si se cumple el mínimo y queda un importe positivo, giro = saldo × (1 − tasa de retiro) − costos fijos del retiro. Resultado de caja = giro − costo por venta × cantidad − gastos mensuales.</p>
+<p>El objetivo busca la primera cantidad entera, entre 1 y 100.000 ventas, que permite girar fondos y cubrir el objetivo después de los costos. Con meta cero se busca cubrir gastos. Se redondea la comisión conjunta al centavo para cada tramo y luego se redondea el cargo del retiro. Los proveedores pueden redondear cada operación por separado.</p>
+<ul>
+<li><b>Paddle.</b> Checkout con tarjeta o Invoicing por transferencia. El ejemplo requiere más de USD 100 de saldo y un giro SWIFT de USD 15. <a href="https://www.paddle.com/legal/terms">Contrato, secciones 3 y 7</a> · <a href="https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts">Giros</a>.</li>
+<li><b>Polar Starter.</b> Se modela el extremo alto del primer retiro. La tasa del cobro se aplica sobre el total con impuestos y las tarjetas emitidas fuera de EE. UU. suman 1,5 puntos. El ejemplo usa una tarjeta estadounidense y venta sin impuesto adicional. Tasa de 0,25% más 1,25% internacional, USD 0,25 más USD 2 por actividad si no hubo otro retiro en los 30 días previos. El mínimo de USD 10 se infiere de otras monedas. Ajustá la tasa según el panel. <a href="https://polar.sh/docs/merchant-of-record/fees">Tarifas</a> · <a href="https://polar.sh/docs/features/finance/payouts">Retiros</a> · <a href="https://polar.sh/docs/features/finance/accounts">Cuenta local</a>.</li>
+<li><b>Dodo.</b> Una tarjeta estadounidense y giro SWIFT en USD para entidad fuera de EE. UU. El modelo parte de USD 25 por giro. Si también aplica el cargo por monto bajo, activalo en las tarifas. <a href="https://dodopayments.com/pricing">Detalle comercial</a> · <a href="https://docs.dodopayments.com/features/payouts/payout-structure">Umbrales</a>.</li>
+<li><b>Gumroad.</b> Venta directa con tarjeta o Discover. El tramo directo suma 10% y USD 0,50 más 2,9% y USD 0,30 de procesamiento. La rebaja se aplica a ventas nuevas una vez alcanzados USD 20.000 en el mes. Argentina figura con pago en ARS. Verificá en el panel el mínimo general de USD 100 frente al mínimo local publicado. Se desconoce el costo de conversión. <a href="https://gumroad.com/help/article/66-gumroads-fees">Tarifas</a> · <a href="https://gumroad.com/help/article/13-getting-paid">Cobros</a>.</li>
+</ul></details>
+<details id="videoSources"><summary>Cómo se calcula YouTube</summary>
+<p>Ingreso de cada región = vistas × RPM / 1.000. El RPM combinado pondera las vistas. La retención se aplica una sola vez a la base elegida. La opción estadounidense supone que toda la porción de EE. UU. está alcanzada. Las tasas de ejemplo corresponden a escenarios diferentes para una persona humana. Verificá los datos del perfil y la tasa aprobada. <a href="https://support.google.com/youtube/answer/9314357?hl=es-419">Google, RPM</a> · <a href="https://support.google.com/youtube/answer/10391362?hl=es">Retenciones</a>.</p>
+</details>
+</section>
+</main>
+<footer>Monetización desde Argentina · <a href="index.html">Guía para asistentes de IA</a> Referencia independiente · Cálculos locales, sin cuentas ni seguimiento.</footer>
+<script>
+'use strict';
+// Importes en centavos de USD y porcentajes en puntos básicos.
+// Cada escenario supone una sola cuenta y un ciclo sin saldo inicial.
+function plan(name,pct,fixed,wirePct,wire,threshold,strict,note,options={}){
+  return {name,pct,fixed,wirePct,wire,threshold,strict,note,extra:false,tier:false,...options}
+}
+const plans={
+  checkout:plan('Paddle Checkout',500,50,0,1500,10000,true,'Tarjeta estadounidense. SWIFT en USD. Verificá que el producto y la cuenta bancaria estén admitidos.'),
+  invoice:plan('Paddle Invoicing',350,0,0,1500,10000,true,'Solo para facturas de Paddle pagadas por transferencia. Si se usa Checkout, cambiá el canal. Giro SWIFT en USD.'),
+  polar:plan('Polar Starter',500,50,150,225,1000,false,'Tarjeta de EE. UU. y primer retiro. Se usa el extremo alto del rango internacional. Confirmá la tasa aplicable. La cuenta local requiere moneda local.'),
+  dodo:plan('Dodo · pago único',400,40,0,2500,10000,false,'Tarjeta de EE. UU. y SWIFT en USD. Se excluye el adicional de USD 5 por monto bajo salvo que lo actives.',{dodo:true}),
+  recurring:plan('Dodo · suscripción',450,40,0,2500,10000,false,'Tarjeta de EE. UU. con adicional de suscripción y SWIFT en USD. Activá el cargo de USD 5 si corresponde.',{dodo:true}),
+  gumroad:plan('Gumroad directo',1290,80,0,0,10000,false,'Argentina recibe ARS. Se estima el valor en USD antes de conversión, sin cotizar el retiro. Verificá el mínimo en el panel.',{tier:true}),
+  discover:plan('Gumroad Discover',3000,0,0,0,10000,false,'Ventas del catálogo con procesamiento incluido. Equivalente previo a conversión a ARS. Sin cotización de retiro. Confirmá el mínimo.',{}),
+  own:plan('Otra ruta',0,0,0,0,0,false,'Ingresá las tarifas de la ruta a comparar, por ejemplo un acuerdo B2B por transferencia. Cero es un supuesto editable.',{custom:true})
+};
+const moneyFormat = new Intl.NumberFormat('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const qtyFormat = new Intl.NumberFormat('es-AR');
+const cash=v=>moneyFormat.format(v/100);
+const usd=v=>'USD '+cash(v);
+const num=v=>qtyFormat.format(v);
+const percent=v=>num(v/100)+'%';
+const charge=(amount,basis)=>Math.floor(amount/10000)*basis+Math.floor(((amount%10000)*basis+5000)/10000);
+
+function sale(n,p,c){
+  const gross=n*c.price;
+  const lower=p.tier?Math.max(0,n-Math.ceil(2000000/c.price)):0;
+  const commission=charge(gross-lower*c.price,p.pct)+charge(lower*c.price,Math.max(0,p.pct-500))+p.fixed*n;
+  const balance=gross-commission;
+  const enough=balance>0&&(p.strict?balance>p.threshold:balance>=p.threshold);
+  const possibleFee=charge(Math.max(0,balance),p.wirePct)+p.wire+(p.extra&&balance<100000?500:0);
+  const paid=enough&&balance>possibleFee;
+  const wireFee=paid?possibleFee:0;
+  const payout=paid?balance-wireFee:0;
+  const costs=n*c.unit+c.monthly;
+  return {n,gross,commission,balance,enough,paid,wireFee,payout,costs,profit:payout-costs,lower}
+}
+// Verificación entera para contemplar saltos de tarifas y redondeos sin asumir una función continua.
+function goal(p,c){
+  if(c.price<c.unit||p.wirePct===10000)return null;
+  const margin=c.price-c.unit;
+  if(!margin&&c.target+c.monthly>0)return null;
+  const floor=Math.max(1,margin?Math.ceil((c.target+c.monthly)/margin):1,Math.ceil(p.threshold/c.price));
+  for(let n=floor;n<=100000;n++){
+    const r=sale(n,p,c);
+    if(r.paid&&r.profit>=c.target)return r;
+  }
+  return null
+}
+function youtube(y){
+  const us=Math.round(y.us*y.rpmUs/1000),other=Math.round(y.other*y.rpmOther/1000);
+  const gross=us+other,views=y.us+y.other;
+  const base=y.tax==='local'?us:y.tax==='world'?gross:0;
+  const withheld=charge(base,y.rate);
+  return {us,other,gross,views,base,withheld,after:gross-withheld,profit:gross-withheld-y.production,
+    rpm:views?Math.round(gross*1000/views):null}
+}
+const $=id=>document.getElementById(id);
+const fieldKeys=['pct','fixed','wirePct','wire','threshold'];
+const copyPlan=p=>({...p});
+let saved={},mode,brief='';
+const allPlans=Object.keys(plans);
+$('provider').innerHTML=allPlans.map(id=>'<option value="'+id+'">'+plans[id].name+'</option>').join('');
+function loadPlan(){
+  const key=$('provider').value,p=saved[key]||plans[key];
+  fieldKeys.forEach(k=>$(k).value=p[k]/100);
+  $('strict').checked=p.strict;$('tier').checked=p.tier;$('extra').checked=p.extra;
+  $('dodoLine').hidden=!p.dodo;$('gumLine').hidden=key!=='gumroad';
+  $('fees').open=key==='own';$('freeLine').hidden=key!=='own';
+  $('hint').textContent=p.note;
+}
+function getNumber(k,scale=100){
+  const field=$(k);
+  if(!field.validity.valid||field.value===''||!Number.isFinite(field.valueAsNumber)){
+    if(fieldKeys.includes(k))$('fees').open=true;
+    const title=field.parentElement.firstChild.textContent;
+    throw new Error('Revisá «'+title+'». Ingresá un valor de '+num(Number(field.min))+' a '+num(Number(field.max))+(scale===1?' sin decimales.':' con hasta dos decimales.'))
+  }
+  return Math.round(field.valueAsNumber*scale)
+}
+function readPlan(key){
+  const p=copyPlan(plans[key]);
+  fieldKeys.forEach(k=>p[k]=getNumber(k));
+  for(const k of ['strict','extra','tier'])p[k]=$(k).checked;
+  if(p.tier&&p.pct<500){$('fees').open=true;throw new Error('Para una comisión menor al 5%, desactivá la rebaja progresiva de Gumroad.')}
+  p.changed=fieldKeys.concat(['strict','extra','tier']).some(k=>p[k]!==plans[key][k]);
+  saved[key]=p;
+  return p
+}
+function rows(data){
+  return data.map(([k,v])=>'<div class="row"><span>'+k+'</span><strong>'+v+'</strong></div>').join('')
+}
+function chart(total,parts,labels){
+  if(total<=0||parts.some(v=>v<0))return '';
+  return '<div class="rail" aria-hidden="true">'+parts.map(v=>'<i style="width:'+100*v/total+'%"></i>').join('')+'</div><div class="legend">'+
+  parts.map((v,i)=>labels[i]+' '+num(Math.round(1000*v/total)/10)+'%').join(' · ')+'</div>'
+}
+function show(title,big,info,data,bar,notice){
+  $('output').innerHTML='<div class="tag">'+title+'</div><div class="big">'+big+'</div><small>'+info+'</small>'+bar+rows(data)+'<p class="status">'+notice+'</p>';
+}
+function makeBrief(detail,data){
+  brief='Monetización desde Argentina · escenario en USD · supuestos al 14/12/2026.\n'+detail+'\n'+data.map(([label,value])=>label+' = '+value).join('\n')+
+  '\nRevisá estos cálculos, diferenciá ingreso estimado de cobro y explicá los riesgos. No infieras mi situación fiscal. Contrastá con fuentes oficiales actuales y citá fecha y URL. Si no tenés acceso, aclará qué falta verificar.';
+}
+function renderYT(){
+  const y={tax:$('tax').value,us:getNumber('us',1),other:getNumber('other',1),rpmUs:getNumber('rpmUs'),rpmOther:getNumber('rpmOther'),rate:$('tax').value==='none'?0:getNumber('rate'),production:getNumber('production')};
+  const a=youtube(y);
+  const data=[['Vistas totales',num(a.views)],['RPM combinado',a.rpm===null?'Sin vistas':usd(a.rpm)],['Ingresos de EE. UU.',usd(a.us)],['Ingresos del resto',usd(a.other)],['Ingresos del canal',usd(a.gross)],['Retención estimada',usd(a.withheld)],['Después de retención',usd(a.after)],['Costo de producción',usd(y.production)]];
+  const scope=y.tax==='none'?'Sin descuento adicional':percent(y.rate)+(y.tax==='local'?' sobre el ingreso de EE. UU.':' sobre el total mundial');
+  show('Resultado estimado del canal',usd(a.profit),'Después de producción · antes de cargos bancarios e impuestos locales',data,
+    chart(a.gross,[a.us,a.other],['EE. UU.','Resto']),scope+'. Los importes son ilustrativos y pueden cambiar al cerrar el período.');
+  makeBrief('YouTube · '+num(y.us)+' vistas de EE. UU. con RPM '+usd(y.rpmUs)+' y '+num(y.other)+' vistas del resto con RPM '+usd(y.rpmOther)+'. '+scope+'.',[...data,['Resultado',usd(a.profit)]]);
+}
+function tariff(p){
+  return percent(p.pct)+(p.fixed?' + '+usd(p.fixed):'')+(p.tier?'¹':'')
+}
+function renderTable(c,selected){
+  const targeting=mode==='meta';
+  $('thead').innerHTML='<tr>'+['Canal','Tarifa por venta',targeting?'Ventas mínimas':'Comisiones','Saldo','Gasto de giro','Giro teórico','Caja neta'].map(s=>'<th scope="col">'+s+'</th>').join('')+'</tr>';
+  let active=null;
+  $('routes').innerHTML=allPlans.map(key=>{
+    const p=saved[key]||plans[key];
+    const empty=p.custom&&!p.changed&&!$('free').checked;
+    const r=empty?null:(targeting?goal(p,c):sale(c.n,p,c));
+    if(key===selected)active=r;
+    const data=!r?'<td colspan="5">'+(empty?'Cargá tus tarifas':'Sin solución hasta 100.000 ventas')+'</td>':
+    '<td>'+[targeting?num(r.n):cash(r.commission),cash(r.balance),r.paid?cash(r.wireFee):'—',
+      r.paid?cash(r.payout):r.balance<0?'Revisar precio':r.gross?'En espera':'0,00',r.balance<0?'—':cash(r.profit)].join('</td><td>')+'</td>';
+    return '<tr class="'+(selected===key?'active':'')+'"><td><button type="button" class="route" data-id="'+key+'" aria-pressed="'+(key===selected)+'">'+p.name+'</button>'+(p.changed?' <small>· ajustado</small>':'')+'</td><td>'+(empty?'—':tariff(p))+'</td>'+data+'</tr>'
+  }).join('');
+  return active
+}
+function renderSales(){
+  const key=$('provider').value,p=readPlan(key),targeting=mode==='meta';
+  const c={price:getNumber('price'),unit:getNumber('unit'),monthly:getNumber('monthly'),target:targeting?getNumber('target'):0,n:targeting?0:getNumber('volume',1)};
+  $('feeTitle').textContent='Ajustar tarifas · '+tariff(p);
+  const r=renderTable(c,key);
+  $('hint').textContent=(p.dodo&&p.extra?'Se suma USD 5 al giro SWIFT cuando el saldo no llega a USD 1.000. Confirmá si se acumulan ambos cargos.':p.note)+(p.changed?' Estas condiciones son las de referencia. El cálculo usa tus valores editados.':'');
+  const rule='Mínimo '+(p.strict?'mayor a ':'de ')+usd(p.threshold)+' · retiro '+percent(p.wirePct)+' + '+usd(p.wire)+(p.extra?' y USD 5 si no llega a USD 1.000':'');
+  if(!r){
+    if(p.custom&&!p.changed&&!$('free').checked)show('Otra ruta','Completá la tarifa','Activá la comparación ingresando un costo o un umbral.',[],'','La opción personalizada no presupone que el cobro sea gratuito.');
+    else show('Meta del mes','Sin solución','No se alcanza el objetivo hasta 100.000 ventas con estas condiciones.',[['Objetivo',usd(c.target)]],'','Revisá el margen por venta, las comisiones y los costos. '+rule+'.');
+    return
+  }
+  if(r.balance<0){show('Saldo insuficiente','Revisá el precio','La comisión calculada supera al importe vendido.',[['Vendido',usd(r.gross)],['Comisión teórica',usd(r.commission)]],'','Verificá el precio mínimo que admite el canal.');return}
+  const data=[['Vendido · '+num(r.n)+' × '+usd(c.price),usd(r.gross)],['Comisión de venta',usd(r.commission)],['Saldo en plataforma',usd(r.balance)],['Comisión de retiro',usd(r.wireFee)],['Giro teórico',usd(r.payout)],['Costos operativos',usd(r.costs)],['Caja neta del mes',usd(r.profit)]];
+  let notice=rule+'. ';
+  if(!r.n)notice+='No hay ventas. Los costos fijos se mantienen.';
+  else if(!r.paid)notice+=r.enough?'El giro no cubre sus cargos.':'Todavía no hay giro. El saldo sigue en la plataforma.';
+  else notice+='Estimación condicionada a aprobación y disponibilidad del saldo.';
+  if(p.tier&&r.lower>0)notice+=' Se aplica la tarifa reducida a '+num(r.lower)+' ventas.';
+  show(targeting?'Ventas necesarias · '+p.name:'Caja neta · '+p.name,targeting?num(r.n):usd(r.profit),
+    targeting?'Para obtener al menos '+usd(c.target)+' en el mes':'Giro menos costos de operación · antes de impuestos',
+    data,chart(r.gross,[r.payout,r.commission+r.wireFee,r.paid?0:r.balance],['Giro','Comisión','Pendiente']),notice);
+  makeBrief(p.name+' · '+(targeting?'meta '+usd(c.target):'un mes')+'. Tarifa '+tariff(p)+(p.tier?' con descuento de 5 puntos en ventas posteriores a USD 20.000':'')+'. '+rule+'. Costos de '+usd(c.unit)+' por venta y '+usd(c.monthly)+' mensuales. Un giro, sin impuestos ni conversión. No asumir pago efectivo ni moneda de acreditación.',data)
+}
+function render(){
+  brief='';$('shareBox').hidden=true;$('share').value='';$('message').textContent='';
+  try{if(mode==='youtube')renderYT();else renderSales()}
+  catch(e){
+    $('routes').replaceChildren();$('thead').replaceChildren();
+    $('output').innerHTML='<div class="tag">Faltan datos</div><div class="big">Revisá los campos</div><p class="status"></p>';
+    $('output').querySelector('p').textContent=e.message
+  }
+  $('copy').disabled=!brief
+}
+function tab(){
+  mode=location.hash==='#meta'?'meta':location.hash==='#youtube'?'youtube':'cobros';
+  const yt=mode==='youtube',goalTab=mode==='meta';
+  $('sale').hidden=yt;$('video').hidden=!yt;$('comparison').hidden=yt;
+  $('targetLabel').hidden=!goalTab;$('volumeLabel').hidden=goalTab;
+  $('saleSources').hidden=yt;$('videoSources').hidden=!yt;
+  $('title').textContent=yt?'¿Cuánto genera tu canal?':goalTab?'¿Cuántas ventas necesitás?':'De la venta al bolsillo';
+  $('lead').textContent=yt?'Combiná dos audiencias y estimá cuánto queda tras la retención y la producción. El ingreso estimado del período puede diferir del depósito.':goalTab?'Fijá una meta y compará el volumen necesario para alcanzarla con distintas formas de cobro.':'Compará el costo de vender, retirar y operar desde Argentina. Empezá con el ejemplo y cambiá los importes.';
+  $('compareTitle').textContent=goalTab?'Ventas necesarias por canal':'Un mismo volumen, distintos canales';
+  document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+mode)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  render()
+}
+function updateRate(){
+  const t=$('tax').value;
+  $('rateLine').hidden=t==='none';
+  $('rate').value=t==='local'?30:t==='world'?24:0;
+  $('ytNote').textContent=t==='local'?'Ejemplo con datos fiscales válidos y sin beneficio de tratado. Se modela toda la parte estadounidense como gravable. Verificá tu tasa en AdSense.':t==='world'?'Ejemplo de cuenta individual sin datos fiscales válidos. La tasa se aplica una vez al total mundial.':'Ingresos sin otra retención en este cálculo. El RPM se usa tal como lo ingresaste.';
+}
+function reset(){
+  saved={};$('free').checked=false;
+  document.querySelectorAll('input[type=number]').forEach(el=>el.value=el.defaultValue);
+  $('provider').value='checkout';$('tax').value='local';loadPlan();updateRate();tab()
+}
+$('reset').onclick=reset;
+$('restore').onclick=()=>{if($('provider').value==='own')$('free').checked=false;delete saved[$('provider').value];loadPlan();render()};
+$('sale').oninput=e=>{if(e.target.id==='provider')loadPlan();render()};
+$('video').oninput=e=>{if(e.target.id==='tax')updateRate();render()};
+$('routes').onclick=e=>{
+  if(!e.target.dataset.id)return;
+  $('provider').value=e.target.dataset.id;loadPlan();render();
+  $('provider').focus({preventScroll:true});$('subtitle').scrollIntoView({block:'start'})
+};
+$('copy').onclick=()=>{$('share').value=brief;$('shareBox').hidden=false;$('share').focus()};
+$('send').onclick=async()=>{
+  try{await navigator.clipboard.writeText($('share').value);$('message').textContent='Texto copiado. Pegalo en el asistente que elijas.'}
+  catch{$('share').focus();$('share').select();$('message').textContent='Texto seleccionado. Usá la opción Copiar del dispositivo.'}
+};
+window.addEventListener('hashchange',tab);reset();
+</script>
+</body></html>

@@ -4,12 +4,25 @@ Guía abierta para vender **software, servicios, aplicaciones y contenido digita
 
 **Edición del 14 de diciembre de 2026** · [Índice](INDEX.md) · [Para asistentes de IA](ia/README.md) · [Fuentes](recursos/revision-enlaces.md) · [Cómo contribuir](CONTRIBUTING.md)
 
+## Herramientas abiertas
+
+| Para qué | Acceso |
+|---|---|
+| Preparar una pregunta con sus fuentes | [Elegir asistente y descargar el TXT](https://nicolopez603.github.io/monetizacion-desde-argentina/) · 9 temas y 18 ejemplos para ChatGPT, Claude, Grok Bot y otros asistentes. |
+| Comparar cobros | [Simular comisiones, saldo y retiro](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#cobros) · Siete modalidades comerciales y una personalizada. |
+| Llegar a un objetivo | [Estimar ventas por mes](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#meta) · Costos de entrega, gastos, umbral y retiro. |
+| Estimar ingresos de un canal | [Probar el cálculo de YouTube](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#youtube) · Vistas y RPM por segmento, retención opcional y producción. |
+| Conectar un agente local | [Servidor MCP de lectura](ia/mcp/uso.txt) · Busca y lee los capítulos públicos con Python 3.10 o posterior. |
+| Revisar la evidencia | [Proceso de revisión semanal](recursos/fuentes-a-monitorear.md) · [Primer control](recursos/revisiones/2026-12-14.md). |
+
+**Sin conexión.** Descargá el proyecto, descomprimilo y abrí `docs/index.html` o `docs/calculadoras.html`. Los escenarios se procesan en el dispositivo. Los botones para copiar o descargar funcionan sin entregar los valores a un proveedor de IA. Al visitar un enlace externo o compartir contenido en otro servicio se aplican las condiciones de ese sitio.
+
 ## Empezá por una pregunta
 
 | Pregunta | Dónde encontrar la respuesta |
 |---|---|
 | ¿Qué puedo vender con poco presupuesto? | [Compará siete modelos](sintesis/que-modelo-elegir.md) y [el tiempo hasta el primer ingreso](sintesis/datos-de-mercado.md). |
-| ¿Cuánto me queda si vendo cuatro suscripciones de USD 29? | [Seguí las cuentas](ia/inicio.md) o [descargá el simulador y la guía](guia.html). En GitHub elegí **Download raw file** y abrí el HTML localmente. |
+| ¿Cuánto me queda si vendo cuatro suscripciones de USD 29? | [Seguí las cuentas](ia/inicio.md) o [descargá el lector con el simulador básico](guia.html). En GitHub elegí **Download raw file** y abrí el HTML localmente. |
 | ¿Puedo cobrar en dólares y cómo lo documento? | [Revisá el circuito bancario](decisiones/comex-plataformas.md), [la facturación](decisiones/facturacion-mor.md) y [las preguntas para el contador](argentina/impuestos-y-normativa.md). |
 | ¿Qué está probado y qué sigue abierto? | [Casos de Latinoamérica](casos/latam-verificados.md), [foros especializados](fuentes/mapa-comunidades.md) y [cuatro verificaciones críticas](pendientes.md). |
 

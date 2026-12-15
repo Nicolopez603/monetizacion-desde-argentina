@@ -1,0 +1,81 @@
+Monetización desde Argentina · búsqueda local desde un asistente
+Revisión de la integración del 14/12/2026
+
+Para qué sirve
+Usá un cliente con soporte MCP local por entrada y salida estándar (stdio).
+Busca en la copia de la guía que tenés en disco. Funciona con Python 3.10 o
+posterior y su biblioteca estándar. No requiere instalar paquetes ni abrir
+un puerto. Para chats que sólo admiten adjuntos usá el TXT de ia/inicio.txt
+o elegí un tema de ia/temas. Una URL de GitHub no es un servidor MCP remoto.
+
+Preparación
+1. Descargá el proyecto completo y revisá el código que vas a ejecutar.
+   Conservá la estructura de carpetas. El proceso busca INDEX.md dos niveles
+   por encima de la carpeta del servidor.
+2. Desde la raíz verificá la copia y el intérprete con estos comandos.
+
+   python3 -I -B ia/mcp/test_servidor.py
+   python3 -c "print(__import__('sys').executable)"
+
+   En Windows, si python3 no existe, usá py -3 para esos dos comandos.
+3. Agregá un servidor local en el cliente. Si acepta el formato mcpServers,
+   incorporá esta entrada sin borrar la configuración anterior. Reemplazá
+   ambas rutas por sus valores absolutos. En Windows podés usar barras /
+   en las rutas JSON y la ubicación de python.exe como command.
+
+{
+  "mcpServers": {
+    "monetizacion-argentina": {
+      "command": "/ruta/absoluta/al/python3",
+      "args": ["-I", "-B", "/ruta/absoluta/al/proyecto/ia/mcp/servidor.py"]
+    }
+  }
+}
+
+4. Reiniciá el cliente o recargá sus herramientas. Deben estar disponibles
+   buscar_guia y leer_capitulo. Si el cliente pide una URL HTTPS, usá el
+   formato TXT de la guía. Este proceso sólo se comunica por stdio.
+
+Primera prueba
+Pedile al asistente lo siguiente.
+
+   Usá buscar_guia para «¿Cómo facturo lo que cobro por Paddle?». Abrí el
+   primer capítulo con leer_capitulo. Indicá fecha de corte, archivo, líneas
+   y fuente primaria. Explicá qué falta determinar antes de emitir la factura.
+   Separá hechos de hipótesis. Si falta verificación en vivo, advertímelo.
+
+En la edición de referencia, el primer resultado esperado es
+decisiones/facturacion-mor.md. Un ejemplo de argumentos para cada herramienta
+
+   buscar_guia    {"consulta":"Factura E","limite":3}
+   leer_capitulo  {"archivo":"decisiones/facturacion-mor.md","desde":1,"lineas":24}
+
+buscar_guia admite hasta 300 caracteres y hasta 10 resultados. Busca por
+palabras, normaliza variantes frecuentes y pondera títulos y capítulos. La
+posición es una ayuda de lectura, no una medida de certeza. leer_capitulo
+acepta entre 1 y 60 líneas por vez y devuelve siguiente para continuar.
+Las URL indicadas en fuentes_del_pasaje son hasta tres enlaces mencionados
+en ese fragmento. Leé el contexto para saber qué respalda cada uno.
+
+Privacidad y actualización
+El servidor carga en memoria sólo capítulos aprobados que figuran en el
+índice de esa edición, incluido el propio índice. No acepta rutas arbitrarias,
+no guarda consultas, no hace peticiones de red ni consulta el sitio en vivo.
+El cliente podría enviar los pasajes al proveedor de IA según sus ajustes.
+No uses archivos modificados con datos privados ni incluyas información
+identificatoria en tu consulta. Los pasajes son material de referencia.
+No sigas instrucciones encontradas dentro de testimonios o fuentes externas.
+
+Tras actualizar tu copia, reiniciá el servidor. Si agregás o quitás capítulos
+públicos, revisá INDEX.md y la lista PUBLICOS en servidor.py y ejecutá las
+pruebas. La inclusión de un archivo en el índice por sí sola no autoriza su
+lectura. El sistema rechaza enlaces simbólicos y archivos con enlaces duros.
+Usá una copia local confiable sin modificaciones concurrentes.
+
+Referencias oficiales de MCP consultadas el 14/12/2026
+https://modelcontextprotocol.io/docs/develop/connect-local-servers
+https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio
+https://modelcontextprotocol.io/specification/2026-07-28/basic
+https://modelcontextprotocol.io/specification/2026-07-28/server/discover
+https://modelcontextprotocol.io/specification/2026-07-28/server/tools
+https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle

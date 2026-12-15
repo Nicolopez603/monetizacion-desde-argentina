@@ -11,7 +11,9 @@ Los capítulos de decisiones contienen las conclusiones actualizadas. Los testim
 - [Claude Code](CLAUDE.md)
 - [Cómo contribuir](CONTRIBUTING.md)
 
-## Inicio y método · 3
+## Inicio y método · 4
+
+- [Control de fuentes y supuestos del 14/12/2026](recursos/revisiones/2026-12-14.md)
 
 - [Cómo usar la guía desde un asistente](AGENTS.md)
 - [Monetización desde Argentina](README.md)
@@ -91,7 +93,7 @@ Los capítulos de decisiones contienen las conclusiones actualizadas. Los testim
 - [Indie Hackers · Del primer pago al ingreso mensual](foros/casos-indie-hackers.md)
 - [X · Contraste de publicaciones con métricas de producto](foros/casos-x.md)
 - [Chromium Extensions · se puede cobrar por una extensión](foros/chromium-extensions.md)
-- [Comunidad de ayuda de YouTube · lanzamiento de Shopping en Argentina](foros/comunidad-youtube.md)
+- [Comunidad de ayuda de YouTube · Shopping en Argentina e ingresos pendientes](foros/comunidad-youtube.md)
 - [Discord · dudas que cambian una integración](foros/discord.md)
 - [Etsy Community · qué demuestra la parte pública del foro](foros/etsy-community.md)
 - [ForoBeta · AdSense, Hyperwallet y el dinero que llega a la cuenta](foros/forobeta.md)

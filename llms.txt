@@ -4,6 +4,9 @@
 
 ## Empezar
 
+- [Consulta interactiva](https://nicolopez603.github.io/monetizacion-desde-argentina/): elegí un asistente, un tema y un ejemplo.
+- [Calculadoras](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html): cobros, meta de caja y YouTube.
+- [Servidor local](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/mcp/uso.txt): para clientes compatibles con MCP por stdio.
 - [Guía breve](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/inicio.txt): primera consulta con ejemplos.
 - [Instrucciones](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/instrucciones.txt): criterios de evidencia y privacidad.
 - [Consultas abiertas](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/pendientes.md): límites de la evidencia.
@@ -16,7 +19,7 @@
 - [Monotributo, Factura E, IVA, cambios e IIBB](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/argentina.txt): 6 capítulos y el registro de pendientes.
 - [Estructuras y LLC](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/estructuras.txt): 2 capítulos y el registro de pendientes.
 - [Apps, tiendas, canales y contenido](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/creadores.txt): 5 capítulos y el registro de pendientes.
-- [Casos, límites y correcciones](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/casos.txt): 9 capítulos y el registro de pendientes.
+- [Casos, límites y correcciones](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/casos.txt): 10 capítulos y el registro de pendientes.
 - [Comunidades de la A a la M](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/foros-a-m.txt): 18 capítulos y el registro de pendientes.
 - [Comunidades de la N a la Z](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/foros-n-z.txt): 40 capítulos y el registro de pendientes.
 

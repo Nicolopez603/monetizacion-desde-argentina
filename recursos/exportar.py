@@ -46,7 +46,7 @@ TEMAS = {
         'casos/latam-verificados', 'casos/trustmrr-argentina-2026-12-14',
         'casos/argentinos-y-latinos', 'casos/casos-reales', 'fuentes/foros',
         'fuentes/mapa-comunidades', 'fuentes/comunidades', 'fuentes/cambios-ronda4',
-        'fuentes/correcciones',
+        'fuentes/correcciones', 'recursos/revisiones/2026-12-14',
     ],
     'foros-a-m': [
         'foros/affiliatefix',
@@ -150,6 +150,9 @@ def generar():
     mapa = ['# Monetización desde Argentina', '',
             '> Guía abierta para vender al exterior desde Argentina. Corte del ' + CORTE + '.',
             '', '## Empezar', '',
+            '- [Consulta interactiva](https://nicolopez603.github.io/monetizacion-desde-argentina/): elegí un asistente, un tema y un ejemplo.',
+            '- [Calculadoras](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html): cobros, meta de caja y YouTube.',
+            '- [Servidor local](' + RAW + 'ia/mcp/uso.txt): para clientes compatibles con MCP por stdio.',
             '- [Guía breve](' + RAW + 'ia/inicio.txt): primera consulta con ejemplos.',
             '- [Instrucciones](' + RAW + 'ia/instrucciones.txt): criterios de evidencia y privacidad.',
             '- [Consultas abiertas](' + RAW + 'pendientes.md): límites de la evidencia.',

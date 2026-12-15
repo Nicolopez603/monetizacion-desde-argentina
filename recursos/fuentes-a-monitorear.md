@@ -4,6 +4,19 @@
 
 *Armado el 14/12/2026. Rutina sugerida: 30–45 min por semana. Lo nuevo va al archivo de `foros/` que corresponda (con fecha y link) y, si cambia una decisión, también al archivo de decisión.*
 
+## Criterios para proponer un cambio
+
+**[Hipótesis]** Comparar con la versión de `main` vigente y con las propuestas abiertas. La primera muestra de control se conserva en [14/12/2026](revisiones/2026-12-14.md). Una consulta nueva a contenido idéntico no actualiza la vigencia del resto de la guía.
+
+| Área | Evidencia mínima para corregir | Regresión que hay que probar |
+|---|---|---|
+| Cambios e impuestos | Texto actualizado, norma modificatoria, erratas, fecha efectiva, jurisdicción y tipo de sujeto. | [Calendario cambiario](../decisiones/cambios-bcra.md), [Factura E](../decisiones/facturacion-mor.md), [ARCA](../decisiones/normativa-argentina.md), [IRS](https://www.irs.gov/instructions/i5472) y [LLC](../decisiones/llc-argentina-eeuu.md). |
+| Comisiones | Contrato o ayuda oficial por país, modalidad, moneda, vigencia y nivel de cuenta. | [Matriz](../decisiones/proveedores-y-costos.md), calculadoras, ejemplos y consulta para IA. Verificar umbral exacto, un centavo menos y más. |
+| Plataformas y creadores | Tipo de ingreso, residencia, fecha y versión del programa según el proveedor. | [YouTube](../decisiones/youtube-adsense.md) y [tiendas](../decisiones/tiendas-moviles.md). Diferenciar estimación, pago y evidencia bancaria. |
+| Experiencias | Fuente pública primaria con fecha, contexto y afirmación atribuible. | No duplicar anuncios. Separar afiliación, cifras autodeclaradas y pagos verificables. Un testimonio no corrige una ley. |
+
+**[Hipótesis]** Abrir una propuesta solo cuando haya una diferencia sustantiva verificada. Para cada cambio, incluir fecha, hecho anterior, nueva evidencia, alcance, fuente directa, archivos afectados, pruebas y dudas pendientes. Si una página falla, registrarla como inaccesible en el informe de cobertura. Si todo coincide, informar el resultado sin modificar archivos. Las propuestas requieren revisión humana antes de incorporarse. [Cómo verificar y regenerar](../CONTRIBUTING.md).
+
 ## Oficiales (cambian reglas → actualizar los archivos de decisión)
 
 | Fuente | Qué mirar | Archivo afectado |

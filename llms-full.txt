@@ -682,6 +682,10 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 2. [Hipótesis] 14/12/2026. Con la respuesta, pedile al banco el circuito de ingreso, el concepto, los comprobantes de la intermediación y el tratamiento de comisiones y mínimos. Confirmalo con un contador y llevá la [lista de preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md#4-para-confirmar-con-el-contador-lista-para-llevar).
 3. [Hipótesis] 14/12/2026. Probá la integración en modo de prueba. Recién con una venta genuina medí tiempo hasta saldo disponible, solicitud, envío y acreditación. Guardá reporte de ventas, liquidación, constancia bancaria, tipo de cambio y comprobante local. Anotá qué parte del costo corresponde al cobro, al retiro y a la conversión en la [plantilla de experimentos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/experimentos/plantilla.md).
 
+## Pruebas de límite
+
+**[Hecho-oficial] 14/12/2026.** El [contrato de Paddle, 7.2](https://www.paddle.com/legal/terms) exige superar el umbral. En la [guía de Dodo](https://docs.dodopayments.com/features/payouts/payout-structure) la igualdad es suficiente para el control de importe. [Cálculo propio] Un saldo elegible de USD 100 con umbral en USD 100 satisface esa condición de Dodo. Para el modelo de Paddle se necesita al menos USD 100,01. Esto no confirma fecha, elegibilidad, moneda ni acreditación. [Control de fuentes y casos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/recursos/revisiones/2026-12-14.md).
+
 ---
 Archivo: decisiones/aprobacion-y-retiros.md
 Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/aprobacion-y-retiros.md
@@ -1709,6 +1713,10 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 
 **[Hipótesis] 14/12/2026.** Un tutorial original que enseñe a producir una pieza de diseño puede distribuir una plantilla propia antes de entrar en YPP. Usá ejemplos propios con permiso y sin información de clientes. [Plan editorial](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/youtube/canal-angloparlante.md) · [casos de pérdida de monetización](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-partneredyoutube.md).
 
+## Diferencias entre estimación y pago
+
+**[Hecho-oficial] 14/12/2026.** La [política de monetización](https://support.google.com/youtube/answer/1311392?hl=es-419) contempla ajustes o retención de ingresos ante determinadas infracciones. Una investigación puede demorar pagos hasta 90 días o hasta resolver impugnaciones de derechos de terceros. [Hipótesis] Antes de imputar cualquier diferencia a retenciones fiscales, comparar período, ingreso estimado, importe finalizado, ajustes, pagos y extracto. [Control y caso](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/recursos/revisiones/2026-12-14.md).
+
 ---
 Archivo: youtube/canal-angloparlante.md
 Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/youtube/canal-angloparlante.md
@@ -2405,6 +2413,36 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 **[Hipótesis] 14/12/2026.** Si otra ficha histórica contradice el texto actualizado, verificá el período de la operación, la versión del contrato y la norma aplicable. Las páginas dinámicas cambian. [Registro de referencias](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/recursos/revision-enlaces.md) · [pendientes que requieren evidencia del caso](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/pendientes.md).
 
 ---
+Archivo: recursos/revisiones/2026-12-14.md
+Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/recursos/revisiones/2026-12-14.md
+
+# Revisión inicial de fuentes · 14 de diciembre de 2026
+
+**Primera comparación contra la edición del 14/12/2026.** Se consultaron las fuentes enlazadas ese mismo día. Cuando la página indica sólo mes de revisión o fecha de vigencia, se conserva esa precisión. Las diferencias de cobertura con la guía no implican que la regla haya cambiado durante los últimos siete días.
+
+## Qué conviene ajustar en las calculadoras
+
+| Tema | Evidencia y comparación | Prueba que conviene conservar |
+|---|---|---|
+| Paddle y Dodo | **[Hecho-oficial]** El [contrato de Paddle del 03/12/2026, § 7.2](https://www.paddle.com/legal/terms) habla de superar el umbral. La [guía de Dodo](https://docs.dodopayments.com/features/payouts/payout-structure) incluye la igualdad. Dodo suma los saldos en USD, EUR y GBP convertidos a USD, salvo las billeteras vinculadas mediante Settlement Currencies, que compara aparte. Esto amplía [la comparación original](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/proveedores-y-costos.md). | **[Hipótesis]** Con USD 100 elegibles y el umbral configurado en USD 100, señalar que Dodo alcanza el mínimo y que en Paddle conviene superar esa cifra. Probar también USD 99,99 y 100,01. Esto sólo verifica el monto, sin garantizar retiro ni acreditar cumplimiento cambiario. |
+| Gumroad | **[Hecho-oficial]** El [tarifario](https://gumroad.com/help/article/66-gumroads-fees) precisa que la venta que alcanza USD 20.000 en el mes conserva la tarifa inicial. El descuento rige para las nuevas ventas directas. Una devolución puede revertirlo. Se reinicia al empezar cada mes. [Comparación de proveedores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/proveedores-y-costos.md). | **[Cálculo propio]** Con USD 19.980 acumulados y dos ventas directas consecutivas de USD 20, el componente de Gumroad suma USD 2,50 + 1,50 = 4,00. Agregar el procesamiento por separado. Se supone tarifa estándar, mismo mes y sin reembolsos. |
+| YouTube | **[Hecho-oficial]** El [RPM](https://support.google.com/youtube/answer/9314357?hl=es-419) ya descuenta la participación de la plataforma. El denominador para Shorts son las vistas interesadas. La [política de monetización](https://support.google.com/youtube/answer/1311392?hl=es-419) contempla ajustes y demoras de hasta 90 días por investigación de infracciones o hasta resolver impugnaciones sobre derechos de terceros. Amplía el [capítulo sobre YouTube](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/youtube-adsense.md). | **[Hipótesis]** Distinguir ingreso estimado, retención tributaria, ajuste por políticas y acreditación. Evitar descontar dos veces la participación de YouTube o sumar siempre 90 días al calendario ordinario. |
+
+**[Autorreportado] 13/12/2026.** En [la comunidad de YouTube](https://support.google.com/youtube/thread/481199394/november-earnings-of-1-600-not-transferred-to-adsense-after-ypp-suspension?hl=en-BD), un creador relató una suspensión y una baja de sus ingresos estimados de noviembre, de unos USD 2.500 a USD 1.600. Al consultar el hilo no había respuesta. No se verificaron país, comprobantes, causa de la diferencia ni monto final. Es una señal para revisar el circuito, sin atribuir ese ajuste a impuestos o sanciones.
+
+## Qué revisar con un profesional
+
+- **[Hecho-oficial]** La revisión de diciembre de 2026 de las [instrucciones del IRS para el 5472, sección What’s New](https://www.irs.gov/instructions/i5472) precisa cambios de la parte VII en las líneas 38a a 38c para importaciones de partes relacionadas, y en la denominación del concepto de la línea 41a. La excepción por ausencia de operaciones reportables sigue remitiendo a las partes IV, V y VI para una entidad estadounidense ignorada de dueño extranjero. El [capítulo sobre LLC](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/llc-argentina-eeuu.md) ya recogía la edición y el criterio de presentación. **[Hipótesis]** Confirmar con el asesor estadounidense si corresponden esas líneas antes de reutilizar un formulario anterior.
+- **[Hecho-oficial]** El [texto ordenado del BCRA, § 2.2, al 26/11/2026](https://www.bcra.gob.ar/archivos/Pdfs/Texord/t-excbio.pdf#page=8) mantiene el plazo de 20 días hábiles y las condiciones de la excepción para personas humanas recogidas en [Cambios](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md). El texto consultado no resuelve en forma individual cuándo se percibe cada saldo bajo reserva. Confirmar el caso con Comercio Exterior y el contador.
+- **[Hecho-oficial]** La [tabla de ARCA vigente desde 01/08/2026](https://www.arca.gob.ar/monotributo/categorias.asp) coincide con [Monotributo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/normativa-argentina.md) en el máximo de ingresos brutos de K, ARS 126.610.838,75. La prueba no verifica todos los parámetros ni el encuadre de una operación concreta.
+
+## Controles comerciales sin diferencia en la tasa base
+
+**[Hecho-oficial]** [Paddle, § 3](https://www.paddle.com/legal/terms) conserva Checkout al 5 % + USD 0,50 e Invoicing al 3,5 % cuando el comprador paga por transferencia. [Polar Starter](https://polar.sh/docs/merchant-of-record/fees) cobra 5 % + USD 0,50 sobre el total que paga el cliente, incluido el impuesto, con 1,5 % adicional para tarjeta emitida fuera de EE. UU. Los [cargos de retiro de Polar](https://polar.sh/docs/features/finance/payouts) se calculan aparte. Coinciden con los [supuestos del capítulo de proveedores](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/proveedores-y-costos.md).
+
+**[Hipótesis]** En la próxima revisión, cotejar la versión contractual aplicable a cada cuenta y conservar la distinción entre una modificación de tarifa y una condición que ya existía pero no estaba documentada en la guía.
+
+---
 Archivo: foros/affiliatefix.md
 Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/affiliatefix.md
 
@@ -2555,11 +2593,17 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 Archivo: foros/comunidad-youtube.md
 Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/comunidad-youtube.md
 
-# Comunidad de ayuda de YouTube · lanzamiento de Shopping en Argentina
+# Comunidad de ayuda de YouTube · Shopping en Argentina e ingresos pendientes
 
 - **[Hecho-oficial] 08/07/2026.** El [anuncio de TeamYouTube](https://support.google.com/youtube/thread/449002752/presentamos-el-programa-de-afiliados-de-youtube-shopping-en-m%C3%A9xico-y-argentina?hl=es) confirma la expansión a México y Argentina con Mercado Libre. Admite etiquetas en videos, Shorts y directos y menciona marcas temporales. Es la misma iniciativa publicada en el [blog del 18/06/2026](https://blog.youtube/intl/es-419/news-and-events/youtube-shopping-llega-a-mexico-y-argentina-de-la-mano-de-mercado-libre/). No contarlas como dos lanzamientos.
 - **[Autorreportado] 04/08/2026.** En [el hilo del anuncio](https://support.google.com/youtube/thread/449002752/presentamos-el-programa-de-afiliados-de-youtube-shopping-en-m%C3%A9xico-y-argentina?hl=es), una persona dice que la verificación en dos pasos no se reflejaba. Otra responde que le había sucedido por usar otra cuenta de Google. No se confirmó la causa del primer caso ni el país de estos participantes.
 - **[Hipótesis] 14/12/2026.** Comprobar la cuenta asociada y luego la pestaña Ingresos del canal. El acceso al programa, la disponibilidad de un producto en EE. UU. y una venta liquidada son tres datos distintos. [Elegibilidad oficial](https://support.google.com/youtube/answer/13376398?hl=en) y [procedimiento de medición](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/ingresos-de-creadores.md).
+
+## Cuando los ingresos estimados cambian
+
+**[Autorreportado] 13/12/2026.** En [la comunidad de YouTube](https://support.google.com/youtube/thread/481199394/november-earnings-of-1-600-not-transferred-to-adsense-after-ypp-suspension?hl=en-BD), un creador relató una suspensión y una baja de sus ingresos estimados de noviembre, de unos USD 2.500 a USD 1.600. Al consultar el hilo no había respuesta. No se verificaron país, comprobantes, causa de la diferencia ni monto final. Es una señal para revisar el circuito, sin atribuir ese ajuste a impuestos o sanciones.
+
+[Hecho-oficial] Al 14/12/2026, [las políticas de monetización](https://support.google.com/youtube/answer/1311392?hl=es-419) prevén ajustes y posibles demoras. El caso individual no quedó resuelto por esa regla general.
 
 ---
 Archivo: foros/discord.md

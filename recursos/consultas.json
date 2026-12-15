@@ -1,0 +1,83 @@
+{
+  "inicio": {
+    "name": "Primera venta desde Argentina",
+    "detail": "Guía breve con ejemplos y fuentes para ubicarse antes de elegir un medio de cobro.",
+    "file": "ia/inicio.txt",
+    "samples": [
+      ["Cuatro ventas de USD 29", "Una persona en Argentina vende cuatro suscripciones de USD 29 a compradores estadounidenses con Paddle Checkout. Suponé una comisión del 5% + USD 0,50 y un solo giro de USD 15. Calculá bruto, comisión, saldo y giro. ¿Qué faltaría definir antes de emitir la factura?"],
+      ["Vender por primera vez a una empresa", "Quiero vender software desde Argentina a una empresa en EE. UU. Compará transferencia directa y reventa por plataforma. Explicá costos, validaciones, documentación y riesgos de confundir la primera venta con el primer cobro en el banco."]
+    ]
+  },
+  "cobros": {
+    "name": "Cobros y comisiones",
+    "detail": "Proveedores, revisión del producto, costos de retiro y documentación bancaria.",
+    "file": "ia/temas/cobros.txt",
+    "samples": [
+      ["Comparar plataformas", "Para un SaaS vendido desde Argentina a EE. UU., compará diez cobros mensuales de USD 29 en Paddle, Polar y Dodo. Distinguí comisión, saldo, retiro y divisa al llegar. Dejá sin calcular los conceptos desconocidos y explicá cómo verificarlos."],
+      ["Aprobación de un SaaS con IA", "Un SaaS genera transcripciones y resúmenes con IA desde Argentina. ¿Qué se necesita para evaluar la admisión en Polar y Paddle? Separá producto prohibido, revisión y alta. Redactá en inglés la consulta previa sin enviarla."]
+    ]
+  },
+  "argentina": {
+    "name": "Factura E, impuestos y BCRA",
+    "detail": "Normas argentinas, intermediarios, plazos y preguntas para el contador y el banco.",
+    "file": "ia/temas/argentina.txt",
+    "samples": [
+      ["¿Quién recibe la Factura E?", "Para una venta de SaaS de Argentina a EE. UU., contrastá un contrato de reventa y uno de intermediación. ¿Cómo cambia el análisis del destinatario e importe de la Factura E? Detallá pruebas necesarias y preguntas para el contador."],
+      ["20 días hábiles y saldo retenido", "Una plataforma mantiene un saldo bajo el mínimo de retiro. Distinguí fechas contractuales posibles, hechos verificados y riesgos para los 20 días hábiles. ¿Qué boletos y documentos corresponde revisar con Comercio Exterior? Separá las restricciones de 90 días."]
+    ]
+  },
+  "estructuras": {
+    "name": "Persona humana o LLC",
+    "detail": "Cómo separar la residencia fiscal, las operaciones de la sociedad y los movimientos del dueño.",
+    "file": "ia/temas/estructuras.txt",
+    "samples": [
+      ["Primer ejercicio sin ventas", "Una LLC estadounidense tiene un único dueño argentino y sin ventas aún. El dueño pagó su constitución. ¿Qué se debería revisar en los dos países? Separá transacciones reportables, clasificación fiscal, vencimientos y preguntas al profesional."],
+      ["Cuándo evaluar una sociedad", "Compará vender directamente desde Argentina con crear una LLC de EE. UU. para un SaaS. Identificá obligaciones en ambos países y un criterio económico de decisión sin suponer un costo anual universal."]
+    ]
+  },
+  "creadores": {
+    "name": "YouTube, apps y tiendas digitales",
+    "detail": "Publicidad, suscripciones, regalías y distribución por territorio.",
+    "file": "ia/temas/creadores.txt",
+    "samples": [
+      ["Estimar ingresos por audiencia", "Tomá dos segmentos ficticios de videos largos, 40.000 vistas de EE. UU. con RPM USD 4 y 60.000 de otros países con RPM USD 1. Estimá ingresos y RPM combinado. Explicá cómo evitar duplicar comisiones y qué falta antes de estimar el pago."],
+      ["Vender una aplicación móvil", "Para una app de suscripción desde Argentina, compará Apple y Google Play en EE. UU. y Reino Unido. Separá vendedor legal, gestión de impuestos, costo de publicación y fechas futuras de cambios."]
+    ]
+  },
+  "modelos": {
+    "name": "Modelo de negocio y presupuesto",
+    "detail": "Oferta, canales, métricas de primer ingreso y un plan de prueba.",
+    "file": "ia/temas/modelos.txt",
+    "samples": [
+      ["Validar con USD 50", "Con un tope hipotético de USD 50 y sin audiencia propia, compará vender un producto digital, un SaaS o un servicio en inglés desde Argentina. Proponé un experimento medible y un criterio para detenerlo. No prometas plazos de venta."],
+      ["Primer dólar y tiempo al cobro", "¿Qué muestran los datos de Stripe y RevenueCat sobre el primer ingreso? Contrastá poblaciones, período, proporción que logra cada hito y qué no se puede inferir para Argentina."]
+    ]
+  },
+  "casos": {
+    "name": "Casos reales de Latinoamérica",
+    "detail": "Experiencias, métricas públicas, límites de comparación y correcciones.",
+    "file": "ia/temas/casos.txt",
+    "samples": [
+      ["Examinar casos comparables", "Buscá hasta tres casos de venta internacional desde Latinoamérica. Separá país de residencia, nacionalidad, país de clientes, facturación, margen y cobro bancario. Marcá cada dato faltante y posible interés comercial."],
+      ["Interpretar TrustMRR", "¿Qué prueba una métrica conectada a un procesador y qué no acredita sobre márgenes, país de residencia o retiro? Ilustralo con un caso del archivo y su fecha."]
+    ]
+  },
+  "foros-a-m": {
+    "name": "Comunidades y testimonios · A–M",
+    "detail": "Experiencias de cobro, afiliación y desarrollo en foros públicos.",
+    "file": "ia/temas/foros-a-m.txt",
+    "samples": [
+      ["Comprobar una experiencia de cobro", "Buscá casos en MiPayo y ForoBeta sobre cobrar desde Argentina. ¿Qué parte del circuito está documentada y qué datos del banco o del retiro faltan?"],
+      ["Distinguir promoción y evidencia", "Compará una oferta comercial de una red de afiliados con un relato independiente. Marcá mínimos, maduración y riesgos. Describí las prácticas prohibidas solo como alerta."]
+    ]
+  },
+  "foros-n-z": {
+    "name": "Comunidades y testimonios · N–Z",
+    "detail": "Reddit, plataformas, comentarios de YouTube y experiencias de emprendedores.",
+    "file": "ia/temas/foros-n-z.txt",
+    "samples": [
+      ["Cobros de canales argentinos", "Buscá un caso de YouTube en Argentina y distinguí inicio, monetización, umbral, giro y acreditación. Separá evidencia directa de comentarios y errores de atribución."],
+      ["Verificar consejos de redes sociales", "Contrastá dos afirmaciones sobre plataformas o LLC extraídas de X o Reddit. Identificá posibles incentivos comerciales y documentos faltantes sin tratar una publicación como prueba fiscal."]
+    ]
+  }
+}

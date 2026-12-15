@@ -42,3 +42,7 @@
 **[Hecho-oficial] 15/07/2025, revisado 14/12/2026.** [Política de monetización](https://support.google.com/youtube/answer/1311392?hl=en), el contenido repetitivo o producido masivamente sin aporte suficiente puede impedir la monetización del canal. [Contenido alterado](https://support.google.com/youtube/answer/14328491?hl=en), se debe informar la generación o alteración realista en los supuestos descritos. No hay base para afirmar que ocultar la cara o compartir IP determine por sí solo una sanción.
 
 **[Hipótesis] 14/12/2026.** Un tutorial original que enseñe a producir una pieza de diseño puede distribuir una plantilla propia antes de entrar en YPP. Usá ejemplos propios con permiso y sin información de clientes. [Plan editorial](../youtube/canal-angloparlante.md) · [casos de pérdida de monetización](../foros/r-partneredyoutube.md).
+
+## Diferencias entre estimación y pago
+
+**[Hecho-oficial] 14/12/2026.** La [política de monetización](https://support.google.com/youtube/answer/1311392?hl=es-419) contempla ajustes o retención de ingresos ante determinadas infracciones. Una investigación puede demorar pagos hasta 90 días o hasta resolver impugnaciones de derechos de terceros. [Hipótesis] Antes de imputar cualquier diferencia a retenciones fiscales, comparar período, ingreso estimado, importe finalizado, ajustes, pagos y extracto. [Control y caso](../recursos/revisiones/2026-12-14.md).

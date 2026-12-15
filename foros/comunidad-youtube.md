@@ -1,5 +1,11 @@
-# Comunidad de ayuda de YouTube · lanzamiento de Shopping en Argentina
+# Comunidad de ayuda de YouTube · Shopping en Argentina e ingresos pendientes
 
 - **[Hecho-oficial] 08/07/2026.** El [anuncio de TeamYouTube](https://support.google.com/youtube/thread/449002752/presentamos-el-programa-de-afiliados-de-youtube-shopping-en-m%C3%A9xico-y-argentina?hl=es) confirma la expansión a México y Argentina con Mercado Libre. Admite etiquetas en videos, Shorts y directos y menciona marcas temporales. Es la misma iniciativa publicada en el [blog del 18/06/2026](https://blog.youtube/intl/es-419/news-and-events/youtube-shopping-llega-a-mexico-y-argentina-de-la-mano-de-mercado-libre/). No contarlas como dos lanzamientos.
 - **[Autorreportado] 04/08/2026.** En [el hilo del anuncio](https://support.google.com/youtube/thread/449002752/presentamos-el-programa-de-afiliados-de-youtube-shopping-en-m%C3%A9xico-y-argentina?hl=es), una persona dice que la verificación en dos pasos no se reflejaba. Otra responde que le había sucedido por usar otra cuenta de Google. No se confirmó la causa del primer caso ni el país de estos participantes.
 - **[Hipótesis] 14/12/2026.** Comprobar la cuenta asociada y luego la pestaña Ingresos del canal. El acceso al programa, la disponibilidad de un producto en EE. UU. y una venta liquidada son tres datos distintos. [Elegibilidad oficial](https://support.google.com/youtube/answer/13376398?hl=en) y [procedimiento de medición](../decisiones/ingresos-de-creadores.md).
+
+## Cuando los ingresos estimados cambian
+
+**[Autorreportado] 13/12/2026.** En [la comunidad de YouTube](https://support.google.com/youtube/thread/481199394/november-earnings-of-1-600-not-transferred-to-adsense-after-ypp-suspension?hl=en-BD), un creador relató una suspensión y una baja de sus ingresos estimados de noviembre, de unos USD 2.500 a USD 1.600. Al consultar el hilo no había respuesta. No se verificaron país, comprobantes, causa de la diferencia ni monto final. Es una señal para revisar el circuito, sin atribuir ese ajuste a impuestos o sanciones.
+
+[Hecho-oficial] Al 14/12/2026, [las políticas de monetización](https://support.google.com/youtube/answer/1311392?hl=es-419) prevén ajustes y posibles demoras. El caso individual no quedó resuelto por esa regla general.
