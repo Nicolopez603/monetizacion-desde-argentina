@@ -8,6 +8,28 @@
       ["Vender por primera vez a una empresa", "Quiero vender software desde Argentina a una empresa en EE. UU. Compará transferencia directa y reventa por plataforma. Explicá costos, validaciones, documentación y riesgos de confundir la primera venta con el primer cobro en el banco."]
     ]
   },
+  "operacion": {
+    "name": "Demanda, precios y operación desde Argentina",
+    "detail": "Quince decisiones con casos, pruebas de mercado, costos, agenda y continuidad.",
+    "file": "ia/temas/operacion.txt",
+    "samples": [
+      ["Comprobar si vale la pena una eSIM", "Contrastá el caso de X con otros testimonios locales, identificá explicaciones alternativas y proponé una medición válida de audiencia y compradores en EE. UU."],
+      ["Estudiar anuncios sin copiar", "Compará qué puede inferirse de un anuncio de Meta, TikTok y Google. Prepará una ficha sin atribuirle facturación al competidor."],
+      ["Elegir qué construir", "De las siete tareas del mercado estadounidense, elegí dos que se puedan probar con datos ficticios. Identificá alternativas y señales para abandonar."],
+      ["Presupuestar publicación", "Compará 1, 5 y 10 marcas en cuatro redes. Separá acceso a API de programación manual."],
+      ["Auditar casos argentinos", "Contá por etapa los casos del observatorio. Mostrá qué prueba la experiencia de Misiones y por qué no se puede unir con la venta de otro creador."],
+      ["Mejorar la ficha de una app", "Diseñá una comparación de ficha para EE. UU. en Play y Apple. Explicá cada denominador y cómo medir una compra posterior."],
+      ["Negociar UGC", "Redactá un pedido en inglés para una demo, una publicación y autorización publicitaria. Identificá costos y derechos por separado."],
+      ["Evaluar afiliación", "Compará un programa que admite altas con otro pausado. Verificá elegibilidad del tráfico, reversión y dinero retirable desde Argentina."],
+      ["Decidir un precio", "Recalculá el ejemplo de precios al primer pago y tras una renovación. Indicá qué cambia con reembolsos y soporte."],
+      ["Proponer una demo B2B", "Revisá qué obligaciones pueden aplicar a una oferta desde Argentina a EE. UU. Distinguí una solicitud previa de una campaña y no envíes nada."],
+      ["Poner límites al consumo de IA", "Usá costos de texto, caché, voz e imagen. Recalculá con consumo alto y distinguí margen, caja y recupero."],
+      ["Investigar una jurisdicción", "Compará dos provincias argentinas, una con texto expreso de IIBB y otra inconclusa. Fechá el artículo y prepará preguntas para el contador."],
+      ["Evaluar un foro", "Separá respuestas y autor de una fuente descartada. ¿Qué falta acreditar sobre país, fecha, incentivo, compra y retiro?"],
+      ["Comprar o vender un negocio", "Compará venta de un dominio, activos de un SaaS y participaciones. Identificá restricciones y preguntas para banco, abogado y contador."],
+      ["Migrar renovaciones", "Armá un ensayo ficticio para una migración de Lemon Squeezy. Incluí plazos, prueba de doble cobro, reversión, respaldo y control de caja."]
+    ]
+  },
   "redes": {
     "name": "Redes desde Argentina hacia EE. UU.",
     "detail": "Qué influye en la distribución, qué muestran los casos argentinos y cómo medir ventas por país.",
@@ -16,7 +38,12 @@
       ["¿Necesito eSIM o cambiar el celular?", "Publico desde Argentina y quiero vender una app en EE. UU. ¿Hace falta una eSIM, un equipo nuevo, cambiar el reloj o usar una VPN? Distinguí lo que veo en mi feed de quién recibe mis videos. Contrastá solo casos operados desde Argentina con las políticas de TikTok, Reels y Shorts."],
       ["Auditar una captura de alcance", "En la experiencia argentina publicada en X, ¿puedo multiplicar las 7.817.964 vistas por el 39% de audiencia estadounidense? Revisá ventana, denominador, cuenta previa, publicidad, sesgo comercial y ventas. Contrastá con el caso argentino de Reddit."],
       ["Probar un producto en 30 días", "Diseñá un ensayo de 30 días para una app publicada desde Argentina. Elegí una red y dos variantes. Separá alcance de EE. UU., sesiones, primeras compras y gasto. Decime qué medir cuando falte el país y cuándo conviene parar."],
-      ["Qué programas pueden pagar desde Argentina", "Compará cobro por vistas, efectos, regalos, afiliación y venta propia para residentes en Argentina. Verificá TikTok, Meta y YouTube. Explicá qué cambia en 2027 y qué requiere invitación. No asumas que una audiencia estadounidense habilita un programa local."]
+      ["Qué programas pueden pagar desde Argentina", "Compará cobro por vistas, efectos, regalos, afiliación y venta propia para residentes en Argentina. Verificá TikTok, Meta y YouTube. Explicá qué cambia en 2027 y qué requiere invitación. No asumas que una audiencia estadounidense habilita un programa local."],
+      ["Buscar audiencia en Google desde Argentina", "¿Cómo verifico en Search Console un perfil de TikTok y otro de YouTube para medir el descubrimiento en EE. UU.? Separá búsquedas, tráfico de IA, feed y ventas. Indicá desde cuándo hay datos y cómo evitar contar dos veces los clics."],
+      ["Evaluar pauta antes de gastar", "Compará Google Demand Gen, Meta y formatos de TikTok para una cuenta registrada en Argentina que busca compradores de EE. UU. Indicá qué puedo verificar en un borrador, qué depende de autorización y qué solo se sabe después de la entrega."],
+      ["Seguir una compra desde la red", "Una campaña de Instagram vende una app y un descargable. Compará iOS, Play y Gumroad. Mostrá dónde se pierde la fuente, qué cuenta como compra y cómo registrar una devolución sin duplicados. Usá datos ficticios."],
+      ["Comparar el margen de dos campañas", "Recalculá el ejemplo del margen por campaña. Explicá por qué B puede dejar más a pesar del costo de adquisición más alto. ¿Qué cambia con USD 80 adicionales de devoluciones?"],
+      ["Encontrar canales de nicho", "Compará GitHub Sponsors, Microsoft Marketplace, Show HN y Product Hunt para una herramienta creada en Argentina. Separá obtener tráfico, recibir aportes y vender a empresas. Señalá qué está permitido publicar."]
     ]
   },
   "cobros": {
@@ -25,7 +52,8 @@
     "file": "ia/temas/cobros.txt",
     "samples": [
       ["Comparar plataformas", "Para un SaaS vendido desde Argentina a EE. UU., compará diez cobros mensuales de USD 29 en Paddle, Polar y Dodo. Distinguí comisión, saldo, retiro y divisa al llegar. Dejá sin calcular los conceptos desconocidos y explicá cómo verificarlos."],
-      ["Aprobación de un SaaS con IA", "Un SaaS genera transcripciones y resúmenes con IA desde Argentina. ¿Qué se necesita para evaluar la admisión en Polar y Paddle? Separá producto prohibido, revisión y alta. Redactá en inglés la consulta previa sin enviarla."]
+      ["Aprobación de un SaaS con IA", "Un SaaS genera transcripciones y resúmenes con IA desde Argentina. ¿Qué se necesita para evaluar la admisión en Polar y Paddle? Separá producto prohibido, revisión y alta. Redactá en inglés la consulta previa sin enviarla."],
+      ["Renovación fallida y contracargo", "Explicá qué pasa si una suscripción falla al renovarse en Polar, Paddle o Gumroad. Separá acceso, ingreso recurrente y efectivo. Contrastá las dos tasas de contracargos publicadas por Paddle."]
     ]
   },
   "argentina": {
@@ -34,7 +62,8 @@
     "file": "ia/temas/argentina.txt",
     "samples": [
       ["¿Quién recibe la Factura E?", "Para una venta de SaaS de Argentina a EE. UU., contrastá un contrato de reventa y uno de intermediación. ¿Cómo cambia el análisis del destinatario e importe de la Factura E? Detallá pruebas necesarias y preguntas para el contador."],
-      ["20 días hábiles y saldo retenido", "Una plataforma mantiene un saldo bajo el mínimo de retiro. Distinguí fechas contractuales posibles, hechos verificados y riesgos para los 20 días hábiles. ¿Qué boletos y documentos corresponde revisar con Comercio Exterior? Separá las restricciones de 90 días."]
+      ["20 días hábiles y saldo retenido", "Una plataforma mantiene un saldo bajo el mínimo de retiro. Distinguí fechas contractuales posibles, hechos verificados y riesgos para los 20 días hábiles. ¿Qué boletos y documentos corresponde revisar con Comercio Exterior? Separá las restricciones de 90 días."],
+      ["Identificar descuentos en la acreditación", "Una remesa por exportación de servicios llega con un descuento. Compará SIRCREB, SIRCUPA, comisiones y cargos de giro en PBA y CABA. Distinguí diciembre de 2026 de enero de 2027. No pidas documentación privada."]
     ]
   },
   "estructuras": {
@@ -52,7 +81,8 @@
     "file": "ia/temas/creadores.txt",
     "samples": [
       ["Estimar ingresos por audiencia", "Tomá dos segmentos ficticios de videos largos, 40.000 vistas de EE. UU. con RPM USD 4 y 60.000 de otros países con RPM USD 1. Estimá ingresos y RPM combinado. Explicá cómo evitar duplicar comisiones y qué falta antes de estimar el pago."],
-      ["Vender una aplicación móvil", "Para una app de suscripción desde Argentina, compará Apple y Google Play en EE. UU. y Reino Unido. Separá vendedor legal, gestión de impuestos, costo de publicación y fechas futuras de cambios."]
+      ["Vender una aplicación móvil", "Para una app de suscripción desde Argentina, compará Apple y Google Play en EE. UU. y Reino Unido. Separá vendedor legal, gestión de impuestos, costo de publicación y fechas futuras de cambios."],
+      ["Pagar en la app o en la web", "Una suscripción de USD 10 se vende desde Argentina a usuarios de EE. UU. Compará Play Billing, cobro alternativo, enlace externo y tienda de Apple. Distinguí una compra de una descarga y verificá plazos."]
     ]
   },
   "modelos": {

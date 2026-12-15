@@ -6,19 +6,19 @@
 
 **Actualización de redes del 15/12/2026.** [Qué funciona desde Argentina](../redes-sociales/README.md) · [Qué permite cada formato de TikTok](../redes-sociales/tiktok/shop-y-publicidad.md). La residencia del creador, la audiencia y el alta publicitaria se comprueban por separado.
 
-## Canales, ordenados por evidencia para un founder chico
+## Canales para un equipo chico
 
 | Canal | Qué dice la evidencia | Tipo | Cuándo usarlo |
 |---|---|---|---|
 | **Outbound 1 a 1 y comunidades de nicho** | Es lo que más se repite en "cómo conseguí los primeros 10–100": ayudar en subreddits, Discords y foros donde está el cliente, y escribir directo a quien ya tiene el problema ([r/SaaS](../foros/r-saas.md)) | Autorreportado (varios autores) | Si existe una comunidad concreta y se cumplen las [reglas de comunicación](venta-responsable.md) |
-| **Preventa** | Un founder prevendió ~150 usuarios a £100 antes de lanzar ([hilo](https://www.reddit.com/r/SaaS/comments/1tn0q4f/how_long_did_your_first_10_paying_customers/)) | Autorreportado | Valida la demanda antes de construir |
-| **Reddit (posts propios)** | Funciona si aportás. La política de Reddit prohíbe bots promocionales y contenido repetido fuera de tema ([Spam](https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam)). El caso Gravl arrancó con un post en Reddit ([casos](../casos/argentinos-y-latinos.md)) | Oficial + Autorreportado | Producto B2C o dev con una comunidad clara |
-| **Show HN** | Solo algo **que se pueda probar**, ideal sin registro. No landings. No pedir votos ([reglas](https://news.ycombinator.com/showhn.html)). Open source y herramientas técnicas de nicho rinden más (análisis de terceros, [HN](../foros/hacker-news.md)) | Oficial + Autorreportado | Herramientas de devs, open source |
+| **Preventa** | [Hipótesis] Una reserva indica intención con un alcance y fecha de entrega determinados. | [Hipótesis] | Antes de cobrar anticipos, revisar [condiciones de venta](venta-responsable.md) y [documentación bancaria](../decisiones/comex-plataformas.md). |
+| **Reddit** | [Hecho-oficial] La [política de spam](https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam) limita la promoción automatizada y repetitiva. | [Hipótesis] | Elegir comunidades donde se pueda demostrar la solución y revisar la [geografía de las respuestas](../redes-sociales/reddit.md). |
+| **Show HN** | [Hecho-oficial] Algo que el público pueda probar. Revisar las [reglas](https://news.ycombinator.com/showhn.html) y [restricciones de promoción](../redes-sociales/canales-de-nicho.md). | [Hipótesis] | Herramientas técnicas y código abierto con una demo accesible. |
 | **X build-in-public (en inglés)** | Señal mixta: muchos posts de "MRR" son repetitivos y la gente se queja del formato ([x-operadores](../foros/x-operadores.md)) | Autorreportado | Para construir red con otros builders, no para vender a no-builders |
-| **Product Hunt / directorios** | Mayormente decepcionante salvo que vendas a builders. Su valor principal es el backlink ([r/SaaS](../foros/r-saas.md)) | Autorreportado | Una vez, como PR y backlink. No como canal |
-| **SEO / programático** | Mencionado como inversión de largo plazo (contenido "cómo hacer X", AEO para LLMs) en r/SaaS. No encontré casos medidos de 2026 | Autorreportado débil | Cuando hay producto y tiempo |
+| **Product Hunt y directorios** | [Autorreportado] Los [relatos de r/SaaS](../foros/r-saas.md) no permiten estimar el rendimiento desde Argentina. | [Hipótesis] | Verificar las [reglas de cada canal](../redes-sociales/canales-de-nicho.md). Medir activaciones y compras además de enlaces. |
+| **Búsqueda web y videos** | [Hecho-oficial] [Search Console](../redes-sociales/busqueda-y-redes.md) permite verificar perfiles de Instagram, TikTok, X y YouTube y distinguir tráfico de Google. | [Hipótesis] | Empezar la medición al publicar una demo. Revisar consultas, país y tareas completadas. |
 | **TikTok** | [Hecho-oficial] 15/12/2026. [Creator Rewards](https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program) pide país y cuenta elegibles, entre otros requisitos. Las piezas originales deben durar **al menos un minuto**. [Efectos y pago por vistas](../redes-sociales/tiktok/creator-rewards.md) tienen reglas diferentes. | Oficial | [Hipótesis] Para validar una app desde Argentina probá una demostración con destino medible. No presupuestes pago por vistas hasta confirmar el alta local. |
-| **Pauta paga** | Gravl creció con Meta y TikTok Ads; los anuncios eran ~1/3 de sus ingresos según el founder ([Starter Story](https://www.starterstory.com/julian)) | Autorreportado | Con la economía de unidad clara. Ver la documentación de pauta paga |
+| **Pauta paga** | [Hecho-oficial] [La segmentación](../redes-sociales/publicidad-desde-argentina.md) varía con proveedor, cuenta y formato. | [Hipótesis] | Verificar destino antes de invertir. Comparar el [margen posterior a captación](../experimentos/margen-por-campania.md) en cohortes del mismo plazo. |
 
 ## Precio en USD
 

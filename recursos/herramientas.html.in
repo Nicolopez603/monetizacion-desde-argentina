@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Herramientas · Monetización desde Argentina</title>
+<style>
+:root{--ink:#123e36;--dim:#49655d;--paper:#f8f8f0;--dark:#083e38;--lime:#c8efa7;--line:#d5e2d9;--cream:#fff1cf;--hot:#923318}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,main,footer{max-width:1270px;padding:0 30px;margin:auto}header,.line,.row,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.line{justify-content:space-between}header{padding-block:16px;border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:11px;align-items:center;font-weight:700;line-height:1.25}.brand span{display:block;color:var(--dim);font-size:13px;font-weight:500}
+a,button{color:#125746;font-weight:610;text-underline-offset:3px}
+button,.btn,select,input,textarea{border:1px solid #b8cdc1;background:white;color:var(--ink);border-radius:9px;font:inherit;padding:10px 12px;min-height:44px;max-width:100%}
+button,.btn{cursor:pointer;font-weight:640;font-size:14px;text-decoration:none}button:hover,.btn:hover{background:#e3f0df}button:disabled{opacity:.55;cursor:default}
+.primary{background:var(--dark);color:white;border-color:var(--dark)}.primary:hover{background:#126150}input,textarea,select{width:100%}
+:focus-visible{outline:3px solid #c98430;outline-offset:3px}
+main{display:grid;grid-template-columns:212px minmax(0,1fr);gap:32px;margin-block:26px 36px}
+aside{align-self:start;position:sticky;top:12px;background:var(--dark);color:white;border-radius:18px;padding:14px 10px}
+aside nav{display:grid;gap:3px}
+aside a{display:flex;gap:12px;align-items:center;color:#f4faf6;border-radius:9px;text-decoration:none;font-size:14px;font-weight:560;min-height:46px;padding:10px}
+aside a span{font:13px ui-monospace,monospace;color:#b7d3c8}
+aside a:hover{background:#18584c}aside a[aria-current]{background:var(--lime);color:var(--dark);font-weight:750}aside a[aria-current] span{color:var(--dark)}
+.cap{font:650 12px/1.45 ui-monospace,monospace;letter-spacing:.065em;text-transform:uppercase;color:#436055}
+aside .cap{padding:8px 9px 13px;color:#bdd7c9}
+h1,h2,h3,p{margin:0}h1,h2,.amount{font:400 clamp(37px,4.3vw,60px)/1.07 Georgia,serif;letter-spacing:-.034em;text-wrap:balance}
+h1{margin:8px 0 12px}h2{font-size:clamp(25px,2.6vw,34px)}h3{font-size:18px}
+.lead{font-size:17px;color:var(--dim);max-width:72ch;margin-bottom:21px}
+.panel{min-width:0}.box,article{background:#fff;padding:20px;min-width:0;border-radius:16px;border:1px solid var(--line)}
+.cards,.two,.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.fields{gap:14px}.fields label,.row label,.input{font-size:14px;font-weight:620;display:grid;align-content:end;gap:5px;min-width:0}
+label input,label select,label textarea{font-weight:450;font-size:16px}input[type=checkbox]{width:18px;min-height:18px;height:18px;accent-color:var(--dark);margin:0;flex:none}
+label.tick{display:flex;align-items:center;gap:9px;cursor:pointer;font-size:14px;font-weight:570}
+.stack>*+*,article>*+*,.box>*+*{margin-top:13px}.muted,small,footer,.note{font-size:14px;color:var(--dim)}.note{background:#edf3e8;padding:12px;border-radius:10px}.alert{color:var(--hot);font-weight:640}.tag{border-radius:6px;font-size:12px;background:#e4f3dc;padding:4px 8px;color:#184e3b;font-weight:700}.warm{background:var(--cream);color:#775012}
+.dark{background:var(--dark);color:white;border-color:var(--dark)}.dark .cap,.dark .muted{color:#cee2d6}.amount{font-size:clamp(32px,4vw,46px);color:var(--lime);overflow-wrap:anywhere}
+.dark .alert{color:#ffce8e}.dark a{color:white}.box dl{margin-bottom:0}dl div{display:flex;justify-content:space-between;gap:15px;border-top:1px solid #3b675c;padding-block:9px}dt{font-size:15px}dd{font-weight:650;text-align:right;margin:0;overflow-wrap:anywhere}
+.filters{display:flex;align-items:end;gap:12px;flex-wrap:wrap}.filters>label{flex:1 1 160px;font-weight:620;font-size:14px}
+.sheet{overflow:auto;border-radius:12px;border:1px solid var(--line);background:white}table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{vertical-align:top;padding:13px;text-align:left;min-width:105px}th{background:#e7f0e5}tr+tr{border-top:1px solid var(--line)}td input{min-width:85px}
+ul,ol{padding-left:20px}article p{font-size:15px}.items>article+article{margin-top:14px}
+#scores{display:grid;gap:10px}#scores label{display:flex;align-items:center;gap:12px;justify-content:space-between;font-size:14px}#scores select{width:48%}.hint{font-size:13px;color:var(--dim)}
+.meter{height:9px;background:#336157;border-radius:6px;overflow:hidden}.meter i{display:block;height:100%;background:var(--lime)}
+.grow{flex:1 1 160px}.full{grid-column:1/-1}details summary{cursor:pointer;font-weight:650}details[open] summary{margin-bottom:12px}
+textarea{min-height:110px;resize:vertical;overflow-wrap:anywhere}footer{padding-block:18px;border-top:1px solid var(--line)}[hidden]{display:none!important}
+@media(max-width:960px){main{grid-template-columns:1fr;gap:22px}aside{position:static}aside nav{grid-template-columns:repeat(4,1fr)}aside .cap{display:none}aside a{gap:7px}main,header,footer{padding-inline:18px}}
+@media(max-width:680px){.cards,.two{grid-template-columns:1fr}aside nav{grid-template-columns:repeat(2,1fr)}.box,article{padding:15px}.fields{gap:10px}aside a{font-size:13px;padding:6px 8px;min-height:43px}nav{gap:6px}.btn{padding:9px;font-size:13px}main{margin-top:16px}main,header,footer{padding-inline:13px}.fields input{padding:9px 8px}.fields label{font-size:13px}.amount{font-size:36px}.lead{font-size:16px}td,th{padding:9px}}
+@media print{aside,header,footer,button,.btn{display:none}main{display:block}.dark,.dark .muted,.dark .cap,.amount{color:var(--ink);background:white}article,.box{break-inside:avoid}.sheet{overflow:visible}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 40 40" width="38" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#083e38"/><path d="M9 29V19h5v10m4 0V13h5v16m4 0V8h5v21" fill="#c8efa7"/><circle cx="11.5" cy="11.5" r="3" fill="#f5c279"/></svg><div>Monetización<span>Desde Argentina</span></div></div>
+<nav aria-label="Más herramientas"><a class="btn" href="calculadoras.html">Cobros</a><a class="btn" href="alcance.html">Margen real</a><a class="btn" href="index.html">Consultar con IA ↗</a></nav>
+</header>
+<main>
+<aside><div class="cap">Elegí una tarea</div><nav id="menu" aria-label="Herramientas">
+<a href="#mercado"><span>01</span>Oportunidades</a>
+<a href="saas.html"><span>02</span>SaaS e IA ↗</a>
+<a href="#pauta"><span>03</span>Simular anuncios</a>
+<a href="#gestores"><span>04</span>Gestores de redes</a>
+<a href="#utm"><span>05</span>Enlaces UTM</a>
+<a href="#agenda"><span>06</span>Calendario fiscal</a>
+<a href="#casos"><span>07</span>Casos argentinos</a>
+<a href="#radar"><span>08</span>Radar de cambios</a>
+<a href="#pares"><span>+</span>Ensayo de videos</a>
+</nav></aside>
+<div class="panel"><div class="cap">Argentina → EE. UU. &nbsp; / &nbsp; 15 dic 2026</div>
+<section id="p-mercado" class="stack">
+<h1>¿Qué problema vale la pena probar?</h1>
+<p class="lead">Explorá señales de demanda en Estados Unidos y evaluá qué evidencia tenés para ofrecer una solución desde Argentina.</p>
+<div class="filters"><label>Oportunidad<select id="market"></select></label><button id="exportMarkets">Comparar en CSV</button></div>
+<div class="two"><article id="signal"></article>
+<div class="box dark"><h2>¿Qué comprobaste?</h2><p class="muted">Evaluá tu caso en cada nicho. El avance refleja tus respuestas y no estima la rentabilidad.</p>
+<div id="scores"></div><div id="progress" aria-live="polite"></div><div class="meter"><i id="meter"></i></div><p id="next" class="muted"></p></div></div>
+<div class="box"><h2>Evidencia por oportunidad</h2><p class="muted">Una tarea pendiente vale cero, un indicio vale uno y una prueba directa vale dos. Los datos se pierden al cerrar la pestaña.</p><div id="ranking"></div></div>
+</section>
+<section id="p-pauta" class="stack" hidden>
+<h1>¿Cuánto podés gastar en anuncios?</h1>
+<p class="lead">Estimá compras, costo de adquisición y margen. Los valores iniciales son ficticios. Cambialos por datos de una campaña dirigida a EE. UU.</p>
+<div class="two">
+<div class="box"><div class="line"><h2>Supuestos en USD</h2><button id="adReset">Ejemplo</button></div>
+<div class="fields">
+<label>Presupuesto de pauta<input inputmode="decimal" id="budget" value="200"></label>
+<label>Producción total<input id="fixed" inputmode="decimal" value="50"></label>
+<label>CPM por mil impresiones<input id="cpm" inputmode="decimal" value="10"></label>
+<label>Clics por impresión (%)<input id="ctr" inputmode="decimal" value="1,5"></label>
+<label>Nuevos pagos por clic (%)<input id="cvr" inputmode="decimal" value="3"></label>
+<label>Reversión total (%)<input id="refund" inputmode="decimal" value="10"></label>
+<label>Venta por cliente sin IVA<input id="price" inputmode="decimal" value="49"></label>
+<label>Costo por alta paga<input id="variable" inputmode="decimal" value="9"></label>
+<label class="full">Objetivo de margen tras pauta y producción<input id="goal" inputmode="decimal" value="100"></label>
+</div><p class="muted">Costo por alta antes de devoluciones, incluidas comisiones netas y entrega. Se aplica también al cliente que revierte el pago. Suponemos una compra por alta y devoluciones totales. No incluye costos fijos de empresa, impuestos propios ni retiro.</p></div>
+<div class="box dark" aria-live="polite" id="adResults"></div></div>
+<div class="box"><h2>¿Qué pasa si la conversión cambia?</h2><div id="sens"></div><div class="row"><button id="adCsv">Descargar escenarios</button><a href="alcance.html">Comparar con campañas reales</a></div></div>
+</section>
+<section id="p-gestores" hidden class="stack">
+<h1>Elegí un gestor de redes</h1>
+<p class="lead">Compará el costo de gestionar Instagram, Facebook, TikTok y YouTube para cada marca. Una persona publica un video original por marca y semana en cuatro perfiles durante cuatro semanas. Instagram profesional, página de Facebook, TikTok y Shorts, en un espacio de trabajo. Sin exigir API, sin impuestos ni prueba de pago argentino.</p>
+<div class="box">
+<div class="filters"><label>Marcas<select id="brands"><option value="1">1 marca</option><option value="5">5 marcas</option><option value="10">10 marcas</option></select></label><button id="toolCsv">Descargar comparación</button></div>
+<div id="tools"></div><p class="muted">Corte documental del 15/12/2026. Los importes conocidos están en USD por mes. Cuando falta precio mensual, revisá las condiciones. Confirmá límites de publicaciones, usuarios, automatización, impuestos y acceso al tipo de cuenta antes de pagar.</p>
+</div>
+</section>
+<section id="p-utm" hidden class="stack">
+<h1>Un enlace por campaña</h1><p class="lead">Usá nombres públicos y sin datos personales. La vista previa se genera en tu dispositivo. El enlace no se visita ni se publica. El filtro no detecta todos los datos privados. Usá solo páginas públicas.</p>
+<div class="two"><div class="box"><div class="fields">
+<label class="full">Página de destino HTTPS<input id="landing" type="url" value="https://example.com/demo"></label>
+<label>Fuente<input id="src" value="youtube"></label><label>Medio<input id="medium" value="organic_social"></label>
+<label>Campaña<input id="campaign" value="oficios_us"></label><label>Contenido<input id="creative" value="video_b03"></label>
+<label class="full">Término opcional<input id="term"></label></div>
+<p class="muted">En las etiquetas, usá letras, números, guiones o espacios. Reemplazamos acentos y espacios. Preservamos parámetros ajenos a UTM y el fragmento. Usá solo destinos públicos, sin tokens, correos ni identificadores.</p></div>
+<div class="box"><h2>Vista previa</h2><textarea id="preview" readonly aria-label="Enlace generado"></textarea><p id="utmStatus" role="status"></p>
+<div class="row"><button id="copy" class="primary">Copiar enlace</button><button id="saveLink">Agregar a la lista</button></div>
+<small>Si varias piezas usan la misma biografía, vas a medir el enlace de la biografía.</small></div></div>
+<div class="box"><div class="line"><h2>Lista de campaña</h2><button id="linksCsv">Exportar CSV</button><button id="emptyLinks">Vaciar</button></div><div id="links"></div></div>
+</section>
+<section id="p-agenda" class="stack" hidden>
+<h1>Fechas que conviene revisar</h1>
+<p class="lead">Elegí las obligaciones que correspondan y descargá un calendario con aviso siete días antes. Son fechas de referencia y estimaciones al corte. Confirmalas con el contador, el banco o el CPA.</p>
+<div class="box"><div class="filters"><label>Área<select id="area"></select></label><label>Desde<input type="date" id="from" value="2026-12-15"></label><label>Hasta<input type="date" id="to" value="2027-12-31"></label></div>
+<div class="line"><label class="tick"><input type="checkbox" id="allDates">Seleccionar las visibles</label><button class="primary" id="ics">Descargar .ics</button></div>
+<p class="muted">Solo las filas de «Recordatorios» son avisos propios del día 15. Si el aviso de siete días ya pasó, revisá la fecha hoy. Importar el archivo es opcional. Confirmá los avisos en tu aplicación. Una copia descargada no se actualiza sola.</p>
+<div id="dates" class="items"></div></div>
+<div class="box"><h2>Plazo por cobro de servicios</h2><p>Simulá 20 días hábiles con dos criterios de inicio. Excluimos fines de semana y únicamente las fechas que agregues. Verificá los <a href="https://www.bcra.gob.ar/consulta-feriados-bancarios/" target="_blank" rel="noopener noreferrer">inhábiles bancarios</a> de todo el intervalo.</p>
+<div class="fields"><label>Posible percepción o acreditación<input id="when" type="date"></label><label>Inhábiles separados por coma<input id="exclude" placeholder="2026-12-25, 2027-01-01"></label></div>
+<p class="note" id="period" aria-live="polite"></p><p class="muted">No determina el hecho de cobro de un intermediario, la excepción a liquidar ni el vencimiento legal. Revisá el escenario más temprano con Comercio Exterior.</p></div>
+</section>
+<section id="p-casos" class="stack" hidden>
+<h1>¿Qué se pudo comprobar en Argentina?</h1>
+<p class="lead">Observatorio de evidencia pública. Cada ficha indica qué se conoce del origen, el mercado y el resultado. Las etapas no acreditan automáticamente pasos anteriores. «Pago» significa gasto declarado por el comprador. «Banco» es un relato histórico sin auditoría independiente.</p>
+<div class="box"><div class="filters"><label>Buscar<input id="caseQuery" placeholder="Canal, actividad o país"></label><label>Última etapa observada<select id="stage"><option value="">Todas</option><option value="audiencia">Audiencia</option><option value="contacto">Contacto</option><option value="venta">Venta</option><option value="pago">Pago</option><option value="banco">Banco</option></select></label><button id="casesCsv">Exportar CSV</button></div>
+<p id="caseCount" role="status" class="muted"></p></div>
+<div class="cards" id="cases"></div>
+</section>
+<section id="p-radar" class="stack" hidden>
+<h1>Radar de cambios</h1><p class="lead">Contrastá reglas publicadas y fechas anunciadas con sus fuentes oficiales. La copia local muestra el corte editorial. No consulta sitios ni vigencias en tiempo real.</p>
+<div class="box"><div class="filters"><label>Buscar por tema o entidad<input id="radarQuery" placeholder="BCRA, Google, IVA, IA…"></label><label>Vista<select id="radarType"><option value="">Todas las fichas</option><option value="vigencia">Fechas y cambios</option><option value="regla">Controles permanentes</option></select></label><button id="radarCsv">Descargar revisión</button></div><p id="radarCount" class="muted" role="status"></p></div>
+<div class="cards" id="radar"></div>
+</section>
+<section id="p-pares" class="stack" hidden>
+<h1>Probá dos enfoques de video</h1><p class="lead">Usá publicaciones originales comparables, con el mismo tiempo de observación. Ingresá un solo resultado por pieza, siempre con la misma definición.</p>
+<div class="two"><div class="box"><div class="line"><h2>Seis pares</h2><button id="pairReset">Vaciar</button></div>
+<label class="input">Diseño<select id="design"><option value="pares">Dos enfoques comparables</option><option value="series">Antes y después con control</option></select></label><p class="muted">Para el segundo diseño, A es antes y B después. La serie intervenida ocupa los pares 1 a 3 y el control los pares 4 a 6.</p><label class="input">Métrica<select id="metric"><option>Vistas de EE. UU.</option><option>Sesiones de EE. UU.</option><option>Activaciones de EE. UU.</option><option>Compradores de EE. UU.</option></select></label>
+<div id="pairInputs"></div><p class="muted">Datos iniciales ficticios. Si falta el desglose de un país, dejá la celda vacía. Cambiar diseño o métrica vacía la tabla.</p></div>
+<div class="box dark" id="pairResults" aria-live="polite"></div></div>
+<div class="row"><button id="pairCsv">Descargar pares</button><a href="alcance.html">Ver costos por campaña</a></div>
+</section>
+</div>
+</main>
+<footer>Edición del 15/12/2026 · Usá datos de ejemplo y guardá las exportaciones en privado. Sin cookies ni almacenamiento de tus entradas. <a href="https://github.com/Nicolopez603/monetizacion-desde-argentina" target="_blank" rel="noopener noreferrer">Repositorio abierto</a></footer>
+<script type="application/json" id="base">@@BASE@@</script>
+<script>
+'use strict';
+// @@LOGICA@@
+</script></body></html>

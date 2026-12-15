@@ -4,19 +4,23 @@ Guía abierta para vender **software, servicios, aplicaciones y contenido digita
 
 **Edición del 15 de diciembre de 2026** · [Índice](INDEX.md) · [Para asistentes de IA](ia/README.md) · [Fuentes](recursos/revision-enlaces.md) · [Cómo contribuir](CONTRIBUTING.md)
 
+**Primera visita** · [15 decisiones para empezar desde Argentina](sintesis/hoja-de-ruta.md) · [14 casos y sus límites](casos/observatorio.md) · [Ingresos Brutos en las 24 jurisdicciones](argentina/mapa-federal.md) · [Agenda de control](argentina/agenda.md).
+
 ## Herramientas abiertas
 
 | Para qué | Acceso |
 |---|---|
-| Preparar una pregunta con sus fuentes | [Elegir asistente y descargar el TXT](https://nicolopez603.github.io/monetizacion-desde-argentina/) · 10 temas y 22 ejemplos para ChatGPT, Claude, Grok Bot y otros asistentes. |
-| Medir alcance y compras en EE. UU. | [Comparar dos campañas y descargar un CSV](https://nicolopez603.github.io/monetizacion-desde-argentina/alcance.html) · País, volumen y costo por comprador. |
+| Elegir qué probar y cuánto gastar | [Herramientas locales](docs/herramientas.html) · Oportunidades, anuncios, gestores, enlaces de campaña, agenda, casos, radar y comparación de videos. [Fórmulas y uso](experimentos/herramientas.md). |
+| Medir el margen de un SaaS con IA | [Simular clientes, costos, bajas y consumo](docs/saas.html) · [Supuestos](decisiones/economia-ia.md). |
+| Preparar una pregunta con sus fuentes | [Elegir asistente y descargar el TXT](https://nicolopez603.github.io/monetizacion-desde-argentina/) · 11 temas y 45 ejemplos para ChatGPT, Claude, Grok Bot y otros asistentes. |
+| Medir alcance y compras en EE. UU. | [Comparar dos campañas y descargar un CSV](https://nicolopez603.github.io/monetizacion-desde-argentina/alcance.html) · País, volumen, costo por comprador y contribución después de captación. |
 | Comparar cobros | [Simular comisiones, saldo y retiro](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#cobros) · Siete modalidades comerciales y una personalizada. |
 | Llegar a un objetivo | [Estimar ventas por mes](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#meta) · Costos de entrega, gastos, umbral y retiro. |
 | Estimar ingresos de un canal | [Probar el cálculo de YouTube](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#youtube) · Vistas y RPM por segmento, retención opcional y producción. |
 | Conectar un agente local | [Servidor MCP de lectura](ia/mcp/uso.txt) · Busca y lee los capítulos públicos con Python 3.10 o posterior. |
 | Revisar la evidencia | [Proceso de revisión semanal](recursos/fuentes-a-monitorear.md) · [Primer control](recursos/revisiones/2026-12-14.md). |
 
-**Sin conexión.** Descargá el proyecto, descomprimilo y abrí `docs/index.html`, `docs/calculadoras.html` o `docs/alcance.html`. Los escenarios se procesan en el dispositivo. Los botones para copiar o descargar funcionan sin entregar los valores a un proveedor de IA. Al visitar un enlace externo o compartir contenido en otro servicio se aplican las condiciones de ese sitio.
+**Sin conexión.** En GitHub, elegí la rama de esta edición y usá Code → Download ZIP. Descomprimí el proyecto y abrí en tu navegador `docs/herramientas.html`, `docs/saas.html`, `docs/index.html`, `docs/calculadoras.html` o `docs/alcance.html`. Los escenarios se procesan en el dispositivo. Los botones para copiar o descargar funcionan sin entregar los valores a un proveedor de IA. Al visitar un enlace externo o compartir contenido en otro servicio se aplican las condiciones de ese sitio.
 
 ## Redes sociales desde Argentina hacia EE. UU.
 
@@ -26,6 +30,14 @@ Guía abierta para vender **software, servicios, aplicaciones y contenido digita
 - [Método para probar durante 30 días](redes-sociales/experimento.md) · [Contratar creadores](redes-sociales/evidencia-y-colaboraciones.md) · [Automatización y riesgos](redes-sociales/automatizacion-y-riesgos.md).
 - [Consultar los casos con IA](https://nicolopez603.github.io/monetizacion-desde-argentina/#redes) · [Descargar la investigación de redes en TXT](ia/temas/redes.txt).
 
+## De la visita al dinero disponible
+
+1. **Buscar demanda.** [Medir Instagram, TikTok, X y YouTube en Google](redes-sociales/busqueda-y-redes.md) · [Canales de nicho](redes-sociales/canales-de-nicho.md) · [Qué dicen los compradores de EE. UU.](casos/adquisicion-argentina.md).
+2. **Elegir cómo generar ingresos.** [Qué redes admiten creadores de Argentina](redes-sociales/monetizacion-argentina.md) · [Opciones de pauta hacia EE. UU.](redes-sociales/publicidad-desde-argentina.md) · [Píxeles, reseñas y campañas por correo](lanzamiento/privacidad-y-publicidad.md).
+3. **Seguir una venta.** [Web y revendedores](redes-sociales/atribucion-web.md) · [Instalaciones y pagos en apps](redes-sociales/atribucion-apps.md) · [Cobro en tienda o enlace externo](decisiones/checkout-movil-eeuu.md).
+4. **Calcular cuánto deja.** [Margen por campaña](experimentos/margen-por-campania.md) · [Renovaciones y devoluciones](decisiones/renovaciones-y-reembolsos.md) · [Deducciones bancarias y en billeteras](argentina/recaudaciones.md).
+5. **Evaluar qué falta.** [Mapa de pruebas por prioridad](fuentes/cobertura-argentina.md) · [Límites de la evidencia pública](pendientes.md).
+
 ## Empezá por una pregunta
 
 | Pregunta | Dónde encontrar la respuesta |
@@ -33,7 +45,7 @@ Guía abierta para vender **software, servicios, aplicaciones y contenido digita
 | ¿Qué puedo vender con poco presupuesto? | [Compará siete modelos](sintesis/que-modelo-elegir.md) y [el tiempo hasta el primer ingreso](sintesis/datos-de-mercado.md). |
 | ¿Cuánto me queda si vendo cuatro suscripciones de USD 29? | [Seguí las cuentas](ia/inicio.md) o [descargá el lector con el simulador básico](guia.html). En GitHub elegí **Download raw file** y abrí el HTML localmente. |
 | ¿Puedo cobrar en dólares y cómo lo documento? | [Revisá el circuito bancario](decisiones/comex-plataformas.md), [la facturación](decisiones/facturacion-mor.md) y [las preguntas para el contador](argentina/impuestos-y-normativa.md). |
-| ¿Qué está probado y qué sigue abierto? | [Casos de Latinoamérica](casos/latam-verificados.md), [foros especializados](fuentes/mapa-comunidades.md) y [cuatro verificaciones críticas](pendientes.md). |
+| ¿Qué está probado y qué sigue abierto? | [Casos de Latinoamérica](casos/latam-verificados.md), [foros especializados](fuentes/mapa-comunidades.md) y [cuatro verificaciones críticas](pendientes.md) y [diez prioridades de investigación](fuentes/cobertura-argentina.md). |
 
 ## Usala con Grok Bot, Claude, ChatGPT u otro asistente
 

@@ -74,6 +74,26 @@ Warrior Forum, affLIFT, BlackHatWorld: solo para detectar estafas o tácticas pr
 | Antes del 31/03/2027 | [Hecho-oficial] Al 14/12/2026 [Lemon Squeezy](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy) anunció el fin del procesamiento. [Hipótesis] Confirmar exportación de registros, renovaciones, reembolsos pendientes y último giro. | [Cobros](../decisiones/cobrar-desde-argentina.md) |
 | Cada cambio de producto, cuenta, contrato, país o medio de retiro | [Hipótesis] Volver a comprobar aprobación, moneda, pagador, tarifa y documento de ingreso para una misma venta. | [Matriz de producto](../decisiones/aprobacion-y-retiros.md) · [Cobro real](../experimentos/primer-cobro.md) |
 
+## Seguimiento de las pruebas de adquisición
+
+**[Hipótesis] 15/12/2026.** En cada revisión, contrastá las fuentes de [admisión y pagos](../redes-sociales/monetizacion-argentina.md), [países seleccionables en anuncios](../redes-sociales/publicidad-desde-argentina.md), [atribución de tienda](../redes-sociales/atribucion-apps.md) y [enlaces de pago](../decisiones/checkout-movil-eeuu.md). Antes de enero revisá [California y publicidad](../lanzamiento/privacidad-y-publicidad.md) y [recaudaciones argentinas](../argentina/recaudaciones.md). Antes de febrero revisá el tratamiento de las descargas externas en Play y los módulos de [YouTube](../redes-sociales/youtube-shorts.md). Distinguir cambios vigentes de anuncios a futuro y conservar fechas de ambos.
+
+**[Hipótesis]** Para mejorar la evidencia de las [diez prioridades](../fuentes/cobertura-argentina.md), preferir una operación con cliente estadounidense identificado por país, operador en Argentina, costo y cobro conciliado. Excluir casos de ubicación incierta, datos personales y material privado. El control documental no habilita el alta de cuentas, la contratación de campañas ni la publicación de comprobantes.
+
+## Revisión semanal de las quince decisiones
+
+**[Hipótesis] 15/12/2026.** Revisá las fuentes primarias de la [agenda](../argentina/agenda.md) y los próximos 45 días. Si aparece un cambio, documentá el texto anterior, la vigencia nueva y a quién afecta. Una fecha de rastreo o un error temporal no justifican un cambio. Abrí una propuesta solo por hechos verificados, sin integración automática.
+
+| Área | Qué comparar al revisar las fuentes del capítulo |
+|---|---|
+| [Ensayos](../experimentos/distribucion-argentina.md), [casos](../casos/observatorio.md) y [comunidades](../foros/alcance-fuentes-descartadas.md) | Ubicación declarada, ventana, métrica, período y continuidad del mismo operador. |
+| [Anuncios](../redes-sociales/anuncios-competencia.md), [producción](../redes-sociales/produccion.md) y [creadores](../redes-sociales/contratar-ugc.md) | Filtros disponibles, mercados, planes y derechos de pauta. |
+| [Demanda](../sintesis/oportunidades-eeuu.md), [ASO](../lanzamiento/aso-eeuu.md) y [precio](../decisiones/precios-y-pruebas.md) | Datos nuevos de demanda, alternativas, métrica de tienda y cambios de precio. |
+| [Afiliados](../decisiones/afiliados.md), [prospección](../lanzamiento/prospeccion-b2b.md) y [compraventa](../decisiones/compraventa-negocios.md) | Apertura, restricciones, plazos contractuales, protección de datos y tratamiento cambiario. |
+| [IA](../decisiones/economia-ia.md), [IIBB](../argentina/mapa-federal.md) y [continuidad](../decisiones/continuidad.md) | Tarifas por unidad, textos ordenados, trámites, fechas de corte y procedimientos de migración. |
+
 ## Comprobación del repositorio
 
 **[Hipótesis]** Antes de integrar una actualización, ejecutar `python3 recursos/validar.py` desde la raíz del proyecto. El control local revisa el índice, las columnas de tablas, los enlaces internos, las anclas y la presencia de las referencias externas en el registro. No hace consultas de red. El resultado no demuestra que una página externa siga accesible ni que sus reglas estén vigentes.
+
+Si se modifica una ficha, sincronizá el JSON y su fuente en Markdown. Ejecutá `python3 recursos/herramientas.py`, `python3 recursos/exportar.py`, `python3 recursos/portal.py` y `python3 recursos/lector.py`. Confirmá la compilación con `--check` en los tres primeros. Corré `node pruebas/test-herramientas.cjs`, `node pruebas/test-saas.cjs`, `node pruebas/test-consulta.cjs`, `node pruebas/test-alcance.cjs`, `node pruebas/test-calculadoras.cjs docs/calculadoras.html` y `python3 -B -I ia/mcp/test_servidor.py`.

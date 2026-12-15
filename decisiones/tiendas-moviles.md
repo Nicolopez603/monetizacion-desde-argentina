@@ -1,5 +1,7 @@
 # App móvil para EE. UU. desde Argentina
 
+**Actualización del 15/12/2026.** [Comparar comisión integrada y pago externo en EE. UU.](checkout-movil-eeuu.md) · [Medir clic, instalación, prueba y pedido](../redes-sociales/atribucion-apps.md).
+
 **Actualización contractual [Hecho-oficial] 14/12/2026.** Ver [Apple, Google, país del comprador y cambio anunciado para marzo de 2027](precedentes-fiscales-mor.md). El contrato puede asignar la venta al desarrollador aunque la tienda administre pagos. [Proporción de apps que alcanzan cada hito](../sintesis/datos-de-mercado.md).
 
 **Corte 14/12/2026.** Separá país de registro del vendedor, país del usuario, moneda de tienda y cuenta bancaria. [Hipótesis] Para una utilidad que también funciona en web, probaría demanda antes de pagar una membresía. Si el valor requiere sensores, uso en movimiento o integración nativa, sí evaluaría una tienda. [Tabla de decisión](../sintesis/que-modelo-elegir.md).

@@ -1,5 +1,7 @@
 # Del primer contacto a la cancelación de una suscripción
 
+**Actualización del 15/12/2026.** [Datos, reseñas, menores y correo a EE. UU.](privacidad-y-publicidad.md) · [Renovación, impago y devolución](../decisiones/renovaciones-y-reembolsos.md).
+
 **Corte 14/12/2026.** Estas referencias son para quien opera desde Argentina. La ubicación del vendedor, la del destinatario y el uso de datos pueden activar varias reglas al mismo tiempo. Confirmar con asesoría legal la aplicación territorial, las modificaciones y las excepciones. Las fuentes originadas antes de 2025 son antecedentes posiblemente desactualizados si se consultan aisladamente.
 
 ## Antes de enviar un mensaje comercial

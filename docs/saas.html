@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>¿Cuánto deja un SaaS con IA? · Monetización desde Argentina</title>
+<style>
+:root{--paper:#fcfbf5;--ink:#163f37;--dk:#083e38;--sub:#4b665e;--line:#d8e0d7;--a:#c8efa7;--b:#f5c279}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:0;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,main,footer{max-width:1180px;margin:auto;padding:0 30px}
+header,nav,.row,.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{padding-block:20px;border-bottom:1px solid var(--line)}
+.brand{font-weight:680;font-size:15px;line-height:1.25;gap:10px}
+.brand span{display:block;font-weight:500;font-size:12px;color:var(--sub)}
+.brand svg{width:38px}
+a,button{color:#155b4d;text-underline-offset:3px}
+nav a,button,input,select{font:inherit;border:1px solid #b7cbbf;border-radius:8px;min-height:44px;background:white;padding:9px 12px}
+nav a,button{font-size:14px;font-weight:600;cursor:pointer;text-decoration:none}
+button:hover,nav a:hover{background:#e6efe4}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #bf7928;outline-offset:4px}
+h1,h2,p{margin:0}
+h1,h2,.big{font-family:Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.03em}
+h1{font-size:clamp(34px,4vw,56px);margin:30px 0 9px}
+h2{font-size:28px}
+.lead,.note,footer{color:var(--sub)}
+.note,footer,details{font-size:14px}
+.note{margin-top:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:24px;min-width:0}
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:14px;font-size:14px}
+td,th{text-align:right;font-weight:500;vertical-align:middle;padding:8px 0 8px 8px;overflow-wrap:anywhere}
+th:first-child{text-align:left;width:40%;padding-left:0}
+thead th{font-weight:650}
+label{font-weight:600;font-size:14px}
+input,select{width:100%;color:var(--ink);background:#fcfdf9;font-weight:500;font-size:16px}
+input{text-align:right}
+input[aria-invalid=true]{border-color:#b73324;background:#fff2ea}
+#error{color:#932418;font-weight:560}
+.hint{background:#eaf1e8;padding:12px;border-radius:9px;color:#34554d;font-size:14px;margin-top:12px}
+.result{background:var(--dk);color:#fff;border-color:var(--dk)}
+.tag{font:600 12px/1.45 ui-monospace,monospace;letter-spacing:.75px;text-transform:uppercase;color:#cae0d8}
+.big{color:var(--a);font-size:clamp(34px,4vw,52px);margin:14px 0 6px;overflow-wrap:anywhere}
+.result .note{color:#cae0d8}
+.bars{margin:22px 0}
+.rail{background:#38635c;height:10px;border-radius:8px;overflow:hidden;margin:6px 0 14px}
+.rail i{display:block;height:100%}
+.a{color:var(--a)}.b{color:var(--b)}
+#barA{background:var(--a)}#barB{background:var(--b)}
+.result tr{border-bottom:1px solid #38635c}
+.result td{font-weight:640}
+.result .row{gap:6px}
+.subhead{font-size:23px;margin-top:23px;padding-top:18px;border-top:1px solid var(--line)}
+.result .subhead{border-color:#38635c}
+.outcome td{color:var(--a);font-size:18px}
+#decision{line-height:1.5;margin-top:15px}
+details{margin-top:18px}
+summary{cursor:pointer;font-size:16px;font-weight:650}
+details p{margin-top:10px}
+footer{padding-block:22px 32px}
+@media(max-width:860px){
+.grid{grid-template-columns:1fr}header,main,footer{padding-inline:16px}.card{padding:18px}header{padding-block:14px}
+}
+@media(max-width:480px){
+.card{padding:14px}.grid{gap:12px}input,select{padding-inline:6px}table,button,nav a,select{font-size:13px}td,th{padding-left:5px}nav{gap:6px}nav a,button{padding-inline:8px}h2{font-size:24px}
+}
+@media print{nav,button{display:none}.grid{display:block}.card{break-inside:avoid}.result,.big,.tag,.a,.b,.result .note{background:white;color:var(--ink)}}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.pair label{display:flex;flex-direction:column;justify-content:space-between;gap:5px}
+#projection{margin-top:18px}
+.scroll{overflow:auto;margin-top:16px;max-height:30rem}
+.scroll table{min-width:900px;margin:0;table-layout:auto}
+.scroll tr{border-bottom:1px solid var(--line)}
+.scroll th:first-child{width:auto;position:sticky;left:0;background:white}
+.scroll thead th{position:sticky;top:0;background:#eaf1e8;z-index:1}
+.scroll thead th:first-child{background:#eaf1e8;z-index:2}
+.scroll tbody tr:hover td{background:var(--paper)}
+.result a{color:var(--a)}
+[hidden]{display:none}
+@media(max-width:360px){.pair{grid-template-columns:1fr}}
+@media print{.scroll{overflow:visible;max-height:none}.scroll table{min-width:auto;font-size:9px}.result a{color:var(--dk)}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#083e38"/><path d="M9 29V19h5v10m4 0V13h5v16m4 0V8h5v21" fill="#c8efa7"/><circle cx="11.5" cy="11.5" r="3" fill="#f5c279"/></svg><div>Monetización<span>Desde Argentina</span></div></div>
+<nav aria-label="Herramientas"><a href="herramientas.html">Herramientas</a><a href="calculadoras.html">Calculadoras</a><a href="index.html">Consultar con IA ↗</a></nav>
+</header>
+<main>
+<h1>¿Cuánto deja un SaaS con IA?</h1>
+<p class="lead">Proyectá renovaciones, adquisición y costo por cuenta. Compará el uso habitual con un escenario de consumo intensivo. Todo corre en tu navegador, sin guardar datos.</p>
+<p class="note">[Cálculo propio] Ejemplo ficticio en USD al 15/12/2026. Cambiá los importes según tus facturas. Usá punto o coma decimal, sin separador de miles. Si un costo no aplica, escribí 0.</p>
+<noscript>Activá JavaScript para hacer los cálculos locales.</noscript>
+<div class="grid">
+<section class="card">
+<div class="row"><h2>Ventas y bajas</h2><button type="button" id="reset">Restaurar ejemplo</button></div>
+<div class="pair">
+<label>Clientes pagos previos<input id="initial" value="100" inputmode="numeric"></label>
+<label>Altas pagas por mes<input id="added" value="12" inputmode="numeric"></label>
+<label>Ingreso por cuenta (ARPU) USD/mes<input id="price" value="29" inputmode="decimal"></label>
+<label>Bajas al final de cada mes (%)<input id="churn" value="5" inputmode="decimal"></label>
+<label>Adquisición total USD/mes<input id="acquire" value="420" inputmode="decimal"></label>
+<label>Costos fijos USD/mes<input id="fixed" value="350" inputmode="decimal"></label>
+<label>Comisión por cobro (%)<input id="fee" value="5" inputmode="decimal"></label>
+<label>Cargo fijo USD/cobro<input id="flat" value="0.50" inputmode="decimal"></label>
+<label>Reintegros sobre lo facturado (%)<input id="refund" value="0" inputmode="decimal"></label>
+<label>Otros variables USD/cuenta al mes<input id="other" value="1" inputmode="decimal"></label>
+<label>Meses a proyectar (1 a 60)<input id="months" value="12" inputmode="numeric"></label>
+<label>Consumo intensivo de IA (×1 a ×100)<input id="stress" value="3" inputmode="decimal"></label>
+</div>
+<p class="hint">Se factura una vez por mes a cada cuenta, incluidas las altas. Restamos reintegros sin recuperar comisiones. Usá ARPU sin impuestos de ventas. Cargá pruebas gratis y soporte una sola vez, donde corresponda.</p>
+</section>
+<section class="card">
+<div class="row"><h2>IA por cuenta al mes</h2><button type="button" id="noai">Simular sin IA</button></div>
+<p class="note">Separá los tokens de entrada según cómo se cobraron. Las tres filas de entrada son excluyentes. Usá totales mensuales por cuenta, incluidos reintentos.</p>
+<table>
+<thead><tr><th scope="col">Texto</th><th scope="col">Tokens</th><th scope="col">USD/millón</th></tr></thead>
+<tbody>
+<tr><th scope="row">Entrada común</th><td><input aria-label="Tokens comunes" id="tin" value="200000" inputmode="numeric"></td><td><input aria-label="Tarifa de entrada" id="pin" value="2" inputmode="decimal"></td></tr>
+<tr><th scope="row">Lectura de caché</th><td><input aria-label="Tokens leídos de caché" id="tread" value="204800" inputmode="numeric"></td><td><input aria-label="Tarifa de lectura" id="pread" value="0.10" inputmode="decimal"></td></tr>
+<tr><th scope="row">Escritura de caché</th><td><input aria-label="Tokens escritos en caché" id="twrite" value="102400" inputmode="numeric"></td><td><input aria-label="Tarifa de escritura" id="pwrite" value="2.50" inputmode="decimal"></td></tr>
+<tr><th scope="row">Salida</th><td><input aria-label="Tokens de salida" id="tout" value="50000" inputmode="numeric"></td><td><input aria-label="Tarifa de salida" id="pout" value="10" inputmode="decimal"></td></tr>
+</tbody></table>
+<div class="pair">
+<label>Imágenes generadas<input id="images" value="10" inputmode="numeric"></label>
+<label>USD por imagen (promedio)<input id="pimage" value="0.0305" inputmode="decimal"></label>
+<label>Minutos de voz activa<input id="voice" value="8" inputmode="decimal"></label>
+<label>USD/minuto activo<input id="pvoice" value="0.05" inputmode="decimal"></label>
+<label>Minutos en espera<input id="standby" value="2" inputmode="decimal"></label>
+<label>USD/minuto en espera<input id="pstandby" value="0.02" inputmode="decimal"></label>
+<label>Otras herramientas IA en USD<input id="tools" value="0" inputmode="decimal"></label>
+</div>
+<p class="note">[Hecho-oficial] <a href="https://developers.openai.com/api/docs/pricing">Tarifas API</a> consultadas el 15/12/2026. Ejemplo Standard con GPT-6.2 Sol, caché de 30 min y GPT-Live 1.1. El costo por imagen es un supuesto calculado por tokens. <a href="https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/economia-ia.md">Ver cuentas y límites</a>.</p>
+</section>
+</div>
+<p role="alert" id="error" class="note"></p>
+<div id="output">
+<div class="grid">
+<section class="card result">
+<div class="tag">Resultado del último mes · base en USD</div>
+<div class="big" id="last" aria-live="polite"></div>
+<p id="compare"></p>
+<div class="bars">
+<div class="row"><span>IA base / ingreso por cuenta</span><b class="a" id="partA"></b></div>
+<div class="rail"><i id="barA"></i></div>
+<div class="row"><span>IA intensiva / ingreso por cuenta</span><b class="b" id="partB"></b></div>
+<div class="rail"><i id="barB"></i></div>
+</div>
+<p class="note">Las barras se cortan al 100 %. El escenario intensivo multiplica todos los consumos de IA durante toda la proyección. El precio, las altas y las bajas se mantienen.</p>
+<table aria-label="Resultados en USD salvo indicación">
+<thead><tr><th scope="col">Por escenario</th><th scope="col" class="a">Base</th><th scope="col" class="b">Intensivo</th></tr></thead>
+<tbody id="results"></tbody></table>
+<p id="decision"></p>
+</section>
+<section class="card">
+<h2>De la venta al margen</h2>
+<table aria-label="Desglose en USD"><tbody id="breakdown"></tbody></table>
+<p class="hint" id="retention"></p>
+<details open>
+<summary>Cómo interpretar los indicadores</summary>
+<p>MRR es la facturación recurrente mensual antes de bajas de cierre y reintegros. CAC es el gasto mensual en adquisición dividido por altas pagas. Los dos escenarios parten de la misma cartera.</p>
+<p>Margen por cuenta = precio menos comisiones, reintegros, otros variables e IA. Resultado mensual = margen × cuentas facturadas menos adquisición y costos fijos. Falta descontar impuestos propios, diferencias de cambio y costos que no cargues. El desembolso del proveedor puede llegar más tarde.</p>
+<p>LTV acotado suma el margen esperado de un alta durante los meses elegidos, ponderado por supervivencia, sin descuento financiero. Recupero es el primer mes en que esa suma cubre el CAC. Equilibrio indica las cuentas mensuales necesarias para cubrir costos fijos y adquisición.</p>
+<p>«s/d» indica que falta un denominador. «Fuera» significa que el CAC no se recupera en el horizonte. «Inviable» aparece si cada cuenta deja margen negativo o ninguno para cubrir los gastos.</p>
+</details>
+</section>
+</div>
+<section class="card" id="projection">
+<div class="row"><h2>Evolución de las cohortes</h2><button type="button" id="download" disabled>Descargar CSV</button></div>
+<p class="note">Cada cohorte agrupa las altas de un mismo mes. Las bajas se aplican después de facturar. Los decimales expresan valores esperados. El CSV incluye todas las cohortes y los supuestos editados.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Proyección mensual, desplazable">
+<table>
+<thead><tr><th scope="col">Mes</th><th scope="col">Cartera previa</th><th scope="col">Cohorte 1</th><th scope="col">Cohortes 2+</th><th scope="col">Facturadas</th><th scope="col">Bajas</th><th scope="col">MRR USD</th><th scope="col">Base USD</th><th scope="col">Intensivo USD</th></tr></thead>
+<tbody id="timeline"></tbody>
+</table></div>
+</section>
+</div>
+</main>
+<footer>Simulación educativa [Cálculo propio] · 15/12/2026. Sin sincronización con proveedores. <a href="https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/continuidad.md">Plan de continuidad y reservas</a>.</footer>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const inputs=Array.from(document.querySelectorAll('input'));
+const consumption=['tin','tread','twrite','tout','images','voice','standby','tools'];
+const names=['clientes_previos','altas_por_mes','arpu_usd','bajas_pct','adquisicion_mes_usd','fijos_mes_usd','comision_pct','cargo_usd','reintegros_pct','otros_por_cliente_usd','horizonte_meses','multiplicador_ia','entrada','precio_entrada_M','lectura','precio_lectura_M','escritura','precio_escritura_M','salida','precio_salida_M','imagenes','precio_imagen','min_activos','precio_min_activo','min_espera','precio_min_espera','herramientas_usd'];
+const fmt=(value,d=2)=>value===null?'s/d':value.toLocaleString('es-AR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct=v=>v===null?'s/d':fmt(v)+' %';
+const nearZero=n=>Math.abs(n)<1e-10?0:n;
+function read(){
+  const x={};
+  let problem='';
+  for(const input of inputs){
+    const k=input.id,s=input.value.trim().replace(',','.');
+    const n=Number(s),min=k==='months'||k==='stress'?1:0;
+    const max=k==='months'?60:['churn','fee','refund','stress'].includes(k)?100:
+      ['tin','tread','twrite','tout'].includes(k)?1e10:1e6;
+    const whole=['initial','added','months','tin','tread','twrite','tout','images'].includes(k);
+    const ok=/^(?:\d+(?:\.\d{1,8})?|\.\d{1,8})$/.test(s)&&n>=min&&n<=max&&(!whole||Number.isInteger(n));
+    input.setAttribute('aria-invalid',String(!ok));
+    if(!ok&&!problem) problem='Revisá «'+(input.getAttribute('aria-label')||input.parentElement.textContent.trim())+'». Usá '+(whole?'un entero':'un número con hasta 8 decimales')+' entre '+fmt(min,0)+' y '+fmt(max,0)+'.';
+    x[k]=n;
+  }
+  el('error').textContent=problem;
+  return problem?null:x;
+}
+function simulate(x){
+  const text=(x.tin*x.pin+x.tread*x.pread+x.twrite*x.pwrite+x.tout*x.pout)/1e6;
+  const picture=x.images*x.pimage,voice=x.voice*x.pvoice+x.standby*x.pstandby;
+  const ai=text+picture+voice+x.tools,fees=x.price*x.fee/100+x.flat,refund=x.price*x.refund/100;
+  const expense=x.fixed+x.acquire,cac=x.added?x.acquire/x.added:null,q=1-x.churn/100;
+  const variants=[1,x.stress].map(mult=>{
+    const cost=ai*mult,unit=nearZero(x.price-fees-refund-x.other-cost);
+    const accounts=unit>0?Math.ceil(expense/unit-Number.EPSILON*(expense/unit)):
+      unit===0&&expense===0?0:null;
+    return {cost,unit,accounts,share:x.price?100*cost/x.price:null,rate:x.price?100*unit/x.price:null,
+      ltv:0,total:0,payback:cac===0&&unit>=0?0:null};
+  });
+  const rows=[],cohorts=[x.initial];
+  for(let m=1;m<=x.months;m++){
+    cohorts.push(x.added);
+    const active=cohorts.reduce((s,n)=>s+n,0);
+    const mrr=active*x.price,net=variants.map(v=>{
+      v.ltv+=v.unit*q**(m-1);
+      if(v.payback===null&&cac!==null&&v.unit>0&&nearZero(v.ltv-cac)>=0)v.payback=m;
+      const result=nearZero(v.unit*active-expense);
+      v.total+=result;
+      return result;
+    });
+    rows.push({m,cohorts:cohorts.slice(),later:cohorts.slice(2).reduce((s,n)=>s+n,0),active,lost:active*x.churn/100,mrr,net});
+    for(let i=0;i<cohorts.length;i++)cohorts[i]*=q;
+  }
+  return {x,text,picture,voice,fees,refund,cac,variants,rows,last:rows[rows.length-1]};
+}
+const tr=(name,...values)=>'<tr><th scope="row">'+name+'</th>'+values.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+function render(){
+  const x=read();
+  el('output').hidden=!x;
+  el('download').disabled=!x;
+  if(!x)return null;
+  const result=simulate(x),{variants,rows,last,cac}=result;
+  const [base,heavy]=variants;
+  el('last').textContent=fmt(last.net[0]);
+  el('compare').textContent='Con uso intensivo, USD '+fmt(last.net[1])+' en el mes '+x.months+'.';
+  for(const [key,v] of [['A',base],['B',heavy]]){
+    el('part'+key).textContent=pct(v.share);
+    el('bar'+key).style.width=Math.min(v.share||0,100)+'%';
+  }
+  const pair=(name,f)=>tr(name,...variants.map(f));
+  el('results').innerHTML=pair('IA por cuenta',v=>fmt(v.cost,5))+
+    pair('Margen por cuenta',v=>fmt(v.unit))+pair('Margen / ARPU',v=>pct(v.rate))+
+    pair('LTV a '+x.months+' meses',v=>fmt(v.ltv))+
+    pair('LTV / CAC',v=>fmt(cac?v.ltv/cac:null))+
+    pair('Recupero en meses',v=>cac===null?'s/d':v.payback===null?'Fuera':fmt(v.payback,0))+
+    pair('Cuentas de equilibrio',v=>v.accounts===null?'Inviable':fmt(v.accounts,0))+
+    pair('Resultado acumulado',v=>fmt(v.total));
+  el('decision').textContent=base.unit<=0?'Cada alta deja margen nulo o negativo. Revisá precio, alcance y cuota antes de comprar tráfico.':
+    heavy.unit<=0?'La cuota intensiva consume el margen. Simulá un límite o cobrá el excedente.':
+    !last.active?'No hay cuentas facturadas en el último mes. Los valores por cuenta son supuestos.':
+    last.net[1]<0?'Con uso intensivo, la cartera del último mes no cubre todos los gastos.':
+    'Contrastá el resultado acumulado con el calendario de retiros, reservas y pagos pendientes.';
+  const line=(label,n,d=2)=>tr(label,fmt(n,d));
+  el('breakdown').innerHTML=line('ARPU mensual',x.price)+line('Comisión total por cuenta',result.fees)+
+    line('Reintegro medio',result.refund)+line('Otros variables',x.other)+line('Texto',result.text,5)+
+    line('Imagen',result.picture,5)+line('Voz',result.voice,5)+line('Herramientas de IA',x.tools,5)+
+    line('CAC',cac)+line('MRR del primer mes',rows[0].mrr)+line('MRR del último mes',last.mrr)+
+    line('IA base del último mes',last.active*base.cost);
+  el('retention').textContent=x.added?'De las '+fmt(x.added,0)+' altas del primer mes, se espera facturar a '+fmt(last.cohorts[1])+' en el mes '+x.months+'. La tasa de bajas se aplica también a esas altas al cierre del mes de ingreso.':
+    'Sin altas pagas, el CAC y su recupero quedan sin definir. El gasto de adquisición igual se resta.';
+  el('timeline').innerHTML=rows.map(r=>tr(r.m,...[r.cohorts[0],r.cohorts[1],r.later,r.active,r.lost,r.mrr,...r.net].map(n=>fmt(n)))).join('');
+  return result;
+}
+function csv(result){
+  const {x,rows,cac,variants}=result;
+  const columns=['mes','facturadas','bajas_fin','mrr_usd','resultado_base_usd','resultado_intensivo_usd','cartera_previa',
+    ...Array.from({length:x.months},(_,i)=>'cohorte_'+(i+1)),'cac_usd','ia_base_usd','ia_intensiva_usd','ltv_base_usd','ltv_intensivo_usd',...names];
+  const asNumber=n=>n===null?'':String(Number(n.toFixed(8))).replace('.',',');
+  const body=rows.map(r=>[r.m,r.active,r.lost,r.mrr,...r.net,...r.cohorts,...Array(x.months-r.m).fill(null),
+    cac,...variants.map(v=>v.cost),...variants.map(v=>v.ltv),...inputs.map(i=>x[i.id])].map(asNumber).join(';'));
+  return '\uFEFF'+[columns.join(';'),...body].join('\r\n')+'\r\n';
+}
+for(const input of inputs)input.oninput=render;
+el('reset').onclick=()=>{for(const i of inputs)i.value=i.defaultValue;return render()};
+el('noai').onclick=()=>{for(const id of consumption)el(id).value='0';return render()};
+el('download').onclick=()=>{
+  const res=render();if(!res)return;
+  const url=URL.createObjectURL(new Blob([csv(res)],{type:'text/csv;charset=utf-8'}));
+  const a=document.createElement('a');a.href=url;a.download='saas-cohortes.csv';document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+render();
+</script>
+</body>
+</html>
