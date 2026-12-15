@@ -4,7 +4,7 @@
 
 **Pregunta que responde:** desde Argentina y con poca plata, ¿por qué canales conseguís los primeros usuarios pagos en EE. UU., y qué te frena en confianza, precios y soporte?
 
-*Corte 14/12/2026. La pauta paga se investiga por separado.*
+**Actualización de redes del 15/12/2026.** [Qué funciona desde Argentina](../redes-sociales/README.md) · [Qué permite cada formato de TikTok](../redes-sociales/tiktok/shop-y-publicidad.md). La residencia del creador, la audiencia y el alta publicitaria se comprueban por separado.
 
 ## Canales, ordenados por evidencia para un founder chico
 
@@ -17,7 +17,7 @@
 | **X build-in-public (en inglés)** | Señal mixta: muchos posts de "MRR" son repetitivos y la gente se queja del formato ([x-operadores](../foros/x-operadores.md)) | Autorreportado | Para construir red con otros builders, no para vender a no-builders |
 | **Product Hunt / directorios** | Mayormente decepcionante salvo que vendas a builders. Su valor principal es el backlink ([r/SaaS](../foros/r-saas.md)) | Autorreportado | Una vez, como PR y backlink. No como canal |
 | **SEO / programático** | Mencionado como inversión de largo plazo (contenido "cómo hacer X", AEO para LLMs) en r/SaaS. No encontré casos medidos de 2026 | Autorreportado débil | Cuando hay producto y tiempo |
-| **TikTok** | El Creator Rewards Program exige estar en un país donde el programa esté disponible, 18+, 10.000 seguidores, 100.000 vistas en 30 días y videos de más de 1 minuto ([TikTok](https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program)) | Oficial | Como distribución de producto. **No verifiqué si Argentina está en la lista** del programa |
+| **TikTok** | [Hecho-oficial] 15/12/2026. [Creator Rewards](https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program) pide país y cuenta elegibles, entre otros requisitos. Las piezas originales deben durar **al menos un minuto**. [Efectos y pago por vistas](../redes-sociales/tiktok/creator-rewards.md) tienen reglas diferentes. | Oficial | [Hipótesis] Para validar una app desde Argentina probá una demostración con destino medible. No presupuestes pago por vistas hasta confirmar el alta local. |
 | **Pauta paga** | Gravl creció con Meta y TikTok Ads; los anuncios eran ~1/3 de sus ingresos según el founder ([Starter Story](https://www.starterstory.com/julian)) | Autorreportado | Con la economía de unidad clara. Ver la documentación de pauta paga |
 
 ## Precio en USD

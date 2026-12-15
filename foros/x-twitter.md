@@ -1,5 +1,7 @@
 # X / Twitter — ronda 2 (14/12/2026)
 
+[Actualización del 15/12/2026 · alcance desde Argentina y límites de la evidencia](x-alcance.md)
+
 > [Autorreportado] Archivo de antecedentes, con el alcance de cada fuente. Lo anterior a 2025 puede estar desactualizado. Revisión del 14/12/2026 en [nuevas comunidades](../fuentes/comunidades.md), [casos](../casos/latam-verificados.md) y [correcciones](../fuentes/correcciones.md).
 
 

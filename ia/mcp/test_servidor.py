@@ -80,6 +80,19 @@ class Pruebas(unittest.TestCase):
             self.assertTrue(item["seccion"])
             self.assertTrue(item["fuentes_del_pasaje"])
 
+    def test_distribucion_argentina(self):
+        casos = [("TikTok eSIM reloj", "tiktok/algoritmo-y-dispositivo"),
+                 ("TikTok shop ads", "tiktok/shop-y-publicidad"),
+                 ("Creator Rewards efectos", "tiktok/creator-rewards"),
+                 ("YouTube Shorts YPP 2027", "youtube-shorts"),
+                 ("WhatsApp Telegram Discord", "comunidades")]
+        respuestas = self.consultar(*(herramienta("buscar_guia", consulta=q, limite=1) for q, _ in casos))
+        self.assertEqual(len(respuestas), len(casos))
+        for (_, archivo), res in zip(casos, respuestas):
+            resultado = json.loads(res["result"]["content"][0]["text"])["resultados"][0]
+            self.assertEqual(resultado["archivo"], "redes-sociales/" + archivo + ".md")
+            self.assertTrue(resultado["seccion"])
+
     def test_lectura(self):
         res, = self.consultar(herramienta("leer_capitulo", archivo="decisiones/facturacion-mor.md", desde=1, lineas=4))
         datos = json.loads(res["result"]["content"][0]["text"])

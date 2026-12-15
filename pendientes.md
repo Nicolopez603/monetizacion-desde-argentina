@@ -11,6 +11,10 @@
 | Comienzo de los 20 días hábiles | [Hecho-oficial] [BCRA 2.2 y boletos](decisiones/cambios-bcra.md). El contrato, disponibilidad del saldo y carácter de la plataforma aportan evidencia. | Un criterio público que fije la misma fecha para todas las marcas, reservas y mínimos de retiro. | [Hipótesis] Contrastar las fechas plausibles. Si el circuito falla con la primera, resolverlo antes de vender. [Dos fechas y una remesa](decisiones/comex-plataformas.md). |
 | Importe y destinatario de la Factura E | [Hecho-oficial] [Contratos y conciliación](decisiones/facturacion-mor.md) y [análisis de precedentes e IVA de cargos extranjeros](decisiones/precedentes-fiscales-mor.md). | Criterio expreso que resuelva en bloque las tres marcas, versiones, ventas mixtas y naturaleza de cada descuento. | [Hipótesis] Identificar jurídicamente cada pago. Separar reventa de intermediación, contraprestación de gasto y tratamiento fiscal de contabilidad de caja. |
 
+## Alcance de redes desde Argentina
+
+**[Hipótesis] 15/12/2026.** En [las experiencias locales](redes-sociales/casos-argentina.md) no encontramos una comparación que aísle el efecto de una eSIM sobre ventas estadounidenses. Quedan abiertos el alta argentina de [Creator Rewards por vistas](redes-sociales/tiktok/creator-rewards.md) y la disponibilidad efectiva de la ruta Argentina a EE. UU. en el catálogo publicitario de [cada formato de TikTok](redes-sociales/tiktok/shop-y-publicidad.md). La primera requiere condiciones locales publicadas y habilitación individual. Para la segunda haría falta verificar la selección de país y la entrega de una campaña real. [Medición sin exponer información personal](redes-sociales/experimento.md).
+
 ## Cuándo las alternativas ayudan
 
 - **[Hecho-oficial] 14/12/2026.** [Wallbit y Santander](decisiones/billeteras-y-bancos.md) publican un circuito específico para servicios. [Hipótesis] Es una vía para el caso admitido. No prueba que cualquier remesa agregada de un MoR sea válida en ese circuito.

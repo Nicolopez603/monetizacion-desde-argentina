@@ -8,6 +8,17 @@
       ["Vender por primera vez a una empresa", "Quiero vender software desde Argentina a una empresa en EE. UU. Compará transferencia directa y reventa por plataforma. Explicá costos, validaciones, documentación y riesgos de confundir la primera venta con el primer cobro en el banco."]
     ]
   },
+  "redes": {
+    "name": "Redes desde Argentina hacia EE. UU.",
+    "detail": "Qué influye en la distribución, qué muestran los casos argentinos y cómo medir ventas por país.",
+    "file": "ia/temas/redes.txt",
+    "samples": [
+      ["¿Necesito eSIM o cambiar el celular?", "Publico desde Argentina y quiero vender una app en EE. UU. ¿Hace falta una eSIM, un equipo nuevo, cambiar el reloj o usar una VPN? Distinguí lo que veo en mi feed de quién recibe mis videos. Contrastá solo casos operados desde Argentina con las políticas de TikTok, Reels y Shorts."],
+      ["Auditar una captura de alcance", "En la experiencia argentina publicada en X, ¿puedo multiplicar las 7.817.964 vistas por el 39% de audiencia estadounidense? Revisá ventana, denominador, cuenta previa, publicidad, sesgo comercial y ventas. Contrastá con el caso argentino de Reddit."],
+      ["Probar un producto en 30 días", "Diseñá un ensayo de 30 días para una app publicada desde Argentina. Elegí una red y dos variantes. Separá alcance de EE. UU., sesiones, primeras compras y gasto. Decime qué medir cuando falte el país y cuándo conviene parar."],
+      ["Qué programas pueden pagar desde Argentina", "Compará cobro por vistas, efectos, regalos, afiliación y venta propia para residentes en Argentina. Verificá TikTok, Meta y YouTube. Explicá qué cambia en 2027 y qué requiere invitación. No asumas que una audiencia estadounidense habilita un programa local."]
+    ]
+  },
   "cobros": {
     "name": "Cobros y comisiones",
     "detail": "Proveedores, revisión del producto, costos de retiro y documentación bancaria.",

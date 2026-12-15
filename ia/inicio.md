@@ -1,6 +1,6 @@
 # Guía breve para vender al exterior desde Argentina
 
-**Edición del 14/12/2026.** Este archivo sirve para una primera orientación. Las reglas pueden haber cambiado. Las URL enlazadas identifican fuentes para volver a consultar. No hay un único circuito de cobro comprobado para todos los productos.
+**Edición del 15/12/2026.** Este archivo sirve para una primera orientación. Las reglas pueden haber cambiado. Las URL enlazadas identifican fuentes para volver a consultar. No hay un único circuito de cobro comprobado para todos los productos.
 
 ## Cuatro preguntas antes de elegir el medio de cobro
 
@@ -31,6 +31,8 @@ Fuentes de desarrollo · [modelos y presupuesto](../sintesis/que-modelo-elegir.m
 - **[Hecho-oficial] 14/12/2026.** El [IRS, Form 5472](https://www.irs.gov/instructions/i5472) contempla operaciones reportables que pueden existir aun en un ejercicio sin ventas. Para una LLC de único dueño extranjero revisar aportes y gastos de constitución. [Análisis de la estructura en ambos países](../decisiones/llc-argentina-eeuu.md).
 
 ## Audiencia, riesgo y evidencia
+
+**[Hipótesis] 15/12/2026.** Para una consulta sobre redes desde Argentina, usá la [investigación de alcance](../redes-sociales/README.md). Separá país de operación, cuenta, espectador y comprador. Evitá multiplicar vistas por una proporción de seguidores. [Casos locales](../redes-sociales/casos-argentina.md) y [prueba de 30 días](../redes-sociales/experimento.md).
 
 **[Hecho-oficial] 14/12/2026.** [Google](https://support.google.com/youtube/answer/10391362?hl=es) distingue cuenta individual o empresa, datos fiscales válidos y fuente del ingreso. Evitar aplicar un único porcentaje a toda la recaudación de cualquier canal. [YouTube y AdSense](../decisiones/youtube-adsense.md).
 

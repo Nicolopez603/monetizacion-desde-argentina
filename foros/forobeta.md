@@ -1,5 +1,7 @@
 # ForoBeta · AdSense, Hyperwallet y el dinero que llega a la cuenta
 
+[Actualización del 15/12/2026 · alcance desde Argentina y límites de la evidencia](forobeta-alcance.md)
+
 **Corte 14/12/2026.** La [página 66 del hilo argentino](https://forobeta.com/temas/pago-de-adsense-en-argentina.793453/page-66) tiene más valor que la apertura de 2020. Se siguieron las respuestas posteriores de cada participante. Son declaraciones sin extracto. El hilo combina editores web y creadores. No se puede atribuir cada relato a YouTube, ni deducir el país de la audiencia.
 
 ## Un retiro en pesos, con seguimiento

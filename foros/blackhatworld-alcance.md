@@ -1,0 +1,13 @@
+# BlackHatWorld · ¿una eSIM compra audiencia estadounidense?
+
+**Corte al 15/12/2026. Señal baja.** Se leyeron los mensajes públicos citados, incluidas las actualizaciones identificadas. Son relatos para detectar fallas de razonamiento y riesgos. El foro también vende espacio a proveedores de cuentas, conectividad e infraestructura. Se excluyeron anuncios, referidos y recomendaciones comerciales como evidencia de eficacia.
+
+## Qué se pudo rastrear hasta Argentina
+
+| Evidencia y fecha | Qué contó el autor | Qué impide tomarlo como prueba |
+|---|---|---|
+| [Autorreportado] [Diario de una cuenta de baile, mensajes 1, 6 y 8](https://www.blackhatworld.com/seo/my-journey-from-0-to-10k-dancing-and-mixing-sounds.1232162/) · 15–21/05/2020. *Posiblemente desactualizado.* | Un autor de Argentina pasó de reportar 15 seguidores el primer día a 69 en el séptimo. Probó una cuenta nueva con VPN. Entre los videos hubo uno con cero vistas y otro con 2.519. El de 2.519 era una captura vinculada a una celebridad. | Cambiaron cuenta, conexión y piezas. La impresión de llegar al nicho deseado carece de desglose por país y de ventas. El número del título era una meta. |
+| [Autorreportado] [Actualización del mismo autor, mensaje 12](https://www.blackhatworld.com/seo/my-tiktok-posts-get-only-around-100-views-per-post-why.1234368/post-13239709) · 23/05/2020. *Posiblemente desactualizado.* | Distingue una cuenta local con videos de humor de más de 200.000 vistas y una destinada a EE. UU. que, pasada la primera semana, se frenaba antes de 200 vistas. | Contalo una sola vez. Humor y baile atraen públicos distintos. El testimonio tampoco ubica geográficamente esas vistas. |
+| [Autorreportado] [Región en pantalla, mensaje 11](https://www.blackhatworld.com/seo/is-it-possible-to-post-on-another-country.1202969/post-12914837) · 22/02/2020. *Posiblemente desactualizado.* | Otro usuario identifica a Argentina como su país. La cuenta seguía mostrando Argentina pese al cambio de conexión. Dice que republicó videos virales y obtuvo cero vistas. | La región de la cuenta, las vistas y la elegibilidad del contenido son variables diferentes. Falta un aviso de sanción para atribuir el cero a un bloqueo. |
+
+**[Hipótesis] 15/12/2026.** Los autores sitúan el problema en Argentina, sin prueba independiente de residencia. Los dos hilos del primer operador representan una sola experiencia. No encontré entre las publicaciones argentinas revisadas una comparación reciente entre SIM local y eSIM para la misma oferta con métricas estadounidenses de ventas. Descarté los hilos sin país de operación, incluso los de mayor alcance. [Método para comprobarlo](../redes-sociales/experimento.md).

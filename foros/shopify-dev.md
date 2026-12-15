@@ -1,5 +1,7 @@
 # Shopify Developer Community · primeras instalaciones y reglas de distribución
 
+[Actualización del 15/12/2026 · alcance desde Argentina y límites de la evidencia](shopify-alcance.md)
+
 | Fuente, fecha y tipo | Qué aporta | Riesgo de lectura |
 |---|---|---|
 | [Autorreportado] [Livy Apps, 27 y 28/08/2026](https://community.shopify.dev/t/got-approved-3-weeks-ago-what-actually-worked-for-your-first-50-installs/37237) | Equipo de tres. Declara 72 días desde el inicio del desarrollo hasta la aprobación, escasa respuesta en grupos y propuestas de reseñas pagas que rechazó. KyleG, del equipo de Shopify, sugiere validar con comercios previos e integrar el punto de venta por su experiencia en fidelización presencial. | Los 72 días incluyen programación. Las 50 instalaciones aparecen como objetivo en la consulta. No aportan fecha de primera venta. |

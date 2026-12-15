@@ -27,6 +27,7 @@ python3 recursos/portal.py --check
 python3 recursos/validar.py
 python3 -I -B ia/mcp/test_servidor.py
 node pruebas/test-consulta.cjs
+node pruebas/test-alcance.cjs
 node pruebas/test-calculadoras.cjs docs/calculadoras.html
 ```
 

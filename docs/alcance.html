@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>¿Cuánto público de EE. UU. conseguís? · Monetización desde Argentina</title>
+<style>
+:root{--paper:#fcfbf5;--ink:#163f37;--dk:#083e38;--sub:#4b665e;--line:#d8e0d7;--a:#c8efa7;--b:#f5c279}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:0;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,main,footer{max-width:1180px;margin:auto;padding:0 30px}
+header,nav,.row,.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{padding-block:20px;border-bottom:1px solid var(--line)}
+.brand{font-weight:680;font-size:15px;line-height:1.25;gap:10px}
+.brand span{display:block;font-weight:500;font-size:12px;color:var(--sub)}
+.brand svg{width:38px}
+a,button{color:#155b4d;text-underline-offset:3px}
+nav a,button,input,select{font:inherit;border:1px solid #b7cbbf;border-radius:8px;min-height:44px;background:white;padding:9px 12px}
+nav a,button{font-size:14px;font-weight:600;cursor:pointer;text-decoration:none}
+button:hover,nav a:hover{background:#e6efe4}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #bf7928;outline-offset:4px}
+h1,h2,p{margin:0}
+h1,h2,.big{font-family:Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.03em}
+h1{font-size:clamp(34px,4vw,56px);margin:30px 0 9px}
+h2{font-size:28px}
+.lead,.note,footer{color:var(--sub)}
+.note,footer,details{font-size:14px}
+.note{margin-top:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:24px;min-width:0}
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:14px;font-size:14px}
+td,th{text-align:right;font-weight:500;vertical-align:middle;padding:8px 0 8px 8px;overflow-wrap:anywhere}
+th:first-child{text-align:left;width:40%;padding-left:0}
+thead th{font-weight:650}
+label{font-weight:600;font-size:14px}
+input,select{width:100%;color:var(--ink);background:#fcfdf9;font-weight:500;font-size:16px}
+input{text-align:right}
+input[aria-invalid=true]{border-color:#b73324;background:#fff2ea}
+#error{color:#932418;font-weight:560}
+.hint{background:#eaf1e8;padding:12px;border-radius:9px;color:#34554d;font-size:14px;margin-top:12px}
+.result{background:var(--dk);color:#fff;border-color:var(--dk)}
+.tag{font:600 12px/1.45 ui-monospace,monospace;letter-spacing:.75px;text-transform:uppercase;color:#cae0d8}
+.big{color:var(--a);font-size:clamp(34px,4vw,52px);margin:14px 0 6px;overflow-wrap:anywhere}
+.result .note{color:#cae0d8}
+.bars{margin:22px 0}
+.rail{background:#38635c;height:10px;border-radius:8px;overflow:hidden;margin:6px 0 14px}
+.rail i{display:block;height:100%}
+.a{color:var(--a)}.b{color:var(--b)}
+#barA{background:var(--a)}#barB{background:var(--b)}
+.result tr{border-bottom:1px solid #38635c}
+.result td{font-weight:640}
+.result .row{gap:6px}
+details{margin-top:18px}
+summary{cursor:pointer;font-size:16px;font-weight:650}
+details p{margin-top:10px}
+footer{padding-block:22px 32px}
+@media(max-width:860px){
+.grid{grid-template-columns:1fr}header,main,footer{padding-inline:16px}.card{padding:18px}header{padding-block:14px}
+}
+@media(max-width:480px){
+.card{padding:14px}.grid{gap:12px}input,select{padding-inline:6px}table,button,nav a,select{font-size:13px}td,th{padding-left:5px}nav{gap:6px}nav a,button{padding-inline:8px}h2{font-size:24px}
+}
+@media print{nav,button{display:none}.grid{display:block}.card{break-inside:avoid}.result,.big,.tag,.a,.b,.result .note{background:white;color:var(--ink)}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#083e38"/><path d="M9 29V19h5v10m4 0V13h5v16m4 0V8h5v21" fill="#c8efa7"/><circle cx="11.5" cy="11.5" r="3" fill="#f5c279"/></svg><div>Monetización<span>Desde Argentina</span></div></div>
+<nav aria-label="Herramientas"><a href="calculadoras.html">Calculadoras</a><a href="index.html#redes">Consultar con IA ↗</a></nav>
+</header>
+<main>
+<h1>¿Cuánto público de EE. UU. conseguís?</h1>
+<p class="lead">Compará dos campañas con la misma ventana de medición. Mirá qué pasa con el volumen y cuánto cuesta sumar cada comprador.</p>
+<div class="grid">
+<section class="card">
+<div class="row"><h2>Dos campañas</h2><div class="row"><button id="clear" type="button">Vaciar</button><button id="reset" type="button">Ver ejemplo</button></div></div>
+<p class="note">Los datos iniciales son ficticios. Usá «Vaciar» para cargar tus totales sin información personal. Separá el tráfico orgánico del pago.</p>
+<table aria-label="Cargar campañas">
+<thead><tr><th scope="col"><label for="unit">Total general</label></th><th scope="col" id="a">Campaña A</th><th scope="col" id="b">Campaña B</th></tr></thead>
+<tbody>
+<tr><th scope="row"><select id="unit" aria-label="Unidad común"><option value="vistas">Vistas</option><option value="cuentas">Cuentas</option></select><span id="total" hidden>Volumen total</span></th>
+<td><input id="totalA" aria-labelledby="total a unit" inputmode="numeric" autocomplete="off" value="10000"></td>
+<td><input id="totalB" aria-labelledby="total b unit" inputmode="numeric" autocomplete="off" value="40000"></td></tr>
+<tr><th scope="row" id="pct">EE. UU. (%)</th>
+<td><input id="pctA" aria-labelledby="pct a" aria-describedby="hint" inputmode="decimal" autocomplete="off" value="40"></td>
+<td><input id="pctB" aria-labelledby="pct b" aria-describedby="hint" inputmode="decimal" autocomplete="off" value="15"></td></tr>
+<tr><th scope="row" id="visits">Sesiones EE. UU.</th>
+<td><input id="visitsA" aria-labelledby="visits a" inputmode="numeric" autocomplete="off" value="120"></td>
+<td><input id="visitsB" aria-labelledby="visits b" inputmode="numeric" autocomplete="off" value="150"></td></tr>
+<tr><th scope="row" id="buyers">Compradores nuevos netos de EE. UU.</th>
+<td><input id="buyersA" aria-labelledby="buyers a" inputmode="numeric" autocomplete="off" value="6"></td>
+<td><input id="buyersB" aria-labelledby="buyers b" inputmode="numeric" autocomplete="off" value="3"></td></tr>
+<tr><th scope="row" id="spend">Gasto atribuible (USD)</th>
+<td><input id="spendA" aria-labelledby="spend a" inputmode="decimal" autocomplete="off" value="90"></td>
+<td><input id="spendB" aria-labelledby="spend b" inputmode="decimal" autocomplete="off" value="120"></td></tr>
+</tbody></table>
+<p class="hint" id="hint"><strong>¿Qué porcentaje sirve?</strong> Usá el de la misma unidad, campaña y período. Si tenés vistas y solo conocés el porcentaje de seguidores de EE. UU., dejá el porcentaje vacío.</p>
+<p class="note">Cargá el volumen sin separadores de miles. Cambiar la unidad borra los volúmenes y porcentajes. Los demás campos pueden quedar vacíos si no los conocés.</p>
+<p class="note" id="error" role="alert"></p>
+</section>
+<section class="card result" aria-labelledby="metric">
+<h2 class="tag" id="metric">Volumen estimado de EE. UU. · B frente a A</h2>
+<div aria-live="polite" aria-atomic="true"><p id="delta" class="big"></p><p id="summary"></p></div>
+<div class="bars">
+<div class="row"><strong class="a">Campaña A</strong><span id="geoA"></span></div>
+<div class="rail" aria-hidden="true"><i id="barA"></i></div>
+<div class="row"><strong class="b">Campaña B</strong><span id="geoB"></span></div>
+<div class="rail" aria-hidden="true"><i id="barB"></i></div>
+</div>
+<table aria-label="Resultados de EE. UU.">
+<thead><tr><th scope="col">Resultados en EE. UU.</th><th class="a" scope="col">A</th><th class="b" scope="col">B</th></tr></thead>
+<tbody>
+<tr><th scope="row">Sesiones</th><td id="visitA"></td><td id="visitB"></td></tr>
+<tr><th scope="row">Compradores netos</th><td id="buyerA"></td><td id="buyerB"></td></tr>
+<tr><th scope="row">USD por comprador</th><td id="costA"></td><td id="costB"></td></tr>
+</tbody></table>
+<p class="note" id="interpret"></p>
+<p class="note">Un guion indica que falta un dato o que no se puede dividir por cero. Los resultados describen las campañas y no demuestran causalidad.</p>
+<div class="row" style="margin-top:18px"><button id="save" type="button">Descargar CSV ↓</button><span class="tag">Solo en tu dispositivo</span></div>
+</section>
+</div>
+<details class="card">
+<summary>Cómo se calculan y qué significan los resultados</summary>
+<p><strong>Volumen de EE. UU.</strong> Multiplicamos las vistas o cuentas alcanzadas por el porcentaje estadounidense y dividimos por 100. Redondeamos cada estimación al entero más cercano antes de restar A de B. Si el panel redondea el porcentaje, el volumen es aproximado. Las barras toman el volumen mayor como referencia.</p>
+<p><strong>Sesiones y compradores.</strong> Cargá sesiones del sitio atribuidas a la campaña y compradores únicos nuevos de EE. UU. con al menos una compra válida tras devoluciones. Conservá el mismo criterio de atribución en A y B. No sumes audiencias de varias piezas como si fueran personas únicas.</p>
+<p><strong>Costo por comprador.</strong> Gasto atribuible dividido por compradores nuevos netos, en USD con dos decimales. Tomá el gasto de toda la campaña si el objetivo completo era adquirir clientes de EE. UU. Incluí producción y pauta con el mismo criterio en ambas campañas. Si desconocés un costo, dejalo en blanco.</p>
+<p><strong>Archivo CSV.</strong> Una fila por campaña. Separador de columnas de punto y coma, coma decimal y campos vacíos para resultados sin información. Guardá el CSV en privado antes de salir.</p>
+</details>
+</main>
+<footer>[Cálculo propio] 15/12/2026 · <a href="https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md">Cómo hacer el experimento</a> · Sin cuentas ni seguimiento.</footer>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const fields=['total','pct','visits','buyers','spend'];
+const sides=['A','B'];
+const labels=['volumen','porcentaje','sesiones','compradores','gasto'];
+const fmt=(n,d=0)=>n==null?'—':n.toLocaleString('es-AR',{minimumFractionDigits:d,maximumFractionDigits:d});
+function read(side,errors){
+  const data={side};
+  fields.forEach((key,i)=>{
+    const input=el(key+side), raw=input.value.trim(), n=Number(raw.replace(',','.'));
+    const decimal=key==='pct'||key==='spend';
+    const valid=!raw?key!=='total':(decimal?/^\d+(?:[.,]\d{1,2})?$/:/^\d+$/).test(raw)
+      && Number.isFinite(n) && n<=(key==='pct'?100:1e11);
+    input.setAttribute('aria-invalid',String(!valid));
+    if(!valid) errors.push(side+' · '+labels[i]);
+    data[key]=valid&&raw?n:null;
+  });
+  // Puntos básicos y centavos. Se limitan las entradas para operar con enteros seguros.
+  data.geo=data.total==null||data.pct==null?null:Math.round(data.total*Math.round(data.pct*100)/10000);
+  data.cost=data.spend==null||!data.buyers?null:Math.round(Math.round(data.spend*100)/data.buyers)/100;
+  return data;
+}
+function render(){
+  const errors=[], [a,b]=sides.map(side=>read(side,errors)), unit=el('unit').value;
+  const bad=errors.length>0;
+  el('save').disabled=bad;
+  el('error').textContent=bad?'Revisá '+errors.join(', ')+'. Volumen obligatorio y cantidades enteras de 0 a 100.000 millones. Gasto y porcentaje con hasta dos decimales. Máximo 100%.' :'';
+  const both=!bad&&a.geo!=null&&b.geo!=null;
+  const diff=both?b.geo-a.geo:null;
+  el('delta').textContent=bad?'Revisá los datos':!both?'Sin comparación':(diff>0?'+':'')+fmt(diff)+' '+(Math.abs(diff)===1?unit.slice(0,-1):unit);
+  let summary='Para comparar el volumen necesitamos ambos porcentajes de EE. UU.';
+  if(both){
+    if(diff>0&&b.pct<a.pct) summary='En B bajó el porcentaje estadounidense, pero subió el volumen estimado de EE. UU.';
+    else if(diff<0&&b.pct>a.pct) summary='En B subió el porcentaje estadounidense, pero bajó el volumen estimado de EE. UU.';
+    else summary='Participación de EE. UU. en A y B de '+fmt(a.pct,2)+'% y '+fmt(b.pct,2)+'%.';
+  }
+  el('summary').textContent=bad?'Corregí los campos marcados para volver a calcular.':summary;
+  for(const r of [a,b]){
+    const id=r.side;
+    el('geo'+id).textContent=bad||r.geo==null?'—':fmt(r.geo)+' '+(r.geo===1?unit.slice(0,-1):unit);
+    el('bar'+id).style.width=(both?100*r.geo/Math.max(a.geo,b.geo,1):0)+'%';
+    el('visit'+id).textContent=bad?'—':fmt(r.visits);
+    el('buyer'+id).textContent=bad?'—':fmt(r.buyers);
+    el('cost'+id).textContent=bad?'—':fmt(r.cost,2);
+  }
+  el('interpret').textContent=bad||a.cost==null||b.cost==null?'':a.cost===b.cost?'Ambas campañas tienen el mismo costo por comprador al centavo.':
+    'La campaña '+(a.cost<b.cost?'A':'B')+' tuvo el menor costo por comprador de EE. UU. con el gasto informado.';
+  return bad?null:[a,b];
+}
+function csv(rows,unit){
+  const lines=['campaña;unidad;total;porcentaje_eeuu;volumen_estimado_eeuu;sesiones_eeuu;compradores_nuevos_netos_eeuu;gasto_usd;usd_por_comprador'];
+  for(const r of rows){
+    lines.push([r.side,unit,r.total,r.pct,r.geo,r.visits,r.buyers,r.spend,r.cost]
+      .map(v=>v==null?'':String(v).replace('.',',')).join(';'));
+  }
+  return lines.join('\r\n')+'\r\n';
+}
+el('save').onclick=()=>{
+  const rows=render();
+  if(!rows)return;
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob(['\ufeff',csv(rows,el('unit').value)],{type:'text/csv;charset=utf-8'}));
+  link.download='alcance-eeuu.csv';
+  document.body.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(link.href),3000);
+};
+el('unit').onchange=()=>{
+  for(const side of sides){el('total'+side).value='';el('pct'+side).value=''}
+  render();
+};
+el('clear').onclick=()=>{
+  for(const input of document.querySelectorAll('input'))input.value='';
+  render();
+  el('totalA').focus();
+};
+el('reset').onclick=()=>{
+  el('unit').value='vistas';
+  for(const input of document.querySelectorAll('input'))input.value=input.defaultValue;
+  render();
+};
+for(const input of document.querySelectorAll('input'))input.oninput=render;
+render();
+</script>
+</body>
+</html>

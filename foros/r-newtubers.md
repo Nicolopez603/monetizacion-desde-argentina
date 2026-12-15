@@ -1,5 +1,7 @@
 # r/NewTubers: arrancar un canal (voz IA, idioma, alcance)
 
+[Actualización del 15/12/2026 · alcance desde Argentina y límites de la evidencia](reddit-alcance.md)
+
 **Pregunta que responde:** ¿se puede arrancar un canal en inglés desde un país no angloparlante, y qué pasa con la voz IA?
 
 *Consultado el 14/12/2026 con Context. Autorreportado. *

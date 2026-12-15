@@ -121,6 +121,32 @@ ia/inicio.md
 lanzamiento/como-lanzar-al-mercado-yanqui.md
 lanzamiento/venta-responsable.md
 pendientes.md
+foros/blackhatworld-alcance.md
+foros/forobeta-alcance.md
+foros/linkedin-alcance.md
+foros/reddit-alcance.md
+foros/shopify-alcance.md
+foros/x-alcance.md
+redes-sociales/README.md
+redes-sociales/automatizacion-y-riesgos.md
+redes-sociales/bluesky.md
+redes-sociales/casos-argentina.md
+redes-sociales/comunidades.md
+redes-sociales/evidencia-y-colaboraciones.md
+redes-sociales/experimento.md
+redes-sociales/facebook.md
+redes-sociales/instagram.md
+redes-sociales/linkedin.md
+redes-sociales/pinterest.md
+redes-sociales/reddit.md
+redes-sociales/snapchat.md
+redes-sociales/threads.md
+redes-sociales/tiktok/algoritmo-y-dispositivo.md
+redes-sociales/tiktok/creator-rewards.md
+redes-sociales/tiktok/shop-y-publicidad.md
+redes-sociales/twitch.md
+redes-sociales/x.md
+redes-sociales/youtube-shorts.md
 recursos/fuentes-a-monitorear.md
 recursos/revision-enlaces.md
 recursos/revisiones/2026-12-14.md
@@ -159,6 +185,15 @@ def normalizar(texto):
 
 OMITIR = set("como el desde lo la los las de por para y a que en un una al puedo me se mi es cuanto del cuando quiero si".split())
 CLAVES = {
+    "algoritmo-y-dispositivo": "tiktok esim sim vpn celular resetear reloj zona horaria redes usa audiencia",
+    "shop-y-publicidad": "tiktok shop ads afiliados publicidad segmentacion",
+    "creator-rewards": "tiktok creator rewards efectos cobrar vistas effect house",
+    "youtube-shorts": "shorts ypp youtube 2027 umbrales",
+    "instagram": "instagram reels trial",
+    "casos-argentina": "testimonios redes argentina capturas alcance usa",
+    "experimento": "comparar campañas sesiones compradores alcance pais",
+    "comunidades": "whatsapp telegram discord",
+    "automatizacion-y-riesgos": "shadowban programar automatizacion sanciones",
     "facturacion-mor": "facturae factura emitir facturación revendedor paddle polar gumroad",
     "proveedores-y-costos": "comisiones costo tarifa paddle gumroad payoneer wise polar stripe",
     "comex-plataformas": "giro swift banco boletos a10 a15 a22 acreditar",

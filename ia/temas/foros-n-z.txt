@@ -1,4 +1,4 @@
-Monetización desde Argentina | Corte documental del 14/12/2026
+Monetización desde Argentina | Corte documental del 15/12/2026
 Fuente y atribución: https://github.com/Nicolopez603/monetizacion-desde-argentina
 Texto original bajo CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 Las fuentes de terceros conservan sus condiciones. Los enlaces no indican verificación en vivo.
@@ -24,6 +24,10 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 | Paddle a caja de ahorro USD | [Hecho-oficial] [Países, modalidad internacional, cargo y corte](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/proveedores-y-costos.md) y [campos de conciliación y rastreo](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md). | No se encontró un comprobante público que reúna alta argentina, producto, pagador, giro, banco, moneda, costo y cierre cambiario. | [Hipótesis] Es una vía para evaluar. Antes de asumir que liquida en USD, comprobar cuenta elegible, ordenante, banco intermediario y respaldo del ingreso. |
 | Comienzo de los 20 días hábiles | [Hecho-oficial] [BCRA 2.2 y boletos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md). El contrato, disponibilidad del saldo y carácter de la plataforma aportan evidencia. | Un criterio público que fije la misma fecha para todas las marcas, reservas y mínimos de retiro. | [Hipótesis] Contrastar las fechas plausibles. Si el circuito falla con la primera, resolverlo antes de vender. [Dos fechas y una remesa](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md). |
 | Importe y destinatario de la Factura E | [Hecho-oficial] [Contratos y conciliación](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/facturacion-mor.md) y [análisis de precedentes e IVA de cargos extranjeros](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/precedentes-fiscales-mor.md). | Criterio expreso que resuelva en bloque las tres marcas, versiones, ventas mixtas y naturaleza de cada descuento. | [Hipótesis] Identificar jurídicamente cada pago. Separar reventa de intermediación, contraprestación de gasto y tratamiento fiscal de contabilidad de caja. |
+
+## Alcance de redes desde Argentina
+
+**[Hipótesis] 15/12/2026.** En [las experiencias locales](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/casos-argentina.md) no encontramos una comparación que aísle el efecto de una eSIM sobre ventas estadounidenses. Quedan abiertos el alta argentina de [Creator Rewards por vistas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/tiktok/creator-rewards.md) y la disponibilidad efectiva de la ruta Argentina a EE. UU. en el catálogo publicitario de [cada formato de TikTok](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/tiktok/shop-y-publicidad.md). La primera requiere condiciones locales publicadas y habilitación individual. Para la segunda haría falta verificar la selección de país y la entrega de una campaña real. [Medición sin exponer información personal](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/redes-sociales/experimento.md).
 
 ## Cuándo las alternativas ayudan
 
@@ -312,6 +316,8 @@ Archivo: foros/r-newtubers.md
 Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/r-newtubers.md
 
 # r/NewTubers: arrancar un canal (voz IA, idioma, alcance)
+
+[Actualización del 15/12/2026 · alcance desde Argentina y límites de la evidencia](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/reddit-alcance.md)
 
 **Pregunta que responde:** ¿se puede arrancar un canal en inglés desde un país no angloparlante, y qué pasa con la voz IA?
 
@@ -702,6 +708,8 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 
 # Shopify Developer Community · primeras instalaciones y reglas de distribución
 
+[Actualización del 15/12/2026 · alcance desde Argentina y límites de la evidencia](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/shopify-alcance.md)
+
 | Fuente, fecha y tipo | Qué aporta | Riesgo de lectura |
 |---|---|---|
 | [Autorreportado] [Livy Apps, 27 y 28/08/2026](https://community.shopify.dev/t/got-approved-3-weeks-ago-what-actually-worked-for-your-first-50-installs/37237) | Equipo de tres. Declara 72 días desde el inicio del desarrollo hasta la aprobación, escasa respuesta en grupos y propuestas de reseñas pagas que rechazó. KyleG, del equipo de Shopify, sugiere validar con comercios previos e integrar el punto de venta por su experiencia en fidelización presencial. | Los 72 días incluyen programación. Las 50 instalaciones aparecen como objetivo en la consulta. No aportan fecha de primera venta. |
@@ -906,6 +914,8 @@ Archivo: foros/x-twitter.md
 Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/x-twitter.md
 
 # X / Twitter — ronda 2 (14/12/2026)
+
+[Actualización del 15/12/2026 · alcance desde Argentina y límites de la evidencia](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/foros/x-alcance.md)
 
 > [Autorreportado] Archivo de antecedentes, con el alcance de cada fuente. Lo anterior a 2025 puede estar desactualizado. Revisión del 14/12/2026 en [nuevas comunidades](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/comunidades.md), [casos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/casos/latam-verificados.md) y [correcciones](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/fuentes/correcciones.md).
 

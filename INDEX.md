@@ -1,6 +1,6 @@
 # Índice de la auditoría
 
-**14/12/2026** · [Rutas por objetivo](README.md) · [Estado de las cuatro verificaciones críticas](pendientes.md) · [Elección de modelo](sintesis/que-modelo-elegir.md) · [Comprobación de un cobro](experimentos/primer-cobro.md)
+**15/12/2026** · [Rutas por objetivo](README.md) · [Estado de las cuatro verificaciones críticas](pendientes.md) · [Elección de modelo](sintesis/que-modelo-elegir.md) · [Comprobación de un cobro](experimentos/primer-cobro.md)
 
 Los capítulos de decisiones contienen las conclusiones actualizadas. Los testimonios conservan fechas y contexto. Los antecedentes pueden contener reglas ya reemplazadas. Consultar las correcciones y verificar la versión del contrato antes de actuar.
 
@@ -25,6 +25,38 @@ Los capítulos de decisiones contienen las conclusiones actualizadas. Los testim
 - [Distribución en inglés desde Argentina · tiendas, extensiones, plugins y APIs](sintesis/distribucion-en-ingles.md)
 - [Protocolo de validación en 90 días](sintesis/primeros-90-dias.md)
 - [Qué modelo conviene según producto, presupuesto y comprador](sintesis/que-modelo-elegir.md)
+
+## Redes sociales desde Argentina hacia EE. UU. · 20
+
+- [Cómo llegar a clientes de Estados Unidos desde Argentina](redes-sociales/README.md)
+- [Quién llegó a EE. UU. desde Argentina y qué logró demostrar](redes-sociales/casos-argentina.md)
+- [TikTok desde Argentina · qué cambia el celular y qué conviene medir](redes-sociales/tiktok/algoritmo-y-dispositivo.md)
+- [TikTok · cobrar por videos o por efectos desde Argentina](redes-sociales/tiktok/creator-rewards.md)
+- [TikTok para vender a EE. UU. · enlaces, publicidad y Shop](redes-sociales/tiktok/shop-y-publicidad.md)
+- [YouTube Shorts desde Argentina para un público de EE. UU.](redes-sociales/youtube-shorts.md)
+- [Instagram Reels desde Argentina hacia EE. UU.](redes-sociales/instagram.md)
+- [Facebook Reels desde Argentina para llegar a EE. UU.](redes-sociales/facebook.md)
+- [Pinterest desde Argentina · probar demanda y ventas en Estados Unidos](redes-sociales/pinterest.md)
+- [Reddit desde Argentina · identificar conversaciones con lectores en EE. UU.](redes-sociales/reddit.md)
+- [X desde Argentina · de la conversación en inglés a una prueba de producto](redes-sociales/x.md)
+- [LinkedIn desde Argentina para venderle a una empresa de EE. UU.](redes-sociales/linkedin.md)
+- [Threads desde Argentina para encontrar clientes en EE. UU.](redes-sociales/threads.md)
+- [Bluesky desde Argentina · encontrar lectores en inglés y cobrar afuera de la red](redes-sociales/bluesky.md)
+- [Twitch desde Argentina · transmitir en inglés y comprobar el alcance en EE. UU.](redes-sociales/twitch.md)
+- [Snapchat desde Argentina · Spotlight, Stories y ventas a EE. UU.](redes-sociales/snapchat.md)
+- [Discord, Telegram y WhatsApp desde Argentina hacia EE. UU.](redes-sociales/comunidades.md)
+- [Prueba de 30 días para medir si llegan clientes de EE. UU.](redes-sociales/experimento.md)
+- [Qué prueban las capturas y cómo evaluar a un creador de EE. UU.](redes-sociales/evidencia-y-colaboraciones.md)
+- [Programación, cuentas múltiples y diagnóstico de caídas](redes-sociales/automatizacion-y-riesgos.md)
+
+## Experiencias de distribución desde Argentina · 6
+
+- [Reddit · publicar desde Argentina y saber quién te ve en EE. UU.](foros/reddit-alcance.md)
+- [X · ¿Las capturas prueban que una eSIM trae público de EE. UU.?](foros/x-alcance.md)
+- [LinkedIn · administrar desde Argentina, vender y poder cobrar](foros/linkedin-alcance.md)
+- [ForoBeta · TikTok sin visualizaciones al publicar desde Argentina](foros/forobeta-alcance.md)
+- [BlackHatWorld · ¿una eSIM compra audiencia estadounidense?](foros/blackhatworld-alcance.md)
+- [Shopify Community · vender desde Argentina y atribuir el resultado](foros/shopify-alcance.md)
 
 ## Lanzamiento y condiciones de venta · 2
 

@@ -13,6 +13,7 @@
 | Cambios e impuestos | Texto actualizado, norma modificatoria, erratas, fecha efectiva, jurisdicción y tipo de sujeto. | [Calendario cambiario](../decisiones/cambios-bcra.md), [Factura E](../decisiones/facturacion-mor.md), [ARCA](../decisiones/normativa-argentina.md), [IRS](https://www.irs.gov/instructions/i5472) y [LLC](../decisiones/llc-argentina-eeuu.md). |
 | Comisiones | Contrato o ayuda oficial por país, modalidad, moneda, vigencia y nivel de cuenta. | [Matriz](../decisiones/proveedores-y-costos.md), calculadoras, ejemplos y consulta para IA. Verificar umbral exacto, un centavo menos y más. |
 | Plataformas y creadores | Tipo de ingreso, residencia, fecha y versión del programa según el proveedor. | [YouTube](../decisiones/youtube-adsense.md) y [tiendas](../decisiones/tiendas-moviles.md). Diferenciar estimación, pago y evidencia bancaria. |
+| Redes desde Argentina | Revisar [políticas de plataforma y casos argentinos](../redes-sociales/README.md). Comprobar región, cuenta, denominador, período y atribución. | [TikTok](../redes-sociales/tiktok/creator-rewards.md), [Shop y segmentación](../redes-sociales/tiktok/shop-y-publicidad.md), [módulos de YouTube del 31/01 y 01/02/2027](../redes-sociales/youtube-shorts.md), [Meta](../redes-sociales/instagram.md), [medición](../redes-sociales/experimento.md). |
 | Experiencias | Fuente pública primaria con fecha, contexto y afirmación atribuible. | No duplicar anuncios. Separar afiliación, cifras autodeclaradas y pagos verificables. Un testimonio no corrige una ley. |
 
 **[Hipótesis]** Abrir una propuesta solo cuando haya una diferencia sustantiva verificada. Para cada cambio, incluir fecha, hecho anterior, nueva evidencia, alcance, fuente directa, archivos afectados, pruebas y dudas pendientes. Si una página falla, registrarla como inaccesible en el informe de cobertura. Si todo coincide, informar el resultado sin modificar archivos. Las propuestas requieren revisión humana antes de incorporarse. [Cómo verificar y regenerar](../CONTRIBUTING.md).
@@ -34,6 +35,7 @@
 
 | Comunidad | Búsqueda sugerida | Archivo |
 |---|---|---|
+| Redes, agregado el 15/12/2026 | Buscar evidencia de operadores en Argentina, con audiencia de EE. UU., gasto y ventas atribuibles. Excluir cuentas compradas como referencia para perfiles nuevos. | [Reddit](../foros/reddit-alcance.md), [X](../foros/x-alcance.md), [LinkedIn](../foros/linkedin-alcance.md), [ForoBeta](../foros/forobeta-alcance.md), [BlackHatWorld](../foros/blackhatworld-alcance.md) y [Shopify](../foros/shopify-alcance.md). |
 | r/devsarg, r/devsfinanzas, r/merval, r/ImpuestosArgentina | "factura E", "SWIFT", "LLC", "Polar", "Paddle", "cobrar SaaS" (ordenar por nuevo) | [r-devsarg](../foros/r-devsarg.md) |
 | r/SaaS, r/microsaas, r/startups | "merchant of record", "outside US", "first customers" | [r-saas](../foros/r-saas.md) |
 | Indie Hackers | "Stripe not available", "merchant of record" | [indie-hackers](../foros/indie-hackers.md) |

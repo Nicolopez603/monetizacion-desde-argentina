@@ -2,20 +2,29 @@
 
 Guía abierta para vender **software, servicios, aplicaciones y contenido digital** a Estados Unidos y otros mercados angloparlantes desde Argentina. Desde la primera oferta hasta la acreditación en el banco, con casos reales, costos reproducibles y fuentes fechadas.
 
-**Edición del 14 de diciembre de 2026** · [Índice](INDEX.md) · [Para asistentes de IA](ia/README.md) · [Fuentes](recursos/revision-enlaces.md) · [Cómo contribuir](CONTRIBUTING.md)
+**Edición del 15 de diciembre de 2026** · [Índice](INDEX.md) · [Para asistentes de IA](ia/README.md) · [Fuentes](recursos/revision-enlaces.md) · [Cómo contribuir](CONTRIBUTING.md)
 
 ## Herramientas abiertas
 
 | Para qué | Acceso |
 |---|---|
-| Preparar una pregunta con sus fuentes | [Elegir asistente y descargar el TXT](https://nicolopez603.github.io/monetizacion-desde-argentina/) · 9 temas y 18 ejemplos para ChatGPT, Claude, Grok Bot y otros asistentes. |
+| Preparar una pregunta con sus fuentes | [Elegir asistente y descargar el TXT](https://nicolopez603.github.io/monetizacion-desde-argentina/) · 10 temas y 22 ejemplos para ChatGPT, Claude, Grok Bot y otros asistentes. |
+| Medir alcance y compras en EE. UU. | [Comparar dos campañas y descargar un CSV](https://nicolopez603.github.io/monetizacion-desde-argentina/alcance.html) · País, volumen y costo por comprador. |
 | Comparar cobros | [Simular comisiones, saldo y retiro](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#cobros) · Siete modalidades comerciales y una personalizada. |
 | Llegar a un objetivo | [Estimar ventas por mes](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#meta) · Costos de entrega, gastos, umbral y retiro. |
 | Estimar ingresos de un canal | [Probar el cálculo de YouTube](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#youtube) · Vistas y RPM por segmento, retención opcional y producción. |
 | Conectar un agente local | [Servidor MCP de lectura](ia/mcp/uso.txt) · Busca y lee los capítulos públicos con Python 3.10 o posterior. |
 | Revisar la evidencia | [Proceso de revisión semanal](recursos/fuentes-a-monitorear.md) · [Primer control](recursos/revisiones/2026-12-14.md). |
 
-**Sin conexión.** Descargá el proyecto, descomprimilo y abrí `docs/index.html` o `docs/calculadoras.html`. Los escenarios se procesan en el dispositivo. Los botones para copiar o descargar funcionan sin entregar los valores a un proveedor de IA. Al visitar un enlace externo o compartir contenido en otro servicio se aplican las condiciones de ese sitio.
+**Sin conexión.** Descargá el proyecto, descomprimilo y abrí `docs/index.html`, `docs/calculadoras.html` o `docs/alcance.html`. Los escenarios se procesan en el dispositivo. Los botones para copiar o descargar funcionan sin entregar los valores a un proveedor de IA. Al visitar un enlace externo o compartir contenido en otro servicio se aplican las condiciones de ese sitio.
+
+## Redes sociales desde Argentina hacia EE. UU.
+
+**[Hipótesis] 15/12/2026.** Para probar si hay compradores en EE. UU., empezá con el teléfono actual. No se encontró una prueba local que aísle el beneficio de comprar una eSIM, cambiar el reloj o restablecer el equipo. Revisá los [casos argentinos](redes-sociales/casos-argentina.md) y las [capturas publicadas en X](foros/x-alcance.md) antes de pagar por infraestructura.
+
+- [Elegir entre 15 plataformas](redes-sociales/README.md) · [TikTok y ubicación](redes-sociales/tiktok/algoritmo-y-dispositivo.md) · [Instagram](redes-sociales/instagram.md) · [YouTube Shorts](redes-sociales/youtube-shorts.md).
+- [Método para probar durante 30 días](redes-sociales/experimento.md) · [Contratar creadores](redes-sociales/evidencia-y-colaboraciones.md) · [Automatización y riesgos](redes-sociales/automatizacion-y-riesgos.md).
+- [Consultar los casos con IA](https://nicolopez603.github.io/monetizacion-desde-argentina/#redes) · [Descargar la investigación de redes en TXT](ia/temas/redes.txt).
 
 ## Empezá por una pregunta
 

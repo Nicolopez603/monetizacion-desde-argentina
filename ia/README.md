@@ -1,6 +1,6 @@
 # Consultar la guía con Grok Bot, Grok, Claude o ChatGPT
 
-**Revisión del 14/12/2026.** La guía es de acceso abierto. Cada servicio puede tener sus propios límites. Los archivos funcionan como material de consulta. Una copia descargada no se actualiza automáticamente.
+**Revisión del 15/12/2026.** La guía es de acceso abierto. Cada servicio puede tener sus propios límites. Los archivos funcionan como material de consulta. Una copia descargada no se actualiza automáticamente.
 
 ## Elegí el método según el asistente
 
@@ -57,6 +57,7 @@ evidencia faltante y qué verificar con el banco. Citá fuentes con fecha.
 | ¿Cómo ingresar y facturar el pago en Argentina? | [Facturación, impuestos y BCRA](temas/argentina.txt) |
 | ¿Qué implica operar con una LLC? | [Estructuras legales](temas/estructuras.txt) |
 | ¿Cómo vender apps, juegos, libros y contenido? | [Tiendas y creadores](temas/creadores.txt) |
+| ¿Cómo medir el alcance en EE. UU. al publicar desde Argentina? | [Redes, evidencia local y experimentos](temas/redes.txt) |
 | ¿Qué casos hay y qué se pudo comprobar? | [Casos y evidencia](temas/casos.txt) |
 | ¿Dónde se discutieron cobros y problemas? | [Conversaciones A–M](temas/foros-a-m.txt) · [Conversaciones N–Z](temas/foros-n-z.txt) |
 

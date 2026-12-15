@@ -8,7 +8,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 PROYECTO = 'https://github.com/Nicolopez603/monetizacion-desde-argentina'
 RAW = 'https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/'
-CORTE = '14/12/2026'
+CORTE = '15/12/2026'
 CABECERA = f"""Monetización desde Argentina | Corte documental del {CORTE}
 Fuente y atribución: {PROYECTO}
 Texto original bajo CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
@@ -41,6 +41,34 @@ TEMAS = {
         'decisiones/youtube-adsense', 'youtube/canal-angloparlante',
         'decisiones/ingresos-de-creadores', 'decisiones/mercados-digitales',
         'decisiones/tiendas-moviles',
+    ],
+    'redes': [
+        'redes-sociales/README',
+        'redes-sociales/casos-argentina',
+        'redes-sociales/tiktok/algoritmo-y-dispositivo',
+        'redes-sociales/tiktok/creator-rewards',
+        'redes-sociales/tiktok/shop-y-publicidad',
+        'redes-sociales/youtube-shorts',
+        'redes-sociales/instagram',
+        'redes-sociales/facebook',
+        'redes-sociales/pinterest',
+        'redes-sociales/reddit',
+        'redes-sociales/x',
+        'redes-sociales/linkedin',
+        'redes-sociales/threads',
+        'redes-sociales/bluesky',
+        'redes-sociales/twitch',
+        'redes-sociales/snapchat',
+        'redes-sociales/comunidades',
+        'redes-sociales/experimento',
+        'redes-sociales/evidencia-y-colaboraciones',
+        'redes-sociales/automatizacion-y-riesgos',
+        'foros/reddit-alcance',
+        'foros/x-alcance',
+        'foros/linkedin-alcance',
+        'foros/forobeta-alcance',
+        'foros/blackhatworld-alcance',
+        'foros/shopify-alcance',
     ],
     'casos': [
         'casos/latam-verificados', 'casos/trustmrr-argentina-2026-12-14',
@@ -113,7 +141,8 @@ TEMAS = {
 }
 NOMBRES = ['Estrategia, demanda y mercados', 'Proveedores, bancos y verificación del giro',
            'Monotributo, Factura E, IVA, cambios e IIBB', 'Estructuras y LLC',
-           'Apps, tiendas, canales y contenido', 'Casos, límites y correcciones',
+           'Apps, tiendas, canales y contenido', 'Redes sociales desde Argentina hacia EE. UU.',
+           'Casos, límites y correcciones',
            'Comunidades de la A a la M', 'Comunidades de la N a la Z']
 EXCLUIDOS = {'INDEX', 'AGENTS', 'CLAUDE', 'CONTRIBUTING', 'README', 'ia/README',
              'recursos/revision-enlaces', 'recursos/fuentes-a-monitorear',
@@ -151,6 +180,7 @@ def generar():
             '> Guía abierta para vender al exterior desde Argentina. Corte del ' + CORTE + '.',
             '', '## Empezar', '',
             '- [Consulta interactiva](https://nicolopez603.github.io/monetizacion-desde-argentina/): elegí un asistente, un tema y un ejemplo.',
+            '- [Alcance en EE. UU.](https://nicolopez603.github.io/monetizacion-desde-argentina/alcance.html) · Comparar campañas y costo por comprador.',
             '- [Calculadoras](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html): cobros, meta de caja y YouTube.',
             '- [Servidor local](' + RAW + 'ia/mcp/uso.txt): para clientes compatibles con MCP por stdio.',
             '- [Guía breve](' + RAW + 'ia/inicio.txt): primera consulta con ejemplos.',
