@@ -2,10 +2,10 @@
   {
     "fecha": "2026-12-21",
     "area": "Monotributo",
-    "tipo": "Proyección",
+    "tipo": "Vencimiento",
     "titulo": "Cuota de diciembre",
-    "detalle": "El 20 cae domingo. Aplicando la regla general se pasa al primer día hábil siguiente. Confirmá el calendario de ARCA.",
-    "url": "https://www.arca.gob.ar/monotributo/ayuda/pagos.asp"
+    "detalle": "ARCA publicó el pago mensual para todas las terminaciones el lunes 21.",
+    "url": "https://www.arca.gob.ar/vencimientos/"
   },
   {
     "fecha": "2026-12-23",
@@ -38,6 +38,14 @@
     "titulo": "California, definición de empresa",
     "detalle": "Actualización del umbral de ingresos de CCPA a USD 28.488.750. Hay otros criterios independientes.",
     "url": "https://www.cppa.ca.gov/regulations/cpi_adjustment.html"
+  },
+  {
+    "fecha": "2027-01-01",
+    "area": "Apps",
+    "tipo": "Vigencia",
+    "titulo": "App Store y ventas en California",
+    "detalle": "Apple anuncia sales and use tax en California para SaaS y otras categorías de apps. El total al cliente puede aumentar; Apple indica que los fondos del desarrollador no cambian.",
+    "url": "https://developer.apple.com/news/?id=4o5ie73a"
   },
   {
     "fecha": "2027-01-01",
@@ -80,6 +88,14 @@
     "url": "https://support.google.com/googleplay/android-developer/answer/15582165?hl=en"
   },
   {
+    "fecha": "2027-02-01",
+    "area": "Apps",
+    "tipo": "Vencimiento",
+    "titulo": "Declaración de trader en Google Play",
+    "detalle": "Todas las cuentas activas deben declarar el estado. Google advierte sobre bloqueo de actualizaciones o remoción global ante la omisión. No cargues datos ficticios.",
+    "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en"
+  },
+  {
     "fecha": "2027-02-05",
     "area": "Monotributo",
     "tipo": "Proyección",
@@ -88,12 +104,44 @@
     "url": "https://www.arca.gob.ar/monotributo/ayuda/recategorizacion.asp"
   },
   {
+    "fecha": "2027-02-15",
+    "area": "IIBB",
+    "tipo": "Vencimiento",
+    "titulo": "SIFERE enero, CUIT 0 a 2",
+    "detalle": "RG CA 14/2026. CM03/CM04 y pago, solo contribuyentes alcanzados por Convenio Multilateral.",
+    "url": "https://www.ca.gob.ar/resoluciones-comarb/send/454-2026/8725-rg-14-vencimientos-sifere-2027"
+  },
+  {
+    "fecha": "2027-02-16",
+    "area": "IIBB",
+    "tipo": "Vencimiento",
+    "titulo": "SIFERE enero, CUIT 3 a 5",
+    "detalle": "RG CA 14/2026. CM03/CM04 y pago, solo contribuyentes alcanzados por Convenio Multilateral.",
+    "url": "https://www.ca.gob.ar/resoluciones-comarb/send/454-2026/8725-rg-14-vencimientos-sifere-2027"
+  },
+  {
+    "fecha": "2027-02-17",
+    "area": "IIBB",
+    "tipo": "Vencimiento",
+    "titulo": "SIFERE enero, CUIT 6 a 7",
+    "detalle": "RG CA 14/2026. CM03/CM04 y pago, solo contribuyentes alcanzados por Convenio Multilateral.",
+    "url": "https://www.ca.gob.ar/resoluciones-comarb/send/454-2026/8725-rg-14-vencimientos-sifere-2027"
+  },
+  {
+    "fecha": "2027-02-18",
+    "area": "IIBB",
+    "tipo": "Vencimiento",
+    "titulo": "SIFERE enero, CUIT 8 a 9",
+    "detalle": "RG CA 14/2026. CM03/CM04 y pago, solo contribuyentes alcanzados por Convenio Multilateral.",
+    "url": "https://www.ca.gob.ar/resoluciones-comarb/send/454-2026/8725-rg-14-vencimientos-sifere-2027"
+  },
+  {
     "fecha": "2027-03-01",
     "area": "Apps",
     "tipo": "Cambio anunciado",
-    "titulo": "Google Play, vendedor por territorio",
-    "detalle": "Revisá el paso al esquema de mercado en las tiendas enumeradas. Comprobá si afecta los países donde está publicada tu app.",
-    "url": "https://support.google.com/googleplay/android-developer/answer/7645364?hl=en"
+    "titulo": "Google Play, vendedor y datos públicos",
+    "detalle": "Además del esquema de mercado en EEE y Reino Unido, Google anuncia datos de contacto del trader visibles globalmente; en cuentas individuales pueden incluir teléfono y domicilio.",
+    "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en"
   },
   {
     "fecha": "2027-03-01",
@@ -126,6 +174,14 @@
     "titulo": "Delaware, impuesto anual de LLC",
     "detalle": "Año 2026, LLC alcanzada en Delaware. USD 400 según la tasa consultada. No trasladar a otros estados o entidades.",
     "url": "https://corp.delaware.gov/alt-entitytaxinstructions/"
+  },
+  {
+    "fecha": "2027-06-30",
+    "area": "IIBB",
+    "tipo": "Vencimiento",
+    "titulo": "CM05 anual 2026",
+    "detalle": "RG CA 14/2026, art. 2. Solo contribuyentes alcanzados por Convenio Multilateral.",
+    "url": "https://www.ca.gob.ar/resoluciones-comarb/send/454-2026/8725-rg-14-vencimientos-sifere-2027"
   },
   {
     "fecha": "2027-07-28",

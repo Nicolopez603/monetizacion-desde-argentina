@@ -1,4 +1,4 @@
-Monetización desde Argentina | Corte documental del 15/12/2026
+Monetización desde Argentina | Corte documental del 21/12/2026
 Fuente y atribución: https://github.com/Nicolopez603/monetizacion-desde-argentina
 Texto original bajo CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 Las fuentes de terceros conservan sus condiciones. Los enlaces no indican verificación en vivo.
@@ -490,7 +490,7 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 
 # Ingresos Brutos y jurisdicciones · cómo investigar desde cualquier provincia
 
-**Actualización del 15/12/2026.** [Cómo investigar una recaudación sobre el depósito en un banco o billetera](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/recaudaciones.md).
+**Actualización del 21/12/2026.** [Cómo investigar una recaudación sobre el depósito en un banco o billetera](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/recaudaciones.md).
 
 **Ampliación del 15/12/2026** · [Mapa de las 24 jurisdicciones](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/mapa-federal.md) y [fechas de control](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/agenda.md). Los ejemplos se conservan como casos de lectura de una norma.
 
@@ -505,6 +505,12 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 | Actividad en varias jurisdicciones | [COMARB, ordenamiento RG 17/2025, arts. 7 y 8](https://ed.comarb.gob.ar/resoluciones-comarb?catid=441&id=8513%3Arg-17-ordenamiento-resoluciones-generales-2025&task=download.send#page=5). Las exportaciones comprendidas y gastos correspondientes se apartan al distribuir ingresos entre jurisdicciones. Incluye porción atribuible de gastos compartidos. Hay regla especial para operaciones exclusivamente de exportación sin base para formar coeficiente cuando alguna jurisdicción grava. | Separar antes los gastos comunes, los específicos, las operaciones domésticas y los territorios donde se desarrolla actividad. Verificar actualizaciones de la Comisión Arbitral. |
 
 **[Hipótesis] 14/12/2026.** Que una operación se excluya del coeficiente no resuelve sola si está alcanzada localmente. Exención, actividad no gravada y exclusión del cálculo son conceptos diferentes. Tampoco una retención bancaria prueba que corresponda impuesto definitivo.
+
+## Calendario COMARB publicado para 2027
+
+**[Hecho-oficial] Publicado 16/12/2026; consultado 21/12/2026.** La [RG CA 14/2026](https://www.ca.gob.ar/resoluciones-comarb/send/454-2026/8725-rg-14-vencimientos-sifere-2027) fijó las fechas de CM03 y CM04 de 2027 según el dígito verificador de CUIT. Para el anticipo de enero vencen 15/02 (0 a 2), 16/02 (3 a 5), 17/02 (6 a 7) y 18/02 (8 a 9). El CM05 anual del período 2026 vence el 30/06/2027. Si se establece un feriado nacional nuevo que coincide con una fecha, se corre esa y sucesivamente las siguientes del mes.
+
+**[Hipótesis] 21/12/2026.** Estas fechas solo corresponden a sujetos alcanzados por Convenio Multilateral. Agregalas a la agenda después de confirmar alta, jurisdicciones, coeficiente y normas complementarias locales con el contador. El calendario no decide si una exportación está exenta, no gravada o excluida del coeficiente.
 
 ## Caso mixto para llevar al estudio contable
 

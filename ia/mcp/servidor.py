@@ -150,6 +150,7 @@ redes-sociales/youtube-shorts.md
 recursos/fuentes-a-monitorear.md
 recursos/revision-enlaces.md
 recursos/revisiones/2026-12-14.md
+recursos/revisiones/2026-12-21.md
 sintesis/datos-de-mercado.md
 sintesis/distribucion-en-ingles.md
 sintesis/primeros-90-dias.md

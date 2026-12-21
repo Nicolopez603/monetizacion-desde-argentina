@@ -1,6 +1,6 @@
 # Monetización desde Argentina
 
-> Guía abierta para vender al exterior desde Argentina. Corte del 15/12/2026.
+> Guía abierta para vender al exterior desde Argentina. Corte del 21/12/2026.
 
 ## Empezar
 
@@ -21,7 +21,7 @@
 - [Estructuras y LLC](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/estructuras.txt): 2 capítulos y el registro de pendientes.
 - [Apps, tiendas, canales y contenido](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/creadores.txt): 6 capítulos y el registro de pendientes.
 - [Redes sociales desde Argentina hacia EE. UU.](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/redes.txt): 35 capítulos y el registro de pendientes.
-- [Casos, límites y correcciones](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/casos.txt): 11 capítulos y el registro de pendientes.
+- [Casos, límites y correcciones](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/casos.txt): 12 capítulos y el registro de pendientes.
 - [Comunidades de la A a la M](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/foros-a-m.txt): 18 capítulos y el registro de pendientes.
 - [Comunidades de la N a la Z](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/foros-n-z.txt): 40 capítulos y el registro de pendientes.
 - [Operación desde Argentina, demanda, precios y continuidad](https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/ia/temas/operacion.txt): 22 capítulos y el registro de pendientes.

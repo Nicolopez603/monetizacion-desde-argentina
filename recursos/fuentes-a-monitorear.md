@@ -24,11 +24,15 @@
 |---|---|---|
 | [BCRA, texto ordenado](https://www.bcra.gob.ar/archivos/Pdfs/Texord/t-excbio.pdf) y [comunicaciones posteriores](https://www.bcra.gob.ar/) | Revisar fecha del consolidado, 2.2, 2.8, 3.8.5, 3.14.1.2 y 5.8.2 | [BCRA](../decisiones/cambios-bcra.md) |
 | [ARCA, monotributo y categorías](https://www.afip.gob.ar/monotributo/categorias.asp) | Topes nuevos (ago. y feb.), factura E | [normativa](../argentina/impuestos-y-normativa.md) |
+| [COMARB, resoluciones y vencimientos](https://www.ca.gob.ar/resoluciones/resoluciones/gr) | SIFERE, SIRCREB, SIRCUPA, SIRTAC y feriados nuevos | [agenda](../argentina/agenda.md) · [jurisdicciones](../argentina/jurisdicciones.md) |
 | [Stripe global](https://stripe.com/global) + [Managed Payments](https://docs.stripe.com/payments/managed-payments/eligibility) | Si aparece Argentina | [cobros](../cobros/como-cobrar-desde-argentina.md) |
+| [Wise Argentina](https://wise.com/ar/availability/) y [precios](https://wise.com/ar/pricing/) | Apertura, saldos, datos de cuenta, rail y tarifa; no confundir recepción exterior con ingreso local | [billeteras](../decisiones/billeteras-y-bancos.md) |
 | [Polar, países](https://polar.sh/docs/merchant-of-record/supported-countries) y [precios](https://polar.sh/resources/pricing) | Payouts a Argentina, fees | [cobros](../cobros/como-cobrar-desde-argentina.md) |
 | [Paddle, precios](https://www.paddle.com/pricing) · [Creem](https://www.creem.io/pricing) · [Dodo](https://dodopayments.com/pricing) | Fees y países | [cobros](../cobros/como-cobrar-desde-argentina.md) |
 | [Blog de Lemon Squeezy](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy) | Migración (cierra el 31/03/2027) | [cobros](../cobros/como-cobrar-desde-argentina.md) |
 | [Políticas de monetización de YouTube](https://support.google.com/youtube/answer/1311392?hl=en) | "Inauthentic content", cambios del YPP | [YouTube](../youtube/canal-angloparlante.md) |
+| [Google Play, estado de trader](https://support.google.com/googleplay/android-developer/answer/17594752?hl=en) | Plazo, clasificación, sanciones y datos públicos | [tiendas](../decisiones/tiendas-moviles.md) · [agenda](../argentina/agenda.md) |
+| [Apple, impuestos y precios](https://developer.apple.com/news/) | Categoría SaaS, impuestos por storefront y efecto en precio o fondos | [tiendas](../decisiones/tiendas-moviles.md) |
 | [Reglas de Show HN](https://news.ycombinator.com/showhn.html) | Cambios de reglas | [lanzamiento](../lanzamiento/como-lanzar-al-mercado-yanqui.md) |
 
 ## Comunidades (patrones y alertas → `foros/`)
@@ -71,6 +75,7 @@ Warrior Forum, affLIFT, BlackHatWorld: solo para detectar estafas o tácticas pr
 | Cuándo revisar | Qué comprobar | Capítulo |
 |---|---|---|
 | Antes del 01/03/2027 | [Hecho-oficial] Al 14/12/2026 [Google Play](https://support.google.com/googleplay/android-developer/answer/7645364) anuncia un cambio de vendedor en los territorios restantes. Verificar la implementación y la asignación de impuestos por separado. | [Rol de la tienda](../decisiones/precedentes-fiscales-mor.md) |
+| Antes del 01/02/2027 | [Hecho-oficial] Al 21/12/2026 [Google Play](https://support.google.com/googleplay/android-developer/answer/17594752?hl=en) exige a todas las cuentas activas declarar estado de *trader*. Verificar clasificación y datos que serán públicos antes de enviar. | [Tiendas](../decisiones/tiendas-moviles.md) |
 | Antes del 31/03/2027 | [Hecho-oficial] Al 14/12/2026 [Lemon Squeezy](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy) anunció el fin del procesamiento. [Hipótesis] Confirmar exportación de registros, renovaciones, reembolsos pendientes y último giro. | [Cobros](../decisiones/cobrar-desde-argentina.md) |
 | Cada cambio de producto, cuenta, contrato, país o medio de retiro | [Hipótesis] Volver a comprobar aprobación, moneda, pagador, tarifa y documento de ingreso para una misma venta. | [Matriz de producto](../decisiones/aprobacion-y-retiros.md) · [Cobro real](../experimentos/primer-cobro.md) |
 
