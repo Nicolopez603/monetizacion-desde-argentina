@@ -8,7 +8,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 PROYECTO = 'https://github.com/Nicolopez603/monetizacion-desde-argentina'
 RAW = 'https://raw.githubusercontent.com/Nicolopez603/monetizacion-desde-argentina/main/'
-CORTE = '15/12/2026'
+CORTE = '21/12/2026'
 CABECERA = f"""Monetización desde Argentina | Corte documental del {CORTE}
 Fuente y atribución: {PROYECTO}
 Texto original bajo CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
@@ -89,6 +89,7 @@ TEMAS = {
         'casos/argentinos-y-latinos', 'casos/casos-reales', 'fuentes/foros',
         'fuentes/mapa-comunidades', 'fuentes/comunidades', 'fuentes/cambios-ronda4',
         'fuentes/correcciones', 'recursos/revisiones/2026-12-14',
+        'recursos/revisiones/2026-12-21',
     ],
     'foros-a-m': [
         'foros/affiliatefix',

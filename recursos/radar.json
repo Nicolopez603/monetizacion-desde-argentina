@@ -82,5 +82,26 @@
     "base": "Fuente, medio y campaña permiten comparar adquisición. Los valores diferencian mayúsculas de minúsculas.",
     "control": "Verificar cambios en el etiquetado, el canal y la atribución antes de comparar.",
     "url": "https://support.google.com/analytics/answer/10917952?hl=es"
+  },
+  {
+    "entidad": "COMARB",
+    "tema": "SIFERE 2027",
+    "base": "RG CA 14/2026 fija CM03 y CM04 por dígito verificador y CM05 2026 para el 30/06/2027.",
+    "control": "Revisar feriados nuevos, normas locales complementarias y si corresponde Convenio Multilateral.",
+    "url": "https://www.ca.gob.ar/resoluciones-comarb/send/454-2026/8725-rg-14-vencimientos-sifere-2027"
+  },
+  {
+    "entidad": "Google Play",
+    "tema": "Estado de trader",
+    "base": "Declaración para todas las cuentas activas hasta el 01/02/2027; efectos públicos desde marzo.",
+    "control": "Verificar clasificación, datos visibles y medidas de cumplimiento sin usar información ficticia.",
+    "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en"
+  },
+  {
+    "entidad": "Wise",
+    "tema": "Argentina y recepción en USD",
+    "base": "Argentina figura para mantener saldo y recibir con datos de cuenta; ACH USD sin cargo y wire o SWIFT USD a USD 6,11 al corte.",
+    "control": "Revisar elegibilidad, tarifa por rail, salida a banco argentino y fecha cambiaria antes del primer cobro.",
+    "url": "https://wise.com/ar/pricing/"
   }
 ]

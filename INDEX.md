@@ -1,6 +1,6 @@
 # Índice de la auditoría
 
-**15/12/2026** · [Rutas por objetivo](README.md) · [Estado de las cuatro verificaciones críticas](pendientes.md) · [Elección de modelo](sintesis/que-modelo-elegir.md) · [Comprobación de un cobro](experimentos/primer-cobro.md)
+**21/12/2026** · [Rutas por objetivo](README.md) · [Estado de las cuatro verificaciones críticas](pendientes.md) · [Elección de modelo](sintesis/que-modelo-elegir.md) · [Comprobación de un cobro](experimentos/primer-cobro.md)
 
 Los capítulos de decisiones contienen las conclusiones actualizadas. Los testimonios conservan fechas y contexto. Los antecedentes pueden contener reglas ya reemplazadas. Consultar las correcciones y verificar la versión del contrato antes de actuar.
 
@@ -13,7 +13,9 @@ Los capítulos de decisiones contienen las conclusiones actualizadas. Los testim
 - [Claude Code](CLAUDE.md)
 - [Cómo contribuir](CONTRIBUTING.md)
 
-## Inicio y método · 4
+## Inicio y método · 5
+
+- [Revisión semanal del 21/12/2026](recursos/revisiones/2026-12-21.md)
 
 - [Control de fuentes y supuestos del 14/12/2026](recursos/revisiones/2026-12-14.md)
 

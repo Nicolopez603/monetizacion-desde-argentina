@@ -2,7 +2,7 @@
 
 Guía abierta para vender **software, servicios, aplicaciones y contenido digital** a Estados Unidos y otros mercados angloparlantes desde Argentina. Desde la primera oferta hasta la acreditación en el banco, con casos reales, costos reproducibles y fuentes fechadas.
 
-**Edición del 15 de diciembre de 2026** · [Índice](INDEX.md) · [Para asistentes de IA](ia/README.md) · [Fuentes](recursos/revision-enlaces.md) · [Cómo contribuir](CONTRIBUTING.md)
+**Edición del 21 de diciembre de 2026** · [Índice](INDEX.md) · [Para asistentes de IA](ia/README.md) · [Fuentes](recursos/revision-enlaces.md) · [Cómo contribuir](CONTRIBUTING.md)
 
 **Primera visita** · [15 decisiones para empezar desde Argentina](sintesis/hoja-de-ruta.md) · [14 casos y sus límites](casos/observatorio.md) · [Ingresos Brutos en las 24 jurisdicciones](argentina/mapa-federal.md) · [Agenda de control](argentina/agenda.md).
 
@@ -18,7 +18,7 @@ Guía abierta para vender **software, servicios, aplicaciones y contenido digita
 | Llegar a un objetivo | [Estimar ventas por mes](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#meta) · Costos de entrega, gastos, umbral y retiro. |
 | Estimar ingresos de un canal | [Probar el cálculo de YouTube](https://nicolopez603.github.io/monetizacion-desde-argentina/calculadoras.html#youtube) · Vistas y RPM por segmento, retención opcional y producción. |
 | Conectar un agente local | [Servidor MCP de lectura](ia/mcp/uso.txt) · Busca y lee los capítulos públicos con Python 3.10 o posterior. |
-| Revisar la evidencia | [Proceso de revisión semanal](recursos/fuentes-a-monitorear.md) · [Primer control](recursos/revisiones/2026-12-14.md). |
+| Revisar la evidencia | [Proceso de revisión semanal](recursos/fuentes-a-monitorear.md) · [Último control](recursos/revisiones/2026-12-21.md) · [Primer control](recursos/revisiones/2026-12-14.md). |
 
 **Sin conexión.** En GitHub, elegí la rama de esta edición y usá Code → Download ZIP. Descomprimí el proyecto y abrí en tu navegador `docs/herramientas.html`, `docs/saas.html`, `docs/index.html`, `docs/calculadoras.html` o `docs/alcance.html`. Los escenarios se procesan en el dispositivo. Los botones para copiar o descargar funcionan sin entregar los valores a un proveedor de IA. Al visitar un enlace externo o compartir contenido en otro servicio se aplican las condiciones de ese sitio.
 

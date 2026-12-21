@@ -1556,6 +1556,25 @@ En las fichas transcritas desde un directorio se verificó la vista agregada, sa
 | [youtube.com · Galicia](https://www.youtube.com/watch?v=wPrzYCvbF_g&lc=Ugz6VwrXjflTkgxE3hd4AaABAg) | Hot Toys y algo más · cheques y bancos en un mismo hilo | [youtube-comentarios](../foros/youtube-comentarios.md) |
 | [youtube.com · 05/11/2025 · video, 0:31](https://www.youtube.com/watch?v=wPrzYCvbF_g&t=31s) | Hot Toys y algo más · cheques y bancos en un mismo hilo | [youtube-comentarios](../foros/youtube-comentarios.md) |
 
+## Revisión del 21/12/2026
+
+| URL | Tipo | Qué se verificó | Archivo |
+|---|---|---|---|
+| [wise.com · disponibilidad](https://wise.com/ar/availability/) | oficial | Argentina aparece con recepción mediante datos de cuenta global | [decisiones/billeteras-y-bancos.md](../decisiones/billeteras-y-bancos.md) |
+| [wise.com · países con saldo](https://wise.com/es/help/articles/2813542/donde-tengo-que-vivir-para-tener-dinero-en-wise) | oficial | Argentina aparece entre los países donde se puede mantener saldo | [decisiones/billeteras-y-bancos.md](../decisiones/billeteras-y-bancos.md) |
+| [wise.com · precios Argentina](https://wise.com/ar/pricing/) | oficial | ACH USD sin cargo; wire doméstico USD y SWIFT a USD 6,11 por pago al corte | [decisiones/billeteras-y-bancos.md](../decisiones/billeteras-y-bancos.md) |
+| [wise.com · tarjeta](https://wise.com/ar/card/) | oficial | La tarjeta no está disponible en Argentina | [decisiones/billeteras-y-bancos.md](../decisiones/billeteras-y-bancos.md) |
+| [support.google.com · condición de trader](https://support.google.com/googleplay/android-developer/answer/17594752?hl=en) | oficial | Declaración de *trader* al 01/02/2027, medidas ante omisión y datos públicos desde marzo | [decisiones/tiendas-moviles.md](../decisiones/tiendas-moviles.md), [argentina/agenda.md](../argentina/agenda.md) |
+| [developer.apple.com · impuestos de California](https://developer.apple.com/news/?id=4o5ie73a) | oficial | Impuesto de California para categorías de App Store desde 01/01/2027; total del cliente y fondos | [decisiones/tiendas-moviles.md](../decisiones/tiendas-moviles.md), [argentina/agenda.md](../argentina/agenda.md) |
+| [support.google.com · YPP 2027](https://support.google.com/youtube/answer/12843009?hl=en) | oficial | Actividad, fondos de Premium y módulos con vigencia 01/02/2027 | [decisiones/youtube-adsense.md](../decisiones/youtube-adsense.md) |
+| [ca.gob.ar · RG 14/2026](https://www.ca.gob.ar/resoluciones-comarb/send/454-2026/8725-rg-14-vencimientos-sifere-2027) | oficial | Fechas SIFERE 2027 por dígito y CM05 2026 al 30/06/2027 | [argentina/jurisdicciones.md](../argentina/jurisdicciones.md), [argentina/agenda.md](../argentina/agenda.md) |
+| [arca.gob.ar · vencimientos](https://www.arca.gob.ar/vencimientos/) | oficial | Monotributo diciembre confirmado para el 21/12/2026; IVA por terminación hasta el 23 | [argentina/agenda.md](../argentina/agenda.md) |
+| [irs.gov · instrucciones 5472](https://www.irs.gov/instructions/i5472) | oficial | Revisión 12/2026, canal especial y sanciones; sin diferencia sustantiva frente al capítulo vigente | [decisiones/llc-argentina-eeuu.md](../decisiones/llc-argentina-eeuu.md) |
+| [bcra.gob.ar · texto ordenado](https://www.bcra.gob.ar/archivos/Pdfs/Texord/t-excbio.pdf) | oficial | El texto ordenado consultado conserva el punto 2.2 y la regla de acreditación exterior; no se halló cambio posterior aplicable | [decisiones/cambios-bcra.md](../decisiones/cambios-bcra.md) |
+| [trustmrr.com · Argentina](https://trustmrr.com/country/AR) | verificado por pago | Se mantienen 48 fichas; los movimientos observados no prueban comprador o mercado de EE. UU. | [casos/trustmrr-argentina-2026-12-14.md](../casos/trustmrr-argentina-2026-12-14.md) |
+| [developer.apple.com · novedades](https://developer.apple.com/news/) | oficial | Radar de novedades tributarias y de App Store | [recursos/fuentes-a-monitorear.md](fuentes-a-monitorear.md) |
+| [ca.gob.ar · resoluciones generales](https://www.ca.gob.ar/resoluciones/resoluciones/gr) | oficial | Radar de resoluciones generales de COMARB | [recursos/fuentes-a-monitorear.md](fuentes-a-monitorear.md) |
+
 ## Archivo de las rondas originales
 
 Listado histórico, susceptible de estar desactualizado. Las observaciones y marcas de acceso pertenecen a esas rondas. Se omiten enlaces de uso privado. [Correcciones](../fuentes/correcciones.md).

@@ -1,4 +1,4 @@
-Monetización desde Argentina | Corte documental del 15/12/2026
+Monetización desde Argentina | Corte documental del 21/12/2026
 Fuente y atribución: https://github.com/Nicolopez603/monetizacion-desde-argentina
 Texto original bajo CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 Las fuentes de terceros conservan sus condiciones. Los enlaces no indican verificación en vivo.
@@ -454,7 +454,7 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 
 # Cobrar en una billetera y retirar a un banco argentino
 
-**Corte y consulta común del 14/12/2026.** Personas humanas residentes. Las fuentes comerciales acreditan las condiciones que publica cada proveedor. No se realizaron altas ni movimientos. Para el encuadre fiscal, confirmalo con un contador. [Lista de preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md) · [Comprobantes y plazos de Comex](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md).
+**Corte y consulta común del 21/12/2026.** Personas humanas residentes. Las fuentes comerciales acreditan las condiciones que publica cada proveedor. No se realizaron altas ni movimientos. Para el encuadre fiscal, confirmalo con un contador. [Lista de preguntas](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/argentina/impuestos-y-normativa.md) · [Comprobantes y plazos de Comex](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/comex-plataformas.md).
 
 ## 1. Del cliente estadounidense al banco
 
@@ -472,7 +472,16 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 
 [Hecho-oficial] El [blog de Wallbit](https://wallbit.io/blog/send-dollars-via-swift-argentine) menciona tanto USD 20 como USD 25 de mínimo para SWIFT. La tabla toma los 25 del tarifario. [Payoneer](https://www.payoneer.com/es/resources/strategies-to-use-and-move-your-funds-in-argentina/) también publicita hasta 2% para retiro a banco propio. Los servicios y perfiles tarifarios difieren. No sumar ese porcentaje al 3,3% ni atribuir la totalidad al banco argentino. [Otros cargos](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/proveedores-y-costos.md).
 
-## 2. PayPal, conversión y alternativas
+## 2. Wise para cobrar una transferencia del cliente
+
+- **[Hecho-oficial] 21/12/2026.** El [comprobador de disponibilidad de Wise para Argentina](https://wise.com/ar/availability/) ofrece a residentes datos de cuenta global para recibir pagos. La [lista de países donde se puede mantener saldo](https://wise.com/es/help/articles/2813542/donde-tengo-que-vivir-para-tener-dinero-en-wise) incluye Argentina. La página argentina de [recepción y mantenimiento](https://wise.com/ar/pricing/receive) contempla datos en USD, EUR y otras monedas. Esto prueba una oferta pública; no garantiza el alta, la verificación ni una operación concreta.
+- **[Hecho-oficial] 21/12/2026.** En los [precios para residentes argentinos](https://wise.com/ar/pricing/), recibir USD por ACH doméstico figura sin cargo. Recibir un *wire* doméstico en USD o un pago SWIFT cuesta **USD 6,11** por pago. Wise aclara que esos datos no constituyen una cuenta bancaria y que puede revisar la transferencia. Los corresponsales y el banco de origen pueden cobrar aparte. La [tarjeta Wise](https://wise.com/ar/card/) no está disponible en Argentina.
+- **[Cálculo propio] 21/12/2026.** Sobre un cobro hipotético de USD 1.000, quedan USD 1.000 en Wise si llega por ACH y USD 993,89 si llega por *wire* o SWIFT con el cargo publicado. No incluye conversión, salida de Wise, comisiones bancarias, impuestos ni diferencias de cambio.
+- **[Hecho-oficial] 21/12/2026.** Para el BCRA, una acreditación en una cuenta del exterior puede iniciar el plazo de ingreso de un cobro de exportación de servicios. La excepción de liquidación para una persona humana exige ingresar los fondos en plazo a una cuenta propia en moneda extranjera de una entidad financiera local y cumplir el resto de las condiciones. Mantener el saldo en Wise no sustituye ese ingreso. [Texto ordenado, puntos 2.2.1 y 2.2.2.1](https://www.bcra.gob.ar/archivos/Pdfs/Texord/t-excbio.pdf#page=8).
+
+**[Hipótesis] 21/12/2026.** Para un cliente estadounidense que puede pagar por ACH, Wise pasa a ser una ruta documentalmente disponible y de bajo costo para recibir. Antes de usarla, pedile a Comercio Exterior del banco que confirme qué fecha toma como percepción, cómo instruir el giro desde Wise, qué ordenante verá y qué comprobantes exige. Confirmá con un contador el comprobante, la imputación y el tratamiento del cargo. No demores el ingreso esperando acumular saldo.
+
+## 3. PayPal, conversión y alternativas
 
 [Hecho-oficial] El [tarifario comercial argentino de PayPal, 28/10/2026](https://www.paypal.com/ar/business/paypal-business-fees?locale.x=es_AR), publica para una operación internacional comercial ordinaria recibida en USD, 5,40% más USD 0,30. El retiro a banco en ARS cuesta ARS 75. Si PayPal convierte el saldo al retirarlo al banco, publica un margen de conversión de 3,50% sobre el tipo base. El retiro hacia cuenta bancaria de EE. UU. desde Argentina tiene otra comisión del 3,50%. Son alternativas.
 
@@ -482,7 +491,7 @@ Original: https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main
 - [Hecho-oficial] [Prex Argentina](https://www.prexcard.com.ar/promociones/retiros-paypal) anuncia retiro desde PayPal sin comisión del 01/01 al 31/12/2026 para usuarios elegibles. Puede excluir operaciones con igual titular entre pagador y beneficiario. No confirma el tipo de cambio efectivo ni la moneda de cada retiro. El [precio de USD 4 más IVA](https://www.prexcard.com.ar/centro-de-ayuda/prex-uruguay/cargas-transferencias-y-retiros/que-costo-tiene-retirar-plata-desde-paypal-y-payoneer) corresponde a la sección Uruguay.
 - [Hecho-oficial] [Prex Argentina para Payoneer](https://www.prexcard.com.ar/payoneer) publica 2% por retiro, desde USD 10 hasta 2.000 por operación, 10.000 por mes y 30.000 por año. [Siempre acredita pesos](https://www.prexcard.com.ar/centro-de-ayuda/ingresos-y-retiros/ingresar-dinero/ingresar-dinero-desde-retiros-payoneer/como-hago-un-retiro-de-payoneer-usando-prex). [Payoneer](https://pages.payoneer.com/es/withdrawal-of-funds/) informa 3,8% de punta a punta y menciona MEP. Falta conciliar ambas cifras con una cotización y comprobar si hay operatoria de títulos alcanzada por [declaraciones vigentes](https://github.com/Nicolopez603/monetizacion-desde-argentina/blob/main/decisiones/cambios-bcra.md).
 
-## 3. Takenos y la acreditación local
+## 4. Takenos y la acreditación local
 
 [Hecho-oficial] [Recepción, 28/10/2026](https://help.takenos.com/en/articles/9670273-cuanto-cuesta-recibir-fondos-en-takenos) por ACH estadounidense sin comisión, wire USD 25 o SWIFT USD 35. [Envíos](https://help.takenos.com/en/articles/9820507-cuanto-cuesta-enviar-fondos-en-takenos) en ARS sin comisión. El 3% para argentinos corresponde al envío ACH. El [retiro en USD a CBU](https://help.takenos.com/en/articles/9714064-como-puedo-enviar-dolares-a-mi-cuenta-bancaria-argentina) exige igual titular, identificación argentina y cuenta distinta de CERA. No se confirmó una tarifa específica para esa salida. Los [términos](https://help.takenos.com/en/articles/11403392-terminos-y-condiciones) describen un saldo unificado y prestadores externos.
 
